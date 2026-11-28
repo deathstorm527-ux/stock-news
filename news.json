@@ -1,5 +1,57 @@
 [
  {
+  "id": "655961195a2c",
+  "title": "Oil and Stocks Drive Rates Lower, and Take Some Shine Off the US Dollar - Forex Factory",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTnFsWnEyNkx5ZmRXYngzUlUxdTZEZGxiNW5IbURqd1p1bkZVcy1RLW9GTEdRSDhjZ1JVUF9Wb19aNFRNcnZvY0lWNmV0UHgwbE43azR5dTk1UzZkVU1wSUZ1LTdJVmtiY2duVTVURndZZURIWnlkcDNSd0FXVUJWY1Y1ZmlMRzMyZEpJ0gGQAUFVX3lxTE5JLVFMSXZnM0RVak0zQW0xUnJJLWdDRUYwS1FNY1BJSGNUalZKRENFRGhoMmdBYWd2TWNmYzk3NERkeFBSOExXemRQbWlIX0FyQTUwWXNXd2ttLVQ2OVFnRTRNblVrbzFqZjdtSGloSVJrUDRTVjBzN3pIRm95UEw1MzhyOFRYX0JRUkR4TVh4Sg?oc=5",
+  "ts": 1795894156,
+  "time": "Sat, 28 Nov 2026 18:20:03 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Falling oil prices may depress crude and lower rates."
+ },
+ {
+  "id": "80ac88574021",
+  "title": "Washington Blocked Venezuela's OPEC Dues in Covert Campaign to Weaken Cartel: Report - Latin Times",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYktadnEwQksyWFRnakdVMGl1Y1lMZXI0Q19lS0dzVU1kRkxuUWpFVEtpLXJycmxuQW5BclUzMGNlQlZBazY5a1d5QzlMTnBNVUdQWU9NMm9ybEVmTzBZRGkxRUlYMTltUjF2UG9McXRDQXkyWEJweFM0bHhMZEl1ak5GR3N1eFhHTkhiMGVtOC1IQTE3UWFHc0V6VGFYRW11UHJFNi11X1ZMVWMycHBn?oc=5",
+  "ts": 1795894155,
+  "time": "Sat, 28 Nov 2026 18:26:50 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "US block on Venezuela may tighten supply, boosting crude."
+ },
+ {
+  "id": "a5e8035c6798",
+  "title": "MARKET ACTION - Moneycontrol.com",
+  "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+  "ts": 1795894155,
+  "time": "Sat, 28 Nov 2026 18:32:34 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "General market action could affect Indian equities."
+ },
+ {
+  "id": "0b3e95f8d360",
+  "title": "\"Oil Supply Outlook Is Overly Optimistic,\" Warnings Mount - \ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXVjlxYTVyMTJIQk83d0xjeVA3eC1vTms3amg4Wkk3b3lWdW9nQTl6V3lOYnQ2QlZ0WXRlMGVaTFJURVoybVVBRWdYM193TnFvN3B2RlVoNGI?oc=5",
+  "ts": 1795894155,
+  "time": "Sat, 28 Nov 2026 17:55:47 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Optimistic supply outlook may push crude prices lower."
+ },
+ {
   "id": "b491307eee78",
   "title": "Gold Rate Today in Lucknow (28 Nov 2026) - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZDhsUmNhMmRWeEhXdkVuLXNiQXdmUVhCNEYxVW5MWC1HMDdyaWJleXpUeVlmYi1xZXBZVkM4MXJVTUs3S19BQ0NqV2t6TzE3NnpGbGJMaUQ4S2FoU1Q2NkFMd2xjVF9LanJCcF9LQmE?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 7,
   "action": "WATCH",
   "reason": "US urging Iraq/Venezuela to exit OPEC could boost supply"
- },
- {
-  "id": "aa781fbde34e",
-  "title": "Iraq in talks with OPEC for higher oil production ceiling, minister says - marketscreener.com",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWZKS1dGRWlKbE4wY0dqU3doMkxxX3M0MHhCQ2tKOThGY1JXa0RzN3hIZ3pBVG9JXzVMSEQ5d3RsRkdEZGRJRHQyQzI2S0w1M0daTGs0Y2trQ1hMdXhoLW1qcGNyN1pYSFFqdllwX1VHZ1c5TzVZWWoyMEZOQlJyeGg1TldaOFhDTi02ZVIwd2UxckRkQ1NWeG0xWDJYYmdoYURrQWdKQVZCVG8tSmZSQXBDc0l1ektTSUJGdFF6NnlFdw?oc=5",
-  "ts": 1795794426,
-  "time": "Fri, 27 Nov 2026 15:07:15 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "WATCH",
-  "reason": "Iraq seeks higher production ceiling, likely increasing supply"
- },
- {
-  "id": "22e9e3a0a04e",
-  "title": "Brent drops to $91 - The Daily Star",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFpqM3JfTi1icV9ZWU52dEY5VXU2MldkQU4tU0huSUZ2YS1BWUhVbTJvVGs2aHhMckdnZ0luM2lSVzc4cUVISk1wM3JPTHd6OFBaS3ZmMzRKSndFTzhmdWhCVjRQbjBkMktZZ2RvMHVqT0VXUlpVVmtMSUNxNmtlX3Iwbk9qaVk?oc=5",
-  "ts": 1795794426,
-  "time": "Fri, 27 Nov 2026 14:01:22 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Brent drop to $91 points to lower oil prices"
- },
- {
-  "id": "629ab3914707",
-  "title": "Stock Market This Week: Why Sensex Lost 580 Pts Despite Strong FII Inflows and Defence Rally - The Indian Awaaz",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYTdFM18xNkkzV2NJczhEYTVoSnVRRXZEeEc2TlJydlM4OWRDZVA3bkZCb0Nsbk9qbjhsSUR6YkU4SkRRYTZWVTE3LVZnY3F4VjMxTHdDcUt5Ty1ZR2xsbGo3b2FSYWR4ZHBoTmdzRllMUE9HaUd4dUVMRmp5T2dFc0RQSVdRWUdhNXNKQTVzSjNIakRvNE9mSFYtMkdNUHZpNmFTOTRGMFIwdW9JRnY3V19xUl9zdElJY0xv?oc=5",
-  "ts": 1795794426,
-  "time": "Fri, 27 Nov 2026 15:38:59 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Sensex fell 580 points despite FII inflows, indicating market weakness"
- },
- {
-  "id": "8c698e0b19b5",
-  "title": "Oil futures: Crude eases from highs, Middle East exports eyed - Quantum Commodity Intelligence",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVJmZ0Q4dEo5SVk3cmVSYjJZNHJHdnFOeVhJV0FwbEQ1dnhGdHQ2SE5HZXgwcEQ1T0h4ekpvdnhfemxia3RiQllHUHNnOUhhOG9jSmRhc0hDb0sxWVFyY3BGUWpYcmkwZmhxYTctM21xY2tRdFZLZUpISVdPNVJ5dDNaZTkzdWRjbUhKQWdSWTliWmJHcU10dWRpNDhOM3RyLTVVLQ?oc=5",
-  "ts": 1795794426,
-  "time": "Fri, 27 Nov 2026 15:04:49 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "WATCH",
-  "reason": "Crude easing from highs suggests downward price pressure"
  }
 ]
