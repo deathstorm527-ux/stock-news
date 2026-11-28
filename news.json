@@ -1,5 +1,44 @@
 [
  {
+  "id": "3b9ff760c2d0",
+  "title": "A powerful recovery in the equity market comes down to one thing - AFR",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUF1WjZFN3A1NklRcDNkZVdXeE5IR1dUR2pvMFRUTk9VeHBXRWJLeHFrNmgxRzN0Um9DaVpFRG84eXg1MGtaV3hJUzBpMTJuNWM3a2RWZHg4SzlESGliRlNVMkEyckhYb2l1S1FBdWJXV0xFdWpmQXVGZ0Zoamt5dC0welZTd2hfd3FGSW1OaW52Z0dmVlJmeVV2TFlTQl9kUlJ4dTNKOEpOMm15WXRaNnVSRVYtWWJfM3FCSmhoc0s?oc=5",
+  "ts": 1795906123,
+  "time": "Sat, 28 Nov 2026 22:00:00 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "BUY IDEA",
+  "reason": "Equity recovery driven by strong fundamentals, bullish Indian market"
+ },
+ {
+  "id": "b5398c8403fb",
+  "title": "Ukraine says it hit Russian refinery, Transneft pipeline units in fresh strikes - Investing.com India",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQi1KNUo0Nmd0eEpRRzZEMjFRZE5xQVRrWDdpaHFGckdWYWs0Nm43VjNkVVRpQ1FmOGNiV2FQT1BtdnpPNTk3UUN4NGF3dGxCeDJxcnFCMGtwQ0dzVFpMMzVwQ2ladk1ZV2Q2bk1nZ0NRZlQybU1nYUt2bGZ6SnRKdzc0TFZpRldZVnNScjRPcXplREg4Q2hTMUFXLUd4ejFlOThjeHV3aGlNZVNYYjVRNjQtV0JqRWZiZWJfS0VDVVRpLXZ6X2Zfd0pqRQ?oc=5",
+  "ts": 1795906123,
+  "time": "Sat, 28 Nov 2026 21:32:35 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Refinery strikes cut supply, pointing up crude"
+ },
+ {
+  "id": "6f2ec1c53d79",
+  "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand - Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFN2aU9ic3oyc290ZW1KckJEWkJ2ZFgyd3p2NWFXSzVSVmFkSllzRHkwS3c1VFoyWEp4MWhnQ0paZnBFcjRVcnEtQVFvWXU4eEI0b1pRZGNoRGZGaGRERnFMRHhYWUR1UlVUX185MDNDSFktZG5UdDdhbVlFQ01jaGQ1NldpTndycEsxMXBXc3o1b3JFSWY3MllLb3pBV2hJRzJHd9IBqgFBVV95cUxObWNTbHlldXJrU08yQnA4Wmw0bDdYbURFTnFnOHpuWWdDR1hUWS16NW1BQ2xsYU0xNlE2Nnc4amJtbTh3YTVoNDlWVEpmWVFFNXY2WWdvWWp3QzJ4MjBhR1RveklZdWloaXFwTHQ4c2RDREtHR3ZENmVOS0V2RE9WU3lqMlZSRTBqenJEQU5DcXY2MUVSRkFhLUMzMGFKSXdFNERWajI1WU9UZw?oc=5",
+  "ts": 1795906122,
+  "time": "Sat, 28 Nov 2026 22:00:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Low power line build suggests weaker oil demand, pointing down"
+ },
+ {
   "id": "7f1655e9991a",
   "title": "Gold Rate Today in Bangalore, 29 Nov 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Steady output, no cuts, price pressure remains."
- },
- {
-  "id": "ec3bc35f5dff",
-  "title": "Brent crude falls to $94.15 ahead of OPEC+ meeting \u2014 Anadolu Agency - UA.NEWS",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUNRbkxZUU1uYWoxb0pSeGZmdkppUE10WWxicF9TVFh3Zm1waXhEWkNiVEVzVDZRODVvQ1RQWUxIai1Kc3pfWW92QmtNRlRwVXF2ZVh0UDFELTNEX2g5d0NFMmN5RWhuaXI0MFlwZGwwYWlNc0QzTWYzOFNyNEZkcmVMcTduY0htWHJWNDRodDJQeWEyRzl2Q0cwTW81UnI1R3hhZVJ4RmNadw?oc=5",
-  "ts": 1795801607,
-  "time": "Fri, 27 Nov 2026 17:44:02 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Brent at $94, pressure may continue pre\u2011meeting."
- },
- {
-  "id": "4ce1e6b0626f",
-  "title": "Brent Falls Amid Middle East Attacks, on Course for First Weekly Advance in 5 Weeks - marketscreener.com",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejRoQkJxRmlmZkJUcC1LRkkzRVBEbkVGSWJKdmFPOU1xNXRiYWE3RVpwdmNQVl9zM0t1dXVubjRabGNFUFdwM2NpRDdEQ2N6bnduQ2JEM1JaLUNhT01YWFNQWUNCbHItUWZ3bWdmZ0tTcGczVEVHNzB5aG9haEpLUFF5V3p3Q3p6dnRrWHpGbllWQWlHYWpSd2lKcWNxckJmWWsxWjNIbTFxdjRpR1cwVEFhMmFNMTdmc0xqLWpHbTItSWhWdDJtb0hwaXUzTmw2?oc=5",
-  "ts": 1795801607,
-  "time": "Fri, 27 Nov 2026 16:39:29 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "BUY IDEA",
-  "reason": "Weekly gain despite dip, upward momentum persists."
- },
- {
-  "id": "0d0151687a88",
-  "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive - Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTmlxaEZTNjZ4UzhBWTFpc0Q0YUMteG9vMkw0LXVhaURmb0ttcTZKQ2g3aHhvdzNSLXVaN1ZROENuQ0M1eHJDb05xOWV3Z2RsVVJIQWpBSmtGa3ByU3VELW9MV1ZoM2IzT3F0TXZpWV9GQ3VWYzQ2NlRoYThRZWZUejhtbEhQc0s2ZGhmVHJEZ3dqV0RfVGp3RjBuejhWVGNHV3hlZHM5OUnSAa4BQVVfeXFMUFdRV0VfRXZFTjhuaXBSM2NJVUJyQnI5MFFMelJmWVA4a29jcXJ0U0tRdFptVTM5SDBuNnoyTm83UFBPZGc4bEl3el9xZEl6amFLVDdWY1ZOZ2VPWTg4YnVZUVhuUnhlVnBVZDhSVlBRQVRwYVJzS2dlb05WY0JYaXRzZkR4Z2xUUTlaY3hrLXcwSGwySmJSWkFGdFpMRTRsdHdLdGdzTzZ0UkRSYllB?oc=5",
-  "ts": 1795801607,
-  "time": "Fri, 27 Nov 2026 17:04:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "BUY IDEA",
-  "reason": "Glut unlikely, supporting higher Brent prices soon."
  }
 ]
