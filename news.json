@@ -1,5 +1,31 @@
 [
  {
+  "id": "950cf0abab63",
+  "title": "Netweb Technologies India Ltd is Rated Buy - MarketsMojo",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVo5Q0pEanV0elFVaGZMZE5vb1JYNUpLZVZTckNQN09CT3RLX3BsSFd1STVncmZOOG5pMkVmbXVUYXVHTzFNWWJMaUctcjlUSkdUOFFVNFI4VmxWa3QyazMza3ZYSUhPQXM3SEEyNmRJcGtfUlVyN1RDWjlfcTZaTi1GWFRKSUtVbjNaVGpJSjQzN3k0VndBdl9ZZkFOYXJtZjJpMGhycw?oc=5",
+  "ts": 1795900778,
+  "time": "Sat, 28 Nov 2026 08:08:26 GMT",
+  "src": "news.google.com",
+  "stock": "NETWEB",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "BUY IDEA",
+  "reason": "Analyst rating recommends buying Netweb Technologies."
+ },
+ {
+  "id": "9ee8e3cd93c4",
+  "title": "Technical Analysis of Xtrackers Nifty 500 India ETF (NASDAQ:IND) - TradingView",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Qd1JwVXJvMkY3a1AyQWctRTM0bHlmUHBua0l1ZWxrX0FxNFpEeTRCa2lLdzF0UDZtVnlwRjltcXdTQnkyT1UxcGowOWVlSFBjR2xFTmltaGlpUHp6OTdpRTNicHpLRlEtX1E?oc=5",
+  "ts": 1795900778,
+  "time": "Sat, 28 Nov 2026 19:45:30 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "ETF technical analysis may hint at broader market direction."
+ },
+ {
   "id": "b11644c1bb06",
   "title": "Cyberattacks on Tankers Raise Fears of Iranian Disruption to Shipping, Ports - WSJ",
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMG1nckdYQWlZWG5JX04wT0dMWHZnZVdzSndhRk5BcXJLRXpyVUh2UmExdi1MSnBNX19IWDJOWVJQWjhtZlhESkNkRVhILWhXWlV0aGJ1MXZaOGpJZF9GWGtpT194UEtIMzFQSlBTbUdsWEJ5ZVJVN240T20yYUVwa2tkX1B1WEFyRDh1UEZUdkNGUFkwNnBKbE9GaTh2dkFXMnV1TVRnSHJTOC1EQ0l1R1FxWnh1bmotXzhhY05B?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Points down with Iraq negotiating higher quota, likely price drop"
- },
- {
-  "id": "7dc3db7b3334",
-  "title": "Crude Prices Erase Early Gains as Iraq Pushes OPEC for Higher Output - Barchart.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQUZLbkNaSXNOQjhRd1hVZXZlTnZQZkdieU5wYjhWWlZRdmctbVBGT1ZZZ3pRSzFaVTZWOVROTmJKblI5aVdWR09BZUdIWmE5VENsUVRFb0lKM2xmTzZUZGtRb0VRd3VfVmhldm9jSE5YdjJWVlNpLXdOUUhYWW9DdGFIR1d4NjNNZTlkWWdnSnBSMk9ja2dPaUhnU25SV3F6U0pyM0RGT1N0c2ltdGFfYlF3?oc=5",
-  "ts": 1795798343,
-  "time": "Fri, 27 Nov 2026 16:28:53 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Points down as Iraq seeks higher output, erasing early gains"
- },
- {
-  "id": "d09e5d4ad2c2",
-  "title": "The US is pressuring Venezuela and Iraq to leave OPEC: A calculated move to open the global oil tap. - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS29ndFgtU2hGbUNnamtpTFFHRXF5eFNBY2VsRHFTS0hiM3prLVpMdDBqX1pGVFhjLWdkS0pmRnJSM0E2aFZVbnhhajJ3S1I3YzBCd2lCdUN2c2UyNjExazN2cHZod0JOaEZ4bTF3Nm04V25VZFVjaVpET3dnQVp6cDFIT2NRd3haU05Wek9nSTVIVzZNQ0NNTQ?oc=5",
-  "ts": 1795798343,
-  "time": "Fri, 27 Nov 2026 16:00:37 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Points down as US pressure may increase supply, lowering prices"
  }
 ]
