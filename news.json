@@ -1,5 +1,44 @@
 [
  {
+  "id": "75129f1e67bd",
+  "title": "Fuel Prices Drop Quickly; Next Spike Looms - Briefs Finance",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMi1oLXlTN2d2Y3BlUjZBSnVfRDZNcnNuWWpTcHByeU4tWE5mbWV6MUlJN2otREN6ZlVGTFA1NzNQWTNWTHFGbnVpYzA1MHplVlp1OHc0YTUxbFRoaTdPaURpVTBISVlnT2h4bFN0d2FGMy1MSmNmcDUzYWhwYWlQaTJrSk9aMHFZTE85bkxDUHhDQQ?oc=5",
+  "ts": 1795887857,
+  "time": "Sat, 28 Nov 2026 16:52:58 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Fuel prices falling now, but potential upcoming spike."
+ },
+ {
+  "id": "bf2854722c28",
+  "title": "WTI tops $85 as Middle East attacks stoke supply fears ahead of OPEC+ output decision - VT Markets",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNODhRaTRCMGJJempKQ01vS3haeGc5MVlneHlGXzNNbG1TejFETG4zSHNkQzJ1N1FZOW1oWV9hNmZYa1Q0Tm9ZYjZCbUtmaXJaODFuUE40ajZreUVZeWZWRk9oQ2ZQYXFIN2JJSHRzTFdJdVhCVFpvWEFMVFdxYjQwN2hDQndCc29mODdlOFYxT1NDN09kdmpsZ2Q3TWN5enFfa0c3M1U5RGFPOG5zbVFlZmFLR2g1bW9fRXhXWUlmSXQ2eENGOHZWeQ?oc=5",
+  "ts": 1795887857,
+  "time": "Sat, 28 Nov 2026 17:27:54 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "WTI climbs to $85 on supply fears, supporting higher oil prices."
+ },
+ {
+  "id": "d1a54e680e5f",
+  "title": "Brent crude tops $96 as Middle East risks rise ahead of OPEC+ quota decision - VT Markets",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjRqaEJRSEFJR0pCX0pBVkFHNVNtajlldkNKbE5yU1R3TlI5SkhYcER6TGJ6ZFBNS3gzbVNZaHM1ZzdTcXFrNU5QSExMd2wtWjdXZGF4eVRBaTNzMWwwcHFYeGJIa3BOeWVyWUE1anB4RWdGLVEtSzdicDhsa2d1MGxrVGVnOFdhREkwY3ZKdHhJcExoRTZ2VE8tYTlXbEpETk9YZ3NoQ0cwQzVmd1l5TU15dk5sS1luMFJ3Rg?oc=5",
+  "ts": 1795887857,
+  "time": "Sat, 28 Nov 2026 17:27:56 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Brent rises to $96 on Middle East risk, indicating higher oil prices."
+ },
+ {
   "id": "51677adddfbe",
   "title": "Gold Rate Today in Maharajganj (28 Nov 2026) - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cERMMjBuN0UwcXlBY21nWGdZV3A5bENHZGR6SG5jbDd1dU93S241YVlVc3Jqa2ptaUd0elZlcEp5TkdFNUZXYTBUTWZrbWEzdjJBcmNjS05FcUNDdElZUklMc1ZJMGFzbjg1WkxKbW5ZMGlKRHc?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 7,
   "action": "BUY IDEA",
   "reason": "Geopolitical tensions support higher crude prices, pointing up"
- },
- {
-  "id": "f5358c95ab61",
-  "title": "Brent crude oil price on Nov 30, 2026 at 5:00 PM EST - Robinhood",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbENxclVmc1pPQmI1cHp2ZHhhOUd2ejNqVmxKWXlDNi1pTUg1a1hmaHNKdWdUV0dHWnNWZjZUUkxFbjdyVnhhTmF1N0w3bkZUamVEdkVCTkNHUzBOTjlteXk0c29mQzVSVEl6TWdmaEdFYUFhYkZUYmthSnNfMEFFeExXS2dNdld5cHJyeHlqQngzTzBWQzFtVGliaXVmSnlGT3lCYVBnS2hjdm1BQUJfcFZjdEY0c0dVb00tanFxa1FZQ3dFaThjazBR?oc=5",
-  "ts": 1795791027,
-  "time": "Fri, 27 Nov 2026 13:19:46 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 2,
-  "action": "WATCH",
-  "reason": "Current Brent price reported without directional cue"
- },
- {
-  "id": "cffe895e7eb8",
-  "title": "Crude Oil Price Forecast: WTI and Brent Stall Ahead of OPEC+ Meeting - FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSjJLaE9XeFE5eE1COHRsTmtELWVwNmRaNEdYY3Y1N05LdldaTHduQ3pNWU9GNW1PR1VZY1VUYklndkRmdjFLZzZ1VHk1R2VaczRwXzlhdWJWSmF1RDRVZUduYVI4Q1JZdmVJRGpWY1Y3NHNCR2kzTE9uT21rLXZVbjVQQ1NRVXd2VkgzU0kyZEhnSEgyZ2NwSm10bFdyaDBQOVhsQzJYMW5kSWwwUHRYdW5pbkZNYXJQ?oc=5",
-  "ts": 1795791027,
-  "time": "Fri, 27 Nov 2026 14:14:35 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Crude price expected to stall ahead of OPEC+ meeting, indicating slight downside"
- },
- {
-  "id": "0f7413e07ada",
-  "title": "Oil Rises Fourth Session on Middle East Supply Risks; OPEC+ Meeting Eyed - News and Statistics - IndexBox",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2F6eUE2VDQ5VWt3a2wzLVV4bTcwdnBUMjhNYjBIWEE1Vm1Cb3ptREJLVVhjTXY4THJ3R29feldEZl9SN0ZNSFo3RnduY0pFQ25uYURVdVNfb0tLdExrNGZURVNoZmNEM290RGYzVTl5eExMQ25LTjBFemRLLS1oejd3STc4cWk2VXBCbG9CMW9YUzhjdi1Ddw?oc=5",
-  "ts": 1795787767,
-  "time": "Fri, 27 Nov 2026 13:01:12 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Continued supply risks drive oil up, favoring crude buying."
  }
 ]
