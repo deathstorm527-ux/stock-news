@@ -1,5 +1,31 @@
 [
  {
+  "id": "d045faffb225",
+  "title": "Gold Rate Today in Goalpara (28 Nov 2026) - Kotak Neo",
+  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MN0pzaHluZ0ZOTW9hdzhHNndCZThpQ2FDRnBLN1pFcFVOVGt0eGg3LVhkeGVhYVRUUjZndkppenNyaXk3NksxVC10Z0dFNC1MRlA3NUt5SDJsUDFQRy10Z1NETW9pYnZSY3VSZTVKaG5TZw?oc=5",
+  "ts": 1795877477,
+  "time": "Sat, 28 Nov 2026 12:22:42 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Today's local gold rate released; monitor for price trends."
+ },
+ {
+  "id": "17d1bf019d5e",
+  "title": "Gold price forecast: Can precious metal fall below  \u20b91,00,000 per 10 grams in the near-term? Experts' views",
+  "link": "https://www.livemint.com/market/commodities/gold-price-forecast-can-precious-metal-fall-below-1-00-000-per-10-grams-in-the-near-term-experts-views-11795874325765.html",
+  "ts": 1795877472,
+  "time": "Sat, 28 Nov 2026 20:18:12 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Experts predict gold may drop below \u20b91,00,000 per 10g, indicating price weakness."
+ },
+ {
   "id": "19151bf6f473",
   "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday - FinanceFeeds",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDM4Rnp0TTE1eXBWRlVNOVItZXcwQjVkMVozV0hlcW1Sem0teWIxUmlMX0JzdVZJTU1Lamw1WjJSOGlnUzZpZ1U0NHhRdTNLZ1VnWTFlbnlFalY0aUpsMEY0T2Y2eklaZVB5aVhFYUxFdU5mZkZBeDVtRGVNYm80YmMxMllhU19WTnFRd0x6VUQwYjloeGlCRGxrRlBnWFJySGFLWE1La3ZWS3M4bERNZUhxLWI?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 6,
   "action": "BUY IDEA",
   "reason": "Crude consolidates gains amid tensions, pointing up."
- },
- {
-  "id": "fece35e76dff",
-  "title": "2027 oil price forecast: Where BofA thinks Brent is headed next - Investing.com",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMUxLelk3cUJpUDNnOFJaTXJRa2ZqNUg4Z1lRLTIwWTNDd0pDMGppbjd5TE5FV1pQR0Z1Y2F1cWF1SWQzOVZqcmRfQTQ3MU1ab2JSSktyd19uS2JjanB0M3RibkxPeXpXbk9IU2VqT203cXpRMHVUeUVSREpZT1Zzb01VSTg1cks2aVFIRkpsaFpzMENySGdEdEpWWU8xVDJsUHdJdkw0b3huUDZPQ1g3SVN6WUtiZXVWdXc?oc=5",
-  "ts": 1795782869,
-  "time": "Fri, 27 Nov 2026 12:22:30 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "WATCH",
-  "reason": "BofA forecast unclear direction; monitor Brent outlook."
- },
- {
-  "id": "5fcf2f102874",
-  "title": "Brent Heads for 1st Weekly Gain in 5 Weeks - Rigzone",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1JPOXpWeURqdlN5NUZ3TG1YWU5TcWJuRnJVZVB0by12bGhWRFRPOEtMZ29vNXVPYnNUOWJGM3Izd01PNlE4M0NEWHdHMjBGeEZocFBPQXpKRDVRNjY5blR6dlZFcFRhbk5jRVJsZjktaFR0Zk11elgtSF9aTzlMOEtUTEVkS3kyQTZhYmdjVUVYYmFMN1ZsQ05YRktEdUc1?oc=5",
-  "ts": 1795782869,
-  "time": "Fri, 27 Nov 2026 11:32:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Brent points up, suggesting crude price rise."
  }
 ]
