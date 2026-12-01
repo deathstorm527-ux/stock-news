@@ -1,5 +1,31 @@
 [
  {
+  "id": "43719c8ba2e0",
+  "title": "Emerging Stocks Climb, Currencies Slip at End of Bruising Month",
+  "link": "https://www.livemint.com/market/emerging-stocks-climb-currencies-slip-at-end-of-bruising-month-11796083992453.html",
+  "ts": 1796085926,
+  "time": "Tue, 01 Dec 2026 05:43:11 +0530",
+  "src": "www.livemint.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "HOLD",
+  "reason": "Emerging equities rise, suggesting Indian market optimism despite currency weakness."
+ },
+ {
+  "id": "ed301b8e8e2e",
+  "title": "Brent falls nearly 19% in November as Gulf oil exports rise - Nation Thailand",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2QXVuVHJZRHRHNnRqN0YwUFM3aVd3V1B5Mk5KM2swUWl5Q0dXdDNMdHpZOW56Y0xmbXcyTlgwMVNYRGNyOXE1aVVad0VNaE5PUGh6Q0p4YXFROXFMRWpV?oc=5",
+  "ts": 1796085931,
+  "time": "Tue, 01 Dec 2026 00:12:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Brent down ~19% as Gulf exports rise, indicating oil price weakness."
+ },
+ {
   "id": "7ae007a5f7e4",
   "title": "Gas prices drop to nearly $3.50 per gallon, four states under $3: AAA - ABC23",
   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOQWh6aG9nZWdRN2xUTW96SUw4YnFCVm1GWjJtSm5pT053R0NQV1dRdHhFVnNfOGt0SFZ3S1E5Vm5ZczQxMXVSMy1ndExFV1BoTlF4Y2FqU2ZMZHBpdG5fcTEtQkt2QTdZWENKNmNxOXllODJEckQzX2UtSW9EV1pfQzZPZzUzUUowVkNfQWZ4N196MVJJakV1MXZ0Qm93ZkRlZzdXZEZyeS1Eckszd29yRjUyNW1uajFoc1pRaTJreFVTWF9FNjVkSVRhT2N5X0dDZXBSTXhkaXpjMDdkUExubkJ0VEpNbHFiNERmUWRnamxuY3FDX3JYY3lMY0g1bVhuY0t1OEdFWU5QUEtabGU4TUhn?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 4,
   "action": "WATCH",
   "reason": "Postal ballot could influence share price, monitor outcome."
- },
- {
-  "id": "84f617ffa3a6",
-  "title": "businessline poll: RBI seen raising repo rate by 25 bps on Dec 4 as inflation breaches comfort zone - BusinessLine",
-  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeEJ4NjFILXBoX3N2WTRBS0tNZDNsRjkycDVnUVV0OG9KZGhHd1lreElGUlJnc2xRZG55X2pjN3ZVeExLTmpOdllPalpLa3VNUGV1Y3pta2Z6SF9kdFlGQU9Rd3lmOE5EZThIVFBpZjdLQnAzcUFRRUpQamZkbVRsT1E3ejQ1b2tRMGt0ZlpSQzBBaG43Z3BETGVKcWJKM29ITUhaRklTa21heUlrNnVGeEVjWEM0cGEtYmF6Q1pPa1RBY3lTTy1RWC1Yd0RGNjhlbnZpbkI5cURkM2J1eVZqazUtQ2thWm9nUmhsZEZBRHJhR2RvSnVib3BEQTdnbmRoOHFB0gGKAkFVX3lxTFA5eUFlbnF6SDV0M1RmdDZOdTNJRmR3TTBhazlYcWJCWGJDdnNDR1ZIa0xyb0R3LWFzNU1oN083TXg5NnFzTFJ5T21Ic0R0Y2swbk1TaWgxMTN5OXl6dDNsQnQ3UTR4MmxQUFh3OWlBWmhtOFpUWTFUWlFIU2NkVHMzR0NKTmtfY3pGLWRENm0tbVN1QVFVRmpHU2IxXzgzZHlNazNOektPeEtKRExfdlB6dDFJZlptY3A0V003TG10MC1udkQ2aUhjM21Id0VqMDk3N21IQ1FSX1MyQzlTdmNUMEdRM3lrb09aQVByazBwOEJqbGd1cVhReFh2T29PV0RYRUI4emV4Z2xB?oc=5",
-  "ts": 1795980546,
-  "time": "Sun, 29 Nov 2026 16:00:00 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Rate hike may pressure equities, lowering valuations."
- },
- {
-  "id": "ad45e89bf121",
-  "title": "Gold rate today in Jaipur, November 29: 24K at \u20b912,801/g, 22K at \u20b911,735; check 18K price - Livemint",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWnVQaW1tTEE1Rmt6NkxPMHBKcjNVRHNGaG1oR19KbFRyX1hVYXJUcVBMUW1fWENmcERHeDRrN0xlU184emlvQ3JjOXQzQnE4MWxtVGpxWHBLNjYxRllGQmp2WVk3c0g0RVRzZGxLdlQ1U3c5OGlsLV9nclpETjZUeG5KZ2g1TXQ0dW80YjdURzJSakxwSjNWWWFZc04wdjAzZTVxamJYZnBCU24xcl9ob2dnRnZMN1ZzZXEwTlRBWHdrMW15NGJBU05YU3FYX03SAdQBQVVfeXFMTUxLb1d3bHVJc1VlNU0xV28zUUtxaE40ay1GWG1lZnRGa3F4S0N6UksyWHBMelBkc1ljQURRRDhEaXF0cWstYWRNTG5GWHJaN3Y5V1hRQm5pb1haVVdHYVJlNjBNaXRFaHdDTU1rTzREMmQ0LWJEdm9EbkQ0WDY4SkxvQ0NJNUFhaHUxLXA5SmkxQ3EyN0MxQ2YtWlFnWHExRkdUZXE4WnplX3pPWTFPX1pEVG5HYXdaMXpfeDlaTTZRTy1SdHdmS1d1ejlxNGlDamhQMEY?oc=5",
-  "ts": 1795976143,
-  "time": "Sun, 29 Nov 2026 13:41:07 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "WATCH",
-  "reason": "Current gold rates provide price reference, no clear direction."
  }
 ]
