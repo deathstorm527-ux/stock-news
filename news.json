@@ -1,5 +1,31 @@
 [
  {
+  "id": "aa35f7380b98",
+  "title": "Gold Rate Today in Rajkot (04 Dec 2026) - Kotak Neo",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HOGYwT28xWEpOZTZmejNVcFh1azVqNWhpcmFwWDh3ZTB0TWREaXdIeXNZNGVka2dnUGNlSUJwMDJDSGdGNk9mRHo2QVJsUXhHalFkMDF1cWpZMDZRWTNmS1pwNjk5X2Y4a3A5R0Z2Zw?oc=5",
+  "ts": 1796423137,
+  "time": "Fri, 04 Dec 2026 18:45:54 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "neutral",
+  "score": 4,
+  "action": "WATCH",
+  "reason": "Today's gold rate in Rajkot shows stable market conditions"
+ },
+ {
+  "id": "84310ad71d7d",
+  "title": "ED Conducts Multi-City Searches In 1,198-Kg Fake Gold Export Scam; Seizes Assets - ETV Bharat",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQczlLbWFSZnFKZXVYTHRXdDJjMjRvVjdTS0dmSHhPR3Rrdi1fVVBIWVJKSW9yekFNTXA0a1I3REtiYTc5NFY5NENSNGZGQl9fQVZsRjFULVNYMllDeGpwal9zM1FqY3lpbmlwbVpOQndweURZajJZbjlnYTd4SHo0Q2tCTGhNb0tQYjhVWW5xS1ZXejJrSHRCREUtVHJSa0I4LUFPMV9NelM3dXRrenROQ0ZFYkM3Q2lSRWVDQ1ZmXzh6ak5YaFFF0gHMAUFVX3lxTE0zVHRKbUl5YVA5RmI2S2s2ZE5QU1ltWGloWTZ4OUZYb2FLdXVBQTFxNUZMSTlMQTJjNU1TbmY3RXNkRzF0N0tUSzlCdlpWajUwNGhYbkliWVhYUDEtQjQ3R2FGN2szNHNoVGRZblJLTFh0ZDMwMl9QYWpRU2M1YmtSYkxGdTVtVlBFekp1cklvU1UweWJXSzdqWHozaTlLUTJxcnBiSGE2amR5ZTdnaG9XNVNYTi14Z3VqOU9ta2hHOFBLaE5tUXAzd1FicQ?oc=5",
+  "ts": 1796423134,
+  "time": "Fri, 04 Dec 2026 21:47:46 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Fake gold export scam raises concerns, may depress demand and prices"
+ },
+ {
   "id": "29f92c5e5801",
   "title": "Gold\u2019s recovery faces a critical test as the Fed and inflation take center stage - Kitco",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTV9PN0Q3QVI0RFJOSTN4QXd1cTBwUEpRckdaY2d6cGVrMzc3U254SFFsM1NvQzNoNGtHRmNuZEtmTkdyeXZtZUU0R0hLWVlIV3VfYzVGWVdFbGY2Z3Y4TEE5S3F4eW9oc3hBdGt6ZHRYM2E2bVA1Wkd2YmdFZ2UwVGxpRWhQQU05ek9vWWRXRlYwVS1yWWd6V3l4SENuWERod2JrVVdyd0RyeE5zZDBuZGNzU25EdDA?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "V\u2011Marc settlement, limited broader market effect"
- },
- {
-  "id": "a56e5a8606b2",
-  "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-  "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
-  "ts": 1796306596,
-  "time": "Thu, 03 Dec 2026 19:19:43 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "SEBI eases InvIT conversion, may aid market liquidity"
- },
- {
-  "id": "d147572b937f",
-  "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-  "link": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
-  "ts": 1796306596,
-  "time": "Thu, 03 Dec 2026 19:21:42 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Morgan Stanley lifts NSE target, indicating upside potential"
  }
 ]
