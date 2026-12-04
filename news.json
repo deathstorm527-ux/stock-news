@@ -1,5 +1,57 @@
 [
  {
+  "id": "6dc17859cffd",
+  "title": "Cushing\u2019s oil inventory slipped again while US rose in past week - Oklahoma Energy Today",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemtiX1V6ZHVMbWtCLWk0RXFrcUlXS3FYRlFlR0pHX211NGNfZDlfemZfSmhsSmQyX1MyX2VNSWJDZ1NNMDQ1TE9yVmRMbWhvRl80Z05aaWZGY2tYRk9udGpHWFIyeEVDczM3cVhDWGdSZGFHTXpyYkNjNnNoeVBZdHlQREdNbHNBSGRrY1ZOVFRIZGFOTkozVUphZ0xEbjQ?oc=5",
+  "ts": 1796411294,
+  "time": "Fri, 04 Dec 2026 18:43:02 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Cushing inventory drop may lift crude prices"
+ },
+ {
+  "id": "fb9e9e6d7b41",
+  "title": "Why is Crude Oil WTI Futures sliding today? By Investing.com - Investing.com India",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUJZaXdDMEhSNnZ4dE1tM2IzcWFkY0x6OWo1OTlzejExLXZneDlibThfWW5nd3p5RE5kd0lFcXdoMG04S05fd2luRXY1ZWl4U2VKS2VpRTRidEVucnBiNGpqV2lvV292TTJ3dGFxVE16eXB0dHBJQ3o5dXQ0YUlEUGFHbi1JQlJxa3g3M1FudzFLVVhjSFdzVS1PZFNlTWZvVUFuRHF3?oc=5",
+  "ts": 1796411293,
+  "time": "Fri, 04 Dec 2026 12:59:13 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "WATCH",
+  "reason": "WTI futures sliding indicates downtrend for crude"
+ },
+ {
+  "id": "b0a21a3830ab",
+  "title": "Sunil Jewellery, Shree Kalyan and 2 others under ED scanner in fake gold export scam probe - NewsMeter",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTW5zQnhpay02VVNBU2h2SUZPUGI1SEtiQkVFMXRYa056RzBJVDZqOFRxY1F1d2hocTA1cWM5X0Z5ZlNBY1JSYnNTVWVSbTgtLTBMWVBtR2VhOHE1V2pnOXdKYkhLRkZzdWg3NGhERThhbi16dUV4TzBXR19kQTZMUXB2X3dDXzRheVdvQWRpbi12RG4yWGVOMlFOQVF0aldpbXptcVVfU0JVYkloclVtdHk2Q1ZXQQ?oc=5",
+  "ts": 1796411292,
+  "time": "Fri, 04 Dec 2026 11:50:37 GMT",
+  "src": "news.google.com",
+  "stock": "KALYANKJIL",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "ED probe over fake gold export raises regulatory risk"
+ },
+ {
+  "id": "2b6ae4798ec9",
+  "title": "Bank stocks steer market gains after RBI hikes repo rate by 50 bps - Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV3JleVlDZ2wweWsyb3JrVWZsYi1Ud0JGckZPRUhjcENfNEE1WFJCc3RmczZRUXlyVzQ5LU5mN0d5TkJ0UW5tQlAzSldlRUVubUxRbU9kM0E2OFJfbExQUzlvTERvODZCa0dfTFVsZzAtZFpQVFRMazh0eEF3TU1GeVphVjBMS1MxeGVNcnp2LW1nbDlQMDduVm42UHY2NHBuV0paRThKa05RN1VrN1BTMV9UQ212RkJoakxIRldfRDVmalJiczg0VUY2UWU4QdIB0wFBVV95cUxPWWVYN0N1Q3VyWGdWLWRGVnRyd3dRazlNcEFqWnJxU0FhTVRPT3dpRWNzWERORkFHV0ZocWhCYmFFV1Q5LWxlRDllbUMzR2JRa2ZJTTNKNmNaMDlFQ1RUeU13NUlpNjlHM205S3NVN2pfQmlQcGxfSldFbkF6YnphdjRuOE1YZElndnV3RGNWVFFrUFYtSmQzMTdZQ1RnY0hMdGRpYlBPMjF5ZVpsN0otZWphVkoyNDFOVkkza3RNNlJTeFgyX05xRVVaOXo5WHljdG5z?oc=5",
+  "ts": 1796411290,
+  "time": "Fri, 04 Dec 2026 17:51:57 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "WATCH",
+  "reason": "RBI rate hike pressures equities despite bank gains"
+ },
+ {
   "id": "a8fa4a66f24e",
   "title": "Oil prices drop as rising supplies ease fears of Middle East disruptions - The Eastleigh Voice",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWDU3aDdDTUxBWHcteG44WS1CX3ZvU0xNdzlDeml3TmkzQkZFT0E5MnJ3WFFZWlVCcEJIOG9nLXZ4QzdteVdrZ1ZFd3JGVk9YR2RQWXRDMm1rLTIyMURTbjFfWGQ0OTFpMGhGeklmRWRYZWx0MUZWVmtZRkc4eDViMF8xZ2lGazdpUERiZm1KSDZhY1AzM0YtLVRBam5LS1JMQ3d4OHl2R2VSQmN1VjZvTG12SXVwNXprcFByYWdjNDU?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 7,
   "action": "BUY IDEA",
   "reason": "Zomato AI platform could boost earnings, supporting ETERNAL growth."
- },
- {
-  "id": "0e693956c025",
-  "title": "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data - Moneycontrol.com",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNFA0ZGx4YjVITGZsUlBzM0ZEVkJQV00xRmdlTXFXamMtaG1xQ3NKcTF2WkZoNEpwNTFzeVROSlZMaHBqcjJRcnl0NFlLc3dEd09sYW95c00zRkY0NkFjbFJ4QUdCVVd1Z2RYREhUbTV0b1NpOEtDZEVxbVd6R0ZRMWNua0dVR1ZqWWl3WlVPN2phM05WNkMzZWxCTzkzQmJobG4tcVVBeWE3RHZWeG02QkR5cmVqb0ZaaVdhbzliVGwyYmVZY2hsbzdRZi02X2Q5RExiTXNxRHo5bjFlZ1RPdXVmVnlwRXA4eHpGT2FoMmdFTzJFcW5xc0pua9IBgAJBVV95cUxQVkdPbjFHenR6RExmWG9VR1I3YTZFRERfdDhZOGxEd1otd282TU41UFA3dTFWUXZ5WncxOUs1ZVJ4UElWTVYtNjJ6TE5WNGptN2pYT0RPWWFvQnowNy1aMXVoLVJRNE5wbDUzUGMtbE8zeDh2enVsS1Boc2FySkFoWVREX1A3cGRlVUZMZ3dFUGlmZnVRMURsS3VyRzBRX0VCMkJBeGhQRWVZMWdJZ2s5c1dyZmNLaFpVeU92cHhpNUVxeUt6OXN2cjAwVjdzQVN0azhxUEJmdmM1YzB5Y3JkQVpLRkFrOFJTdTEzUGZFM2lCa2JnU0JFa1hmaTF1LWxh?oc=5",
-  "ts": 1796266510,
-  "time": "Thu, 03 Dec 2026 01:43:59 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bullish",
-  "score": 8,
-  "action": "BUY IDEA",
-  "reason": "Gold gains on weak US jobs data, supporting higher prices."
- },
- {
-  "id": "0e693956c025",
-  "title": "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data - Moneycontrol.com",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNFA0ZGx4YjVITGZsUlBzM0ZEVkJQV00xRmdlTXFXamMtaG1xQ3NKcTF2WkZoNEpwNTFzeVROSlZMaHBqcjJRcnl0NFlLc3dEd09sYW95c00zRkY0NkFjbFJ4QUdCVVd1Z2RYREhUbTV0b1NpOEtDZEVxbVd6R0ZRMWNua0dVR1ZqWWl3WlVPN2phM05WNkMzZWxCTzkzQmJobG4tcVVBeWE3RHZWeG02QkR5cmVqb0ZaaVdhbzliVGwyYmVZY2hsbzdRZi02X2Q5RExiTXNxRHo5bjFlZ1RPdXVmVnlwRXA4eHpGT2FoMmdFTzJFcW5xc0pua9IBgAJBVV95cUxQVkdPbjFHenR6RExmWG9VR1I3YTZFRERfdDhZOGxEd1otd282TU41UFA3dTFWUXZ5WncxOUs1ZVJ4UElWTVYtNjJ6TE5WNGptN2pYT0RPWWFvQnowNy1aMXVoLVJRNE5wbDUzUGMtbE8zeDh2enVsS1Boc2FySkFoWVREX1A3cGRlVUZMZ3dFUGlmZnVRMURsS3VyRzBRX0VCMkJBeGhQRWVZMWdJZ2s5c1dyZmNLaFpVeU92cHhpNUVxeUt6OXN2cjAwVjdzQVN0azhxUEJmdmM1YzB5Y3JkQVpLRkFrOFJTdTEzUGZFM2lCa2JnU0JFa1hmaTF1LWxh?oc=5",
-  "ts": 1796266510,
-  "time": "Thu, 03 Dec 2026 01:43:59 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bullish",
-  "score": 8,
-  "action": "BUY IDEA",
-  "reason": "Gold gains on weak US jobs data, supporting higher prices."
- },
- {
-  "id": "3f4946a4f2a2",
-  "title": "Oil prices hold near $95 per barrel as Iran attacks tankers, threatens Middle East supplies - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNd3RUQi0yNmRQYllnWDFxSWptLUtaUWFjZkJsWjVuV3pSb1U4dkxOMElBVFQ2aFBWcTFpb1cxT2ZXOXoybGNpUGs0YWNqZFpZem9ZMF9HeGhtMmF3S0xYOUNGWUhPRVZtNE1nTXBZb0stQkRlbXliaWktR292OWdmVnlKYVFCNjI2VDVhblJHYzVheEpZaUR6alNGa25BNG1QVmZFeFQzZ2tpQkRrbHVsRlRQUW1hSHNvU1pOVU9BZnhtby1xbzNBb3NjWktTZ2JaRVFwcGVSVjIwd3BSNzdXVmJNOU90ZVhwcWFfT0ZxcGVkR2dRdVlOU2hEWnF6UXFVajVCNTA3MkJuM25JZkc0WNIBlgJBVV95cUxOVjhvUlVVdlQ0S09RVzF1OWhWX1IyNmgzNUZ0QjQ4NVVyM05iNFNSM2lnb2JNRXhTZHJTUmJfMzIwdV9ySEExeG8wTWRsV0diOGMzMEN1dHFjTFZ2MlJUdTIxYlBOazhyX3dyZlQwbkpIV0t1X3BMM1Z2aHNFN1V0TlRMSkdVOUJ3cXkxRnZKNU5laHR3UUsyLVR4aWo2NjdLZ28tbVR2aEpQbVZGR01kNEdmY1ktYVdxejRNVTFWR2tBd0VuS3NtUEVSYUFpN1ZSdThIRWFZR2Z6enUyVFJjZDRSbFRDUWNqSEd6Zl9MR0JEX1VNWUFEa3NCTjJfbzhIVENZenQwTzRKVnc0YllzdmJ3R0ROZw?oc=5",
-  "ts": 1796266510,
-  "time": "Thu, 03 Dec 2026 02:21:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 6,
-  "action": "HOLD",
-  "reason": "Oil steadies near $95 despite Iran tanker attacks."
- },
- {
-  "id": "cb11db83c9be",
-  "title": "USO Oil Fund Rises for Second Session - Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeDVzODlJV3JXaWFfS1I2QmRmdTZTX2d6UmVNLUdDd0luNEN6S2VjRnl1QzNuc1NTVXZLSFBBSDJ3RzJLWk04a2loZmlPUGZBdzdGS28wSEgyZWZvWGJpT2R2d0pVWFlQbS10bU9LRWhWbFpaRmxCRDdNYjEtYU9EdVFQeGwtZw?oc=5",
-  "ts": 1796266510,
-  "time": "Thu, 03 Dec 2026 01:49:52 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "BUY IDEA",
-  "reason": "USO fund rise signals continued oil price strength."
  }
 ]
