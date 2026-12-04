@@ -1,5 +1,57 @@
 [
  {
+  "id": "7c5861bc2dc9",
+  "title": "Oil Price Forecast: EIA Expects Brent to Fall to $77 by Late 2027 - Coinpaper",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUllkRFhNbFVWc2RCSzdteFdoQjl6OTBmOXRpSE9wOUlxTUxyQURHZDRKNEtTX0VOeXl0NWhDRG9kWm42Q0FxLWNEcmdNbVRsdkFEQnFXZ0JVZExGclhveEdxc1l0VUlUTnFaY1RqS2VCOEVxOGhnZ2lXX1lFa3JRSXJtUzJVazFGQnIwUWFCNXpydGtjTEE?oc=5",
+  "ts": 1796415492,
+  "time": "Fri, 04 Dec 2026 19:45:22 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "EIA predicts Brent decline, pressure on crude prices"
+ },
+ {
+  "id": "1548aa2d936e",
+  "title": "Kalyan Jewellers announces Dhanteras offers - The Retail Jeweller India",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNFRlQmpfTkVrRE1ZMC1uRWd2VFlCQm9qV1ZRWm1FV20zLWpyc3Rza2U4R1N1eUd4RE5ESXB2dHktMjVWalJtaFRGV2pLTDN0cUQ3djlmeGktbDlXOFNVa1d5YUxiSmFWUzh0c2I2MlMzUU1KZ2VpUjhMQmUtSjN5Njl3?oc=5",
+  "ts": 1796415490,
+  "time": "Fri, 04 Dec 2026 16:10:39 GMT",
+  "src": "news.google.com",
+  "stock": "KALYANKJIL",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "BUY IDEA",
+  "reason": "Festive Dhanteras offers boost sales, support stock"
+ },
+ {
+  "id": "f6d8e48d38b7",
+  "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+  "link": "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html",
+  "ts": 1796415488,
+  "time": "Sat, 05 Dec 2026 00:54:50 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Gold gaining on weak jobs, rate outlook improves"
+ },
+ {
+  "id": "144f60be47e6",
+  "title": "Oil falls after US employment declines, crude inventories build",
+  "link": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html",
+  "ts": 1796415488,
+  "time": "Sat, 05 Dec 2026 01:03:08 +0530",
+  "src": "www.livemint.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Oil price down, intraday crude likely to slip further"
+ },
+ {
   "id": "9f1483ab0590",
   "title": "Brazil's trade surplus rises 33% as higher oil prices boost exports - Reuters",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOUtvY1BDS000WFoyZ2dONVZKamxjUUMwRUl5YWRUTTE5M3Z5SlZJaldvM1RPMVM2T0gwVmFPUWtxNGlMMWUzY3hmNEFocDBKdnVkZi1SZElpZUdBSmZoUEVwTUowUG1PajFxTVRfckwtdzFUYVJ6NmZPOW1uTV84SUIzQTFkWGkwMmVhZnB5S3FtR2I2Z0dmSVZmZ2hWU2VCNlRNRFEyNHhRVkE1UGtqckJqOA?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 7,
   "action": "WATCH",
   "reason": "Brent eases, indicating downward pressure on crude prices."
- },
- {
-  "id": "3f38a81c84c3",
-  "title": "Again, oil prices rise amidst local price fluctuation - Daily Trust",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTnVwV1FRVHBEVlVfQ2R5V1BpREhxOEw3d21YS3V1LTNxRzJ4MU01YlR1b3lJSzJFaklkRXBpSUNmU01IYWNwcnF2UjFUdGJ6SUdEYzRHOFRGTGRQcFM5eDlmQ19iX3NORTlpeTNVYjUxTS1XSjRFZlFyUGlRSldJZnVR?oc=5",
-  "ts": 1796282893,
-  "time": "Thu, 03 Dec 2026 05:57:51 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "BUY IDEA",
-  "reason": "Oil prices rise amidst local fluctuations, indicating upward move"
- },
- {
-  "id": "312504927f6e",
-  "title": "Oil prices fall despite supply risks through the Strait of Hormuz \u2014 OilPrice - UA.NEWS",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeE1yX0RtamtoQ0FTRXlUNjhXZ0EwSk9vUzhSNGtfQkN5TDJYcVRvS0pSbEF6TEhHMEcwbG1ENkRoNnVIYUxMT29raTRfRjJ2dnVsVHU5bFoxSkpUQWJCSldIZnlJSHlPeGtSaFg2cmZGN295MVFka2pULUFMdGZfQXllM3JLam56MmJwcFI2OVRqM0RDTEpwNUV6VmE1RnRVaDdHd1pVQU5rYUMzcTdnWmRR?oc=5",
-  "ts": 1796282893,
-  "time": "Thu, 03 Dec 2026 06:22:43 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Oil prices fall despite Hormuz supply risks, price down"
- },
- {
-  "id": "3a03e8982407",
-  "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall - CommBank",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOFlEeE1JN2RYX3FJdThrdi14V3ZERE1DSEl6RmlLbWNBUnR1Z0lScmVUQkVpMHp6YWlOSlk5U0g3RTVYQ0hFNl9mOXZhOXljMFlKUTFjNlpjcjB5V0NMRmhtUnYwcE5yenFWVG9veGFmTERXX1hPUnV2MHI0S1BsZElXZ3gwWlY3UjZSRTlHTnJFUTM2Tl9qN044SUtDZ29VbXh4T3ktX1B5TVV0eWc?oc=5",
-  "ts": 1796282893,
-  "time": "Thu, 03 Dec 2026 07:01:41 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "HOLD",
-  "reason": "Oil stabilises while other metals fall, price steady"
- },
- {
-  "id": "2e5b8c005c26",
-  "title": "Energy markets adapt to the Hormuz shock - GIS Reports",
-  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WaFZwX3N5SjBrUG5ZSjdTRl9QYkFnXzN3Yk1TSFk1S1RFb2cyTDRFT0tLb1NDVTQ2STJKeEoydzBSZ25UM05aYmFfbDc0QVJ4LURhOVlxaFlsUHBZcjk5eGhzY1ZRYjJZ?oc=5",
-  "ts": 1796282893,
-  "time": "Thu, 03 Dec 2026 07:00:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "HOLD",
-  "reason": "Energy markets adapt to Hormuz shock, no clear price move"
  }
 ]
