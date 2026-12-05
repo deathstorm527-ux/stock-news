@@ -1,5 +1,18 @@
 [
  {
+  "id": "112da2bc3cda",
+  "title": "Iraq\u2019s OPEC+ Quota Clash Deepens Divisions Hidden by the Iran War - Benzinga",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3hxQXZ3OWQwQ0ZkNXA3NTN2QWozVVhuTDYzRU9YQVhubUc3bFdsX2lmUVBPZG1JNFhreERONkNtZVR4eVNPdlItSlNEZFpNU0xPUktod1FaaVM4QjVHM0p6emduM0dyZWpRX3pQRU05WlJySkF0MGtTQ04wUml0QWdCS3Y4MlBwdm5nRnYyanJ3VVY0X3FQNXJTb3Q2NTdpRHhaVzh3eTlSamV1TnRGbEFxN1I0Uzg?oc=5",
+  "ts": 1796493621,
+  "time": "Sat, 05 Dec 2026 17:45:05 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "OPEC+ quota dispute may increase supply, pushing crude prices down"
+ },
+ {
   "id": "0c5fa00263de",
   "title": "Best mutual funds to invest in 2026: 35 funds compared across 7 categories, with live returns - Myinvestmentideas",
   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40RnRaTlJBSWxFVDdNZXJPcVB1VGF4M0h3ajhDYWZlZjFncWdMazFVX2hLRUp4amtsWThkSHdNVXpQYUp2NXZHU2JDU0szQTBlY2gtVTFyQ1dJS3h1MkpxcW5DcVY?oc=5",
@@ -5185,18 +5198,5 @@
   "score": 7,
   "action": "BUY IDEA",
   "reason": "Sensex gains signal bullish sentiment in Indian equities."
- },
- {
-  "id": "1edf032c4dab",
-  "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls  \u20b93500, silver crashes  \u20b99500 ahead of US Fed meeting; key levels",
-  "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
-  "ts": 1796384794,
-  "time": "Fri, 04 Dec 2026 16:10:35 +0530",
-  "src": "www.livemint.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Gold price drops sharply ahead of Fed meeting, indicating bearish momentum."
  }
 ]
