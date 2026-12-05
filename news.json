@@ -1,5 +1,44 @@
 [
  {
+  "id": "ee972ccf35ae",
+  "title": "Eni Starts Drilling Jun\u00edn-5 Oil Well in Venezuela - Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2VUd1FBSjZydDM2SEF6WGYwSFd6UVBGZjNQYUgtcDBrNFBINmVwOUJXaWxqeDVLaW9JdFFhczBVLUJnYWtlZXZwamYxeVF2Njd5cE1PUG9GY3FUVk5feExYMnREbUdsRXlreE1GSUxpeUFSd1lySnFGLXYwQXZpQ2ZzMlk?oc=5",
+  "ts": 1796484342,
+  "time": "Sat, 05 Dec 2026 14:38:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 5,
+  "action": "AVOID",
+  "reason": "Eni drilling adds supply, pointing oil prices down"
+ },
+ {
+  "id": "7c4b72d88532",
+  "title": "Sensex jumps over 400 points, Nifty nears 25,700 following RBI's rate hike - bfsi.economictimes.indiatimes.com",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNjNBUWpwOG8xTDdUdFhsTnp6WFplMVJyWXhkaW45dmlLOHVtaktORVAxVk51QXpEbmlRWUJsTkxEX1VtX2hBdkFNY01YVENIUU9LR0JyVURLRXcteElwUkdqS1NuQU1hbUNRZlZBeFZXNGlpcjR0Qm1LUHk0Y1didGxHS1ZFUzU5a1ZyRGw3OGt2ZmFBcWlXcjZBYmp3SV9QYmVMM2JsV2t1UUp2V3U1ZGh2MmJBdFBsSkhad1FNSWstRzQta0xWeUtxLXfSAdIBQVVfeXFMT1REdGJTRGN3MXZWaDZGenB1eEZ4RXdvT2kxVFAyMHJ3WF9uTlpRaG1EelVHWHJvMEpLamg5cDVnd3lHYzdvbTJKNWVfS3BLaXJfT1QxTUoyQkhwQUxsUk43VmtnNk8zcmtsMi1oZTBlMXZ2OUJqbDBEYlFLOW1mZ0NpNnpiOE1oZ3dmSW0wcXlJTUk1NV84czNGaHk3Nl9zT2RXZ3lNN1pjQlotRTV6YTZpZWhIN1NFTXV2b3RpSk1OTjFyWGs4eUpLaHdsaGtCS3Fn?oc=5",
+  "ts": 1796484342,
+  "time": "Sat, 05 Dec 2026 15:18:42 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "RBI rate hike lifts sentiment, Sensex jumps 400 points"
+ },
+ {
+  "id": "e2d05cadb949",
+  "title": "Fitch: Oman Hydrocarbon Economy to Grow 12% in 2027 on Hormuz Normalization and $70 Brent - News and Statistics - IndexBox",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdkF1REhwMFI1NmJvLTQxNmF5ekhlTzZUNlR4TV9KUFBLelNjeWJBRGRKcXJqV1dDSGowV2N3c194R3FFOW9sWXg3QlhwWnZuRDM3dm9fN2huQVdtNUtQMUxYdzhRNnJRdktseURXd3NweHlHbmFDZ0RINmQ2QzFFS0phMWNrVHV6elE3cTRTZ25MeXQwMkZsTjBn?oc=5",
+  "ts": 1796484342,
+  "time": "Sat, 05 Dec 2026 14:30:28 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Normalization and $70 Brent suggest oil prices moving up"
+ },
+ {
   "id": "cffddac3973d",
   "title": "WTI crude oil prices finely balanced - FOREX.com",
   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObFRnLWpmdzhsSUxucE50MzgxX2tFemhYV1lxYW9iRlRGZDNIRkExckdudHdka3VSTkIwOHNqajE4UHA4RGdEa05kd3Z5a3F5a3c2Q3lwVExUcGlVUUNURWREOVhHWWJsdE94RUo0YnB4QXB6QnhWOW1nLXVfc0ZsNHdVMnBkeDQ?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 7,
   "action": "HOLD",
   "reason": "RBI rate hike lifts financials, market gains"
- },
- {
-  "id": "8f3ced8a0b1f",
-  "title": "Sensex rebounds 430 points, Nifty tops 25,650 as RBI\u2019s rate hike boosts sentiment - DD News",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNm5XMmJNRFJRaEUtWTIzSmNhc2c5ZVZ4eTJCV2ktbFZTUk1Od3Flc1Noc0hrS1lHVTN2TnBmbDBjbU04eGlmOWJLaEI5VXZLSDE1VTljNENqd2dSUXJnZHAwcHk3NDNjZWUzVS1OZXByUHY3R21ITTlFQ1FQdzF3ZjlrZGNQSmlGcWtVUkcxQlI2TDBubkN1YTdabEZIZXE3aUN4UElqYw?oc=5",
-  "ts": 1796380993,
-  "time": "Fri, 04 Dec 2026 10:39:55 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 8,
-  "action": "BUY IDEA",
-  "reason": "Sensex up 430 points, positive market momentum"
- },
- {
-  "id": "4220c0f18329",
-  "title": "Gold, silver rates today 4 Dec 2026: MCX gold falls  \u20b93500, silver crashes  \u20b99000 ahead of US Fed meeting; key levels",
-  "link": "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html",
-  "ts": 1796380992,
-  "time": "Fri, 04 Dec 2026 16:10:35 +0530",
-  "src": "www.livemint.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Gold price drops \u20b93500, bearish for gold investors"
- },
- {
-  "id": "eb4025aad8b3",
-  "title": "Iran hides among smugglers' boats to strike tankers off Oman - Reuters - Iran International",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WSTNiVmtFYWhvZHBIMHRpYnd6WEpWZ2xxODNhUW90eHQ1cE5YYlMzZUZBUHJybHBZejlldS16LWhQMVNYRVZGVGtGd19tQlhhZlE?oc=5",
-  "ts": 1796379944,
-  "time": "Fri, 04 Dec 2026 10:07:20 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Iran attacks raise supply risk, could push CRUDE up."
  }
 ]
