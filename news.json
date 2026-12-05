@@ -1,5 +1,44 @@
 [
  {
+  "id": "1bdf7ffda457",
+  "title": "Saudi Arabia cuts oil prices for Asia for third straight month as global crude supplies recover - Moneycontrol.com",
+  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOXBxZUdxMUxqUXpIa3UxSjIwMkZuY3FoSmt0MG1Oc1IzcUxUSlh5ZV9xeWF5QnFrZU8tZFJYT3Rsd3RIYjRhTW5nXzhlVDlQWVIzV2lGdlg3VktCdjdxUGlFTGs2ZlF3WFVPSjBnNUhkczBnZVRDREFTVk5jeG1WM2FxNlFEakJEN21VWlFXNnRRa1J0b1h4dEctcFJQcC1PYkxkamg1NklnTXpGS1QxRkx3VzVjYXdhZUFVOHJZb0s3Ql8zSFhOYnBBZ3lEVUxyU3haYXdfMHdwQkM3WjVWdWZfR1dOdVk?oc=5",
+  "ts": 1796467260,
+  "time": "Sat, 05 Dec 2026 09:13:26 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Global supply recovery, Saudi cuts Asia price, crude expected lower"
+ },
+ {
+  "id": "870a4bd9e060",
+  "title": "Saudi Arabia cuts crude prices for Asia for third straight month - \u8054\u5408\u65e9\u62a5",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXdDOGNRMl9HNkt6Si1vM1pibEFHcVBjUWFobHc3U18tRWdWNHh3S05Na1hKb0NLM2xRYm8zOEZPczRuZGZwY0RUNmRNVVh6NHdnNnhCZ1BKcFVGVW1BaTU0c2czSE5FWktBSEZaamd2ZmMza1B0bW1qVERobkUwQUFhaEFjZ20xLTkybEtZRF9wTi1HeVZLSVFna3I?oc=5",
+  "ts": 1796467260,
+  "time": "Sat, 05 Dec 2026 09:48:47 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Third straight Saudi price cut, signals further crude decline"
+ },
+ {
+  "id": "b62e6fdd9e08",
+  "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs - Investing.com",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaGhoV002QnRXd0VmQmx1bW5VMlRucTNJd0s0bmEweFpBcmJ6a0FMMl9IVUZQcVNSNW5yVklqa3p0bnBTSExWMDAwdnktZjdpc2VzX2NndWFqVncwd1Y5ZHp3Szlab2lCNS1lZloyb09zajB5NEFVd1ZWd2lZRDRXbEpXS1JvZEdDdEZQWE93RFN5dlBfVzEyZnJVVkZIWG11S1VfaGxESlRkeTk1bW1JOWNYbENUMDhtRUlqY3RLU2E?oc=5",
+  "ts": 1796467260,
+  "time": "Sat, 05 Dec 2026 09:27:35 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Saudi cuts Jan oil price, likely pushing crude down"
+ },
+ {
   "id": "ac4e1734dccd",
   "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week, silver also surges; key details - Upstox",
   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY1p5d2FvUjQzcXg4YXZZQ2xjM201M3haYkdzV0twbVBudVRaS25OT0tRVzFwYWY1Q0ZiYTVjdno2ZUlPWUk1UDJTa0dYWXMxVGVEc09Vd1BaME9oS2lhT0hnTE16MEtma1NGZ05qYnc3TjM4eVBEYnFrMjhNbzQ3aUpaSUlvelNvTEQwRWJ4Q0o2TGw4aHh0ZTFEd2FQczhINUhkV2dXdi1ockFrNXlfb0YwazlLc2xzTWliWFJlWldPbUxzUkRkbENwSm14X2Uxa2lNdFJIV2szSUlYTG9sWThYeG5ENVkyRW14MkE2ZlhPQnNjMWVN?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "Record US output may cap crude gains."
- },
- {
-  "id": "359837d6634d",
-  "title": "Oil Prices Slide Despite Escalating Attacks on Gulf Energy Infrastructure - Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPemdJakU2Q0dOcHJBdTI5ZklXRXJ4bDVtUlpOeVV6WnowUndqR2JCOWpSTTZ4SFYyVGE2VHVvaEFzYThnV05penhTWWlsQTRHY01sMi1xS0tyZEMyajJrYkNmaHFkeHV3UEc5aXN5ZVNfVVlmRFBZRWIwaVFKdGF0T1Z3SU1WQmdWNTZVQnRSNER4b3lmY1M4Z0ExdGxxa0tMY3pzWGw4LVMxbTAtVDVNcTBlc1ZrM2tTRS1Va2NnS2VyVFhjRjAweNIBzgFBVV95cUxPMXAxdmx6VVdSX1FLMC1pSnNSb3VKdVpCT25VTFR5QkhrMGdHcVZnRDMxeWdibWs3ZC0xZ0gxRUQ0OVdQWVpJOTRhT1FCVGlEMGpvWFJremF6Z3Eyc0k3UW02ZFBDd2dKSEJTLXEwS2poWnZUX3hIWjc2VE9pMVF0bkw1YzdqZURZRjNZZWZvVVZCZkZoWXFTbDJEQ1JHZWFTeFBFTXZXQVhFcGxOcjJqQXhYQUVXRzV4Q2Q0YXI4V0Z5N0xHbnFtQjZvSDkxQQ?oc=5",
-  "ts": 1796365976,
-  "time": "Fri, 04 Dec 2026 05:45:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Gulf attacks fail to lift prices; slide continues."
- },
- {
-  "id": "67385593eb56",
-  "title": "Oil extends decline as rising US supply offsets Middle East disruptions - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-  "ts": 1796365976,
-  "time": "Fri, 04 Dec 2026 04:43:51 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "US supply rise pushes crude lower despite Middle East disruptions."
- },
- {
-  "id": "8cae23705d30",
-  "title": "RBI MPC meeting rate hike decision today: Bad news for loan borrowers; 50 bps announced by Guv Sanjay Malhotra in speech",
-  "link": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-rbi-raises-repo-rate-by-50-bps-to-6-second-straight-hike-announced-by-governor-sanjay-malhotra-11796355957851.html",
-  "ts": 1796362291,
-  "time": "Fri, 04 Dec 2026 10:04:26 +0530",
-  "src": "www.livemint.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Higher inventories pressure oil lower."
  }
 ]
