@@ -1,5 +1,31 @@
 [
  {
+  "id": "34b8a1f6775f",
+  "title": "Explosions and fires reported on five oil tankers in Strait of Hormuz - Operativ M\u0259lumat M\u0259rk\u0259zi",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOHhkazJJTGZtazNvVTRpcDktZkFmZ0JhUkpBdmNhVmNyYl9fUGdySUpQX2tuQ0pSV1dNN2d5QnY0dDhMQmNzYjlBVGYwWFpUMkJQWXJtaTBJRTZ2TDdldkdIeXp1MHlMeWFxUklCeWxIczc4Z3BFYkh3RFZqLU5XZWNieVFGN25PempPQ0pKT19ZQnFHSWZTRjJ4eWs0aFZDUGpCUzRtbkg?oc=5",
+  "ts": 1796499993,
+  "time": "Sat, 05 Dec 2026 19:23:16 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Tankers hit, supply risk lifts crude"
+ },
+ {
+  "id": "183cc364a413",
+  "title": "Oil and the KSE-100: 26 years of a loose link, one year of war - Mettis Global",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUNDYnRTaTNJZDZnNDhfYlA2ekRuNUY2Q2F5Qy1wN0dqVGl5emtYdm5YMVlMRW9WTjhnUjBIRU5LeFBWVE9xcTVhUnhOVll2ZHZDUW1IV0dVcXY2U1Y0YXBUY0Jfbkc2cWNIX2VONzZfbXNWOXBfckMtamxYRlpQVXNaLS1RazRmNFlnak5Kak5qc3ZfLWc?oc=5",
+  "ts": 1796499993,
+  "time": "Sat, 05 Dec 2026 19:03:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "War raises oil price expectations"
+ },
+ {
   "id": "c16dd7f42ea2",
   "title": "Trump Officials Urge Oil Industry to Boost Output Amid War - EnergyNow.com",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc0FvVHUtTEJFT0x0UDQzOEswSW1CUjZOSDRQZ0lSOUpqNnJWS051Z09LcG1hbUlBNnA5Rm9QdnMySEhoQk1IMmFRTVdmdDYzX055R0EwNmVkSC1DM1N4WVBaMnBoMldpTUMzS01jdmpMRzExNWFmdkYwaFdpZnF4eDZZNXQ1OEZ3SmI2XzVpeU12ckE?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Gold slide tests loan collateral, highlighting downside risks."
- },
- {
-  "id": "3744afd71ecf",
-  "title": "Silver opens Rs 8,000/kg lower, gold prices dip sharply as strong dollar hits bullion - The Financial Express",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaHYyd2RiN3dENkFGNFg3WTdacnNPbnJvQ1M3cWZCbEljSTdyZkZndGtPOEpPSmE5SS1RdGdydGgxTFlZSnpjRmdSeHpZZm5VekNpNlZsTnRHb1VXTmJETVFoVVFrZ1NRaXFHWWpyZ0xHaGdvUUlJclh6eEE4V1duem1BR3dsNnZUdXdjLThMajZjQ1BCNFZYQWxuVV9RZDNVRTNNR3VNdVp5eVE1T0ZIRmdaZmxmdEZMWXB6Vm9famFBbUppbk9iZjBrZ9IB0gFBVV95cUxPWDctRzlEQ1JRY3kyNkZzUzJyZ2pydUFqOUpZZkx6aFZmRkl1SlVRM2JqUmYtcm54OWdsVExoRi1JNndQdjdfT3BuajZJbUZtMG5IcFl2UE1VQ0EzYl9EQnl1M3VEX1dOTzNtMDhaTTJBUkMtNGo5MWZOLWtEX3djbGwtZ2JnY2VOQzRXVG1MREVZRnloeUgxeURzMTNOZUpPUlY2QUJtb0diUGRibm5NMnBUd0tvVFIxaHlNZkt2Vm5OUHYyNmthMTJnNnNCSTdOdWc?oc=5",
-  "ts": 1796384799,
-  "time": "Fri, 04 Dec 2026 08:23:18 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Strong dollar pushes gold down, creating bearish outlook."
- },
- {
-  "id": "e1ce5941978d",
-  "title": "Gold Rate Today December 4: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities - BusinessLine",
-  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdXdDZjJCaGtqWkxWS0JTbXJOTDZUY1pOLWxvXzNIQkttenczclpBT3hhOXdkZS12SF9JZWg2QUZNS0Y0Ni1DeTRnd3ZqLTJweHJEOXk5RnFHQU1ERUpyWW85ZHRGamt3Y2lFSS1MSGRFa1BWREl1TVlHOWRUUnZXMVdSbUlCVUlmR3p3ekZFN0hyTnBya1BqVDhDUHhOQmV4TUE1Q19LdDNBTUhjSjEta3hxNlBoZjdKUVVXSVg2d0lrVEdHT0ZnaXJNWTFIN3RvazNOblZMMjhKWURyQjN3aE02TW1BUVpkWlJVSTVNdktoWHRCa0ZrR2l0UXo3YVJRRTlFX0xVeEpMMkxPUlZiQmdzTjfSAZsCQVVfeXFMTTBxZVFGaUEzZGMzcFVIRUVOek1fZzFyRWdaU2ZuMzlueHIwSFY4QVhmQmtnQ2VtUWlsS0Q1TDA0WjZhTkhjczNZZ1dZd1ZEeUM1czhhMDFTNU9USkNiV2w3NENJMW5RTjZFS0N5d3MzVFVubk9VSG5yWnJEWE1XUkJ2WUhxbzAyN1lKV2F4Y1FjNDlmNzg1SGlGandhM3BTamtxSVpyeTlIaG93TTJjNE1FWlNJSVB3UVNsRzQxenJDOE5jbFlUalI2bHpnaDdVejBUeVVFX2NfVXNGcGthQU9KOXotbmIwX2Z5VXEtM3ZnOUd4RDR2ZTZhc3l0dE14b3hNdy1fanNBeWhlWHJDTjZ5cURmUTQzR1pwQQ?oc=5",
-  "ts": 1796384799,
-  "time": "Fri, 04 Dec 2026 08:01:15 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Current gold price update; watch for upcoming movements."
  }
 ]
