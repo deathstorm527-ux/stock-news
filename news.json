@@ -1,5 +1,31 @@
 [
  {
+  "id": "145ec4109587",
+  "title": "Oil Prices Dip On Excess Supply Outlook, Brent Posts 5% Weekly Loss - MarketForces Africa",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX1BlOHVMR2RvWVg0YmV3MUxvQ3p0cEE5ZnlVa2tGdXQycXF0NFBqTTAwaFc2WU5yQ05SdTFnV2Jpa05hWHRWWlpxNW5RQU5kOWVnUUZrejZEV21ibVdUVV9xSFo2LUYxLVgyeG1BTWU5cnl6cXBFaWVSSi1mVEx4aThxTGkwMGIzRVpqWUxKVTdHbmE2T2Uw?oc=5",
+  "ts": 1796494615,
+  "time": "Sat, 05 Dec 2026 17:59:40 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "WATCH",
+  "reason": "Brent down on excess supply outlook"
+ },
+ {
+  "id": "9a0dc9f8416e",
+  "title": "Sitharaman: Inflation Not A Worry, RBI Acts As Growth Holds - The Quint",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanhrZXl6LXUtdkRGRDBRTWZqRDE1RXdyaTgzRkdpSXNDS19WdmRaRkdSSFNKd21qREtIeHhLb2l2eEVOYXlBcXNiNERpeG9lanhRa3hySjQySlRZVUZkRXBTQk5FeTZ6UHdSaWFjYXpUMG5QLXc0ZDh0TUVOa0lDbHNQOFVxN252OUx4S0U2ZVB3a3A2Q3hmNEJjcXVoTzTSAawBQVVfeXFMTTMySlRpTVhUMHZmQ0dqZEVGSnhwTlFHOWpYb050d1ZDejJ3YkxOaF9ZdndYbDVURjFIMlJDanluRGJ2NUVNQVB1THRtVEtmQ1FhYmQ5aDA1bDJnempOUnZabTRyTHpndk5Cc3AxUFNVR2c1OUhRMnItTlRfN2Fqcko5bDhVdmF0bWpNVDhFR01EVjAyZEdZeE1NcW9nNzBvSlBab2VZdnM4TGJoSw?oc=5",
+  "ts": 1796494612,
+  "time": "Sat, 05 Dec 2026 17:13:30 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Inflation eased, growth support lifts Indian equities"
+ },
+ {
   "id": "112da2bc3cda",
   "title": "Iraq\u2019s OPEC+ Quota Clash Deepens Divisions Hidden by the Iran War - Benzinga",
   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3hxQXZ3OWQwQ0ZkNXA3NTN2QWozVVhuTDYzRU9YQVhubUc3bFdsX2lmUVBPZG1JNFhreERONkNtZVR4eVNPdlItSlNEZFpNU0xPUktod1FaaVM4QjVHM0p6emduM0dyZWpRX3pQRU05WlJySkF0MGtTQ04wUml0QWdCS3Y4MlBwdm5nRnYyanJ3VVY0X3FQNXJTb3Q2NTdpRHhaVzh3eTlSamV1TnRGbEFxN1I0Uzg?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 7,
   "action": "BUY IDEA",
   "reason": "Acquisition expands Eternal's services, offering growth upside."
- },
- {
-  "id": "3bf112180e9f",
-  "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
-  "ts": 1796384795,
-  "time": "Fri, 04 Dec 2026 10:05:42 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "HOLD",
-  "reason": "RBI rate increase stabilizes rupee, underpinning market stability."
- },
- {
-  "id": "0af334ed4464",
-  "title": "Sensex Rises 430 Points, Nifty Ends at 25,699 - HDFC Sky",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTFvTWV0VEtrUksxNW1uZjlVQjBWTXpoMWRrYm1Kd2oyNXNEcHctVkVEY0JxZU5VNEQyQ2xzUWhQb0w1Vkg2MHBrM3FhSTVQc0ROSjZ1ZzN4WDQxdmQtalVQT285endPeWt4MDl4cWpRc1Zpb0l1T0FMT3g4M1hPQkZzTEEwSFUydER5ZHZ1TEMzWGN5Y2hUZFQ0TDZyYXBBRkNpakUxaC1RV0lxdUM3QXlTY1JWT3c4bXNJ?oc=5",
-  "ts": 1796384795,
-  "time": "Fri, 04 Dec 2026 11:19:33 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Sensex gains signal bullish sentiment in Indian equities."
  }
 ]
