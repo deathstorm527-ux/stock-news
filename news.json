@@ -1,5 +1,44 @@
 [
  {
+  "id": "90009d897942",
+  "title": "Gold Rate Today in Hyderabad, 06 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EOGVFUHN2dE5VSnUtelpmSXJvdFhoQ2FzMk1aTnN6bEE2T21mWEgtcHdjQU43bHd4dWNwY0lnd01qZ0V2OGpOeGdHVkduQ2hrcGpsVVl0cU81M0JQNmJmYUQxTXBiMmtqVmxiNG1DakZQY3c?oc=5",
+  "ts": 1796508987,
+  "time": "Sat, 05 Dec 2026 21:08:07 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Current Hyderabad gold rates show stable market conditions"
+ },
+ {
+  "id": "c829472b7a84",
+  "title": "Saudi Oil Supply Hits More Than Three-Decade Low After Houthi Attacks, IEA Says - EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcDFNcFFKRVRpV0Zza251X0FJaVRGOUxsM3pmbk5manNwSWFQRnJvUU04Q19Uc3RWS2pNNkpUaDgtV3dMOFF6OEZMak9nUm9jWXRtOHQzcTZHQ1c1OUJsbC1sSGl6U3JwSWg5dUtvZFBKQTg4b0pMV1JhTVJjVFk0SzVsVnBiLV81ZFZ0SGtPMGZ3Wi1fV2dDYzZEX2xwUURIVGp6N2pFUThVS0g4T3c?oc=5",
+  "ts": 1796508987,
+  "time": "Sat, 05 Dec 2026 10:24:34 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 9,
+  "action": "BUY IDEA",
+  "reason": "Saudi supply low after Houthi attacks, pointing price up"
+ },
+ {
+  "id": "7375ed08910f",
+  "title": "Closing Bell: Markets snap 3-day fall on RBI rate hike; Sensex jumps 430 pts, Nifty at 25,700 - IndiaIPO",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQak9xakZGcEZLZnROM2RDUzAzMFhra1BJd0drVzVybkVZNEFLNEdZdWMtbFFlNG5lVjhhMVUwRU5LNzRCekthNnRUbE54WUpiaHJXRmRGWU4tY1lVX25IeTBhWFBZMXdwWWhZdm1BbVNiS0kwUXZVVHZzWkgxek1Fa1RhUDczc05uUGlLVlI3Vjg3V1prQjUzWjJuWXgtZXRXVUdtLTJ5YjhoRzN4bWJrYUthS0F0NkYwa092ZlpWcXQ3ZjA?oc=5",
+  "ts": 1796508984,
+  "time": "Sat, 05 Dec 2026 01:46:33 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "RBI rate hike sparks market rally, Sensex up 430 points"
+ },
+ {
   "id": "dd39c9225ce4",
   "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news - ABC4 Utah",
   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbUdnYWVfTjdvTkRSMnlyZ2NibFNMeXNYQjZteWczS0lqbnR4bUl6OTBqcGlzNWt2V0NZeEZHOHZYRlpReV9pN3k3VjlEY01jSkNNMDZWdzJmUGxnQ3FiLVNXT0RUNHpUSGlVeS0wRmZ1a0xvTXdkenBVZUhQeXlhMm9odExQeUtUcm9Id0p1cVU4VjFZSjg1Tlp2MThlU0JDZjU1ZEI2b3FTNENTdURNMHNrYXNVNW1TWE90dWpRSkp2Q21tVDE4bXFpRznSAdIBQVVfeXFMTm1EdVBJX19XckZzYml3UDRHM3BULWM0SUNOcnRnVlBVZ3NNdlQwek4weTROaHY0Z0s0b3ZaLUJ5UnFuSlhMSFBoek9HODFUYU5BR2ZEWm1oSXJROE41OThEVTZrdlRIeU5qeEdncWRBNGxURy1CVjdIRnA0Nndicm95TjZ6cDJ1djc0dXNSN1EwZnJPcV8ya1ZTOEUwa1JpOTl3cTAzZlNTZXhxRGlHb3VSRW9LU1BBVW5wQXpCYm5yYjR2X0ZVYU1HX1JUbGVFTFR3?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 6,
   "action": "BUY IDEA",
   "reason": "Points up, OPEC unity may lift Brent."
- },
- {
-  "id": "9b217017f5e9",
-  "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production - Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjZFSmVmaDJjaHBPLThqcTBCcXlTbWxSNFlJRGIxX0hNY0t0Y2hvZG0wVnNKUzAyc0Fkb0pVek42ank3VzNsVnB0TlNEQXhuRGFPZHZoLW9GcjhZZllwa1VqWUhrUWFjWDZTUFk1OUVrLTlxM2pyQkdPU3FnY1JHRko1VzgyZVR0SzBVY1BIcUdzMVg3cDkyT1QxV3BtZENVTFJjNjh6RmpzdHF2SXZiRTZn0gG3AUFVX3lxTFBQQzAza1B2X2Z6ZWx1VjV3UzhoY2JWWktjZ2lFRGJTbGpmZHVWekRmb1U1MklpT24xS01yMVBqeXhxeUsxazl6YTU3bXFzZjdYWHJua3dyMVkyN3c4UlZReVFYN0dhR3VjWG1KZU0zWkRVeVRSLUNPNk1IMDRLaW8zQnZMMDJld29XX2NlOWRac1NLY3I2VW1zbVJDS0NOMG9OV2Y0S210bFZkV1hDY01KZW1YT1JuNA?oc=5",
-  "ts": 1796392506,
-  "time": "Fri, 04 Dec 2026 12:30:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "WATCH",
-  "reason": "Mixed tanker attacks and US production; direction unclear."
- },
- {
-  "id": "2a5d6dcdd480",
-  "title": "Oil continues to decline amid rising supplies - \u0648\u0643\u0627\u0644\u0629 \u0633\u0628\u0623",
-  "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wLUQwY2pQUnZiaDhuMlB0UXNYazVXdjZaYWRaZlk2UXNuN2pkZE56UHh2QkhvV1lsRERRU1loZ0RuUGxPdzAxSV9Hd2wxYnM?oc=5",
-  "ts": 1796392506,
-  "time": "Fri, 04 Dec 2026 12:41:28 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Points down, rising supplies drive price decline."
- },
- {
-  "id": "dc589a945295",
-  "title": "WTI Price Forecast: Oil slides toward $80 as bears maintain the upper hand - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTUE1MG95OE5XcjV6Z3hJUnpfSGVmUUNfSUlpRmU5cEdsZk1HMXdmVVhXQ0w3MjF6MGdvUW16VzZwbmV5N2FYbmlHTUw3MExiVzJmcEVXd1pLb1A3eXR3Zm41RXBuM0tLUDV0bmRSc0RVdnNLaUZrWHM4VUFXdDgwNXBKZnpFRlJPSGxnRW1vU2JRSkpzUW9zUEJoYmdaWXR6Sk16OURZU090VTZwUDNxaFpEQ09XLURzclowd1ZJSHdVamhqMlJMN1lTR0JSMVZHc1NBSXFYUUw?oc=5",
-  "ts": 1796392506,
-  "time": "Fri, 04 Dec 2026 13:25:35 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "AVOID",
-  "reason": "Points down, bears push oil toward $80."
  }
 ]
