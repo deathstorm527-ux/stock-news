@@ -1,5 +1,57 @@
 [
  {
+  "id": "015184a61ce3",
+  "title": "Azeri Light Crude Slips to $105.99 at Augusta - Wisevoter",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVgtWEJwYkpDejRZU05lVmZRSlU3UDlhSTloWno1T0pZSVl5MW41ek9VeklsTElsaFdCdzJHQVh2YUp1X0trSHNvUmZtRWJQTWFwX1o0MVBxZXVNblFHb0FvdTZ3UWxsTFNSR2s2TGdaVmZQVE5nS29UeE13TGY3OA?oc=5",
+  "ts": 1796512486,
+  "time": "Sat, 05 Dec 2026 06:24:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 4,
+  "action": "AVOID",
+  "reason": "Azeri Light crude slip hints at broader oil price decline."
+ },
+ {
+  "id": "64766421ec0b",
+  "title": "USD CAD extends rebound as US dollar surges oil retreats - FOREX.com",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUS1HS3NYczRFR1prd0NmRFZYNXd2eWRwd18wbVhLZjc4Q3liVktPQkFsbmVVLVg3QWVJQU1YNGxQWVIwUHJaeEExRWVoSnNITkFORFh2LV9jczRZOTZEb1I3NHhiamRXTTlPWnZQTzkyQTlpdzVfSzJNeUV1RTFUeGZINU9HQm43bDV3YzNjbTVUVV8wZndOYTJ1d0ZXX1BPTWc?oc=5",
+  "ts": 1796512486,
+  "time": "Sat, 05 Dec 2026 00:29:02 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 5,
+  "action": "AVOID",
+  "reason": "Stronger dollar and retreating oil point to falling crude prices."
+ },
+ {
+  "id": "25d100894c65",
+  "title": "The Cracks In OPEC And The Risks For U.S. Oil Producers - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE56WEEwbnNHR1IwUnhBZnpOUmFaYWJmaGJ6NkVXcEl5SFFrd3NaYkVnOEx1NGZVVnRjdmM4?oc=5",
+  "ts": 1796512486,
+  "time": "Sat, 05 Dec 2026 18:58:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "OPEC discord raises supply doubts, likely pushing oil prices lower."
+ },
+ {
+  "id": "f5c15dcf5b42",
+  "title": "Crude oil gushes higher on Russia Saudi agreement - FOREX.com",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb1Bpd2toWUxyWW1tTjcwX2Mtb2ZCUUY1dXpPTTFsYTEyZzd1alNoTDgyNDBOUnQtbGNRNGFQUGNuM19PMFN2cnN4eEltRUhDejVVWk1NZHNXTDlUX0t6MmFXOXV4cUtSQUxIck5tYkdVc2ZhVjhkaDNSZmUyR0FRWVFSbEx4UkZCNnhNTUpFMi1EMGVUa00zSG84eEs?oc=5",
+  "ts": 1796512486,
+  "time": "Sat, 05 Dec 2026 10:12:13 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Russia\u2011Saudi agreement lifts crude, suggesting upward price momentum."
+ },
+ {
   "id": "37ea57a31133",
   "title": "Gold price today (December 6th): Upward trend rekindles hopes for further price increases? - Vietnam.vn",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaERVTzNKM2ZfVFhhWDUtd2JwanVHcVpGTmxERTJRNWdjbFdwTXg5OG5oaUp0aWl5TnVSSTZ0djlqbEg0elN1cnRKQ1ZIOGQwZE1YYWMtQVViQ2FkNWJUcE14b3RZUndzLURNLVpydUw0b1B4bFZXM3liNThQdWpSRHdDYzk2T1VjMVE?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 4,
   "action": "WATCH",
   "reason": "Provides current gold rates without directional bias"
- },
- {
-  "id": "21ec77a68f26",
-  "title": "Gulf Coast Refineries Hit Record 100.2% Utilization - Wisevoter",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFh5NDB1YWZweWZrdFVYeE83REZhMnp6bVJXTDlqSmctZkJmem9lZVdvcnZLd0FGV05sdFF1c3Vyc0JzY2ppLVI0aG5KYWFKRVJWOGFPdE9MQ0E0WjNab2JpSkFyQ3JoT211ZE82d3RLM1pXYVBnTjk4dmwtSmdfV0ZnLWFxV18zZnozOFhR?oc=5",
-  "ts": 1796395486,
-  "time": "Fri, 04 Dec 2026 14:02:15 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Record refinery utilization suggests strong crude demand"
- },
- {
-  "id": "0a73784ea82d",
-  "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2l4dGVXQU0yai1EcXB5WHNPQS1JYzhsMGt5b2hQWVZuUU1xUXRJOUR6SzFlMVZZVXFrM0pQTjB0ajB3RUlrUG1tOHlyWmt5UDVzZTNjWWFkNWtfbXplTzYxdFhmN2FrVnNIVl94N3Jlem9Wc0dKVVN2TlZ0Z1V2YVNxVUdoNWxTeGhOZ3VzLVJvNTFuVTBhSkdZRm1MYmx0S2xmbE41NTJ2TmNneEQ2YjNmRlUtSHFzcjdYRTZB?oc=5",
-  "ts": 1796395486,
-  "time": "Fri, 04 Dec 2026 14:24:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Analyzes drivers of crude prices, no clear direction"
- },
- {
-  "id": "97ae963d23b4",
-  "title": "What could an oil market without OPEC mean? - Al Arabiya English",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVIxUWFQME1La09JWXZyYlc3d3MxOHlITFhhaG52Z1hFdmIwVXFLMHpHWV9vSmhWVGoxeV9MYzVGT21iY194a2pwQVFxMzRyVHVBa3BiTlRBajN3RU5BTEs1c0VFekI0ZjRzdlJGREtXeENJSmExeGxLM1Fyb0NWV2RPRGJlNTV4cDBXdU1MQ01rSE3SAZgBQVVfeXFMTkVlN21aSjZ6aXQ5ZWg3WnZudzExMHhKT1ZIZ2RwSjQtcDVpZE9aRlE2OTFmV3ZNYVdBaFo5ZHV0VEZlZENFLUw3UnEzWDNxeXpQVjNveEZzcll5ZHNPMk8yNVFTSHl0NjA4NGMzZEVIVG54NUlVM3RhdEJqX25VTEVoZG1GUVktVmprNVRfN2NqYmJadVdobjk?oc=5",
-  "ts": 1796395486,
-  "time": "Fri, 04 Dec 2026 12:53:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Discusses oil market without OPEC, impact uncertain"
- },
- {
-  "id": "04b206b43dd4",
-  "title": "MCX gold prices drop 3,500/10g; silver crashes Rs 9,400/kg ahead of US Fed meeting, US nonfarm data. Key l - The Economic Times",
-  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNWJoNm84dkcwN2FjUGRYcFZ0Tk1ZR2JtZnVqcDFjYVdhQU5mYXlnSnAwdC14ZENLYzhsNDRvX0YxYkV2dU4zbzQyMmVTb21yTVhCUm4zbnVCNXpRNGJUY05SR1pkRjZZY1dxbEpwVkxFUXJZRXBvODZlQS1kTlpTbzZTcEF5cmpnWWFMRjFYQ0x3XzdTLVhqaGdVdXRfSV9aTmVzYlhTdHpnZnU2Vm0tYmJIQjNxSXZmVFEtWTVNOFRrQTFQblJZV3YyMlNWdGU0T0o5VGt5ZzVhS0NqQ3lUWjJLSTBDUXdOXzItbVZFTkI5bFNPZ2hCa3ZFcTAzblZETU9TX2hXSjEzcm91cUFOUjFPVdIBmAJBVV95cUxQa3ZOdUM5YW80NmlvMU9OenNrckNMTnRCbXFhMVRERWFpUjNCTzR0MHFleVctSnNnZkctWFdUU3dmYjA3NzZqdVNBUUhXZWRJaXpvZXI0M09pamJSVHpYUk00YlJELUpEVU0tMDd6dG1pY3VTVGFscExybkhPTGIxM01lXzlSc0RiNWhMMm9RRTZrRlZSdy15NDF2blRPZU82dmhBRnlEdFdOb3g1Mkd4X0tsNlZMU3ZzZXFUSU9ZQktJdWYxWC1MUy1nLUxaQm02Ri1tUDBfT01URDR4ZXh3X1ZKM1JqWXhfaTJGNkYxLThBakFCUkM5aGxjOWxhVGlHOE0tcTM5enpGQ29PZmlBRjZfZ1YyVmhy?oc=5",
-  "ts": 1796395485,
-  "time": "Fri, 04 Dec 2026 06:52:37 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Gold prices fall sharply, indicating downside pressure"
  }
 ]
