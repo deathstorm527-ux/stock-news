@@ -1,5 +1,44 @@
 [
  {
+  "id": "6dbeec9c42b3",
+  "title": "Tantita Bolsters Nigeria\u2019s Capacity For Higher OPEC Oil Allocation - The Whistler Newspaper",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHBKZkFUTkhDaGlXbExJTndxbzhMZldETGFpaTF1cEpNY0ctN1BDNkZEOHVwT25XTXZEcTVmZ1E3X3VndXhSNXU5am50WkNVWl9RTW5QS1RIYnpEU2FsMnY1NXBENnJkSFY0ZU9pOGFNZUxkNmV1UEk1cUZYQ0xmUTNVTm51am42R2V1S09kd3FFd1E?oc=5",
+  "ts": 1796588690,
+  "time": "Sun, 06 Dec 2026 20:20:01 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 5,
+  "action": "AVOID",
+  "reason": "Higher OPEC allocation may push Brent prices lower"
+ },
+ {
+  "id": "7ed75e0c8265",
+  "title": "Brent Crude Oil Financial Trade At Marker TAM Electronic Jan '27 Futures Price History - Barchart.com",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnenVhOE1GdEpsQWMyeGtXQVJNX3RYMTdXLU5iMlduUnJ4eENONlROUkdueVltaEVJN1hqYUZCVm5xWTB3aUFTQW92R0VLVDF3VFhPTVg3VGRCNFZHS1BqbUJpaU5UQnU3S1MzUzBNdEZxODRnSzh2WkdpSQ?oc=5",
+  "ts": 1796588689,
+  "time": "Sun, 06 Dec 2026 06:46:34 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "neutral",
+  "score": 4,
+  "action": "WATCH",
+  "reason": "Price history shows no clear direction for Brent"
+ },
+ {
+  "id": "d6b1bd0fba50",
+  "title": "Singer India Ltd is Rated Buy by MarketsMOJO - MarketsMojo",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazU2ekVqZUFRTHFjNFlHRG1NazZtZkZTVEZ2aHgxQ1dFS1M3R3Fnck9NOXAzTERnT1R4TTA0bVRZak1jaWN1OTJvUS1wdzZsS2VVUDMxbGlxdEhMUHdDVUVZaUZfa0V6ZHBERy1tTGxVWnpoMzBLSjhteWhCWVZMbWFMajByb2ZFcHR2MU1SZnlsa1RrazR1c04yT2ZmX0IyTGlBeDMwekhfQQ?oc=5",
+  "ts": 1796588687,
+  "time": "Sun, 06 Dec 2026 03:31:36 GMT",
+  "src": "news.google.com",
+  "stock": "SINGER",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Buy rating suggests strong upside for Singer India Ltd"
+ },
+ {
   "id": "7dcddf8dda50",
   "title": "Gold Rate Today in Lucknow (06 Dec 2026) - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZDhsUmNhMmRWeEhXdkVuLXNiQXdmUVhCNEYxVW5MWC1HMDdyaWJleXpUeVlmYi1xZXBZVkM4MXJVTUs3S19BQ0NqV2t6TzE3NnpGbGJMaUQ4S2FoU1Q2NkFMd2xjVF9LanJCcF9LQmE?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "New SEBI closing auction may alter trading dynamics, monitor impact."
- },
- {
-  "id": "2361e5f1e557",
-  "title": "Sensex, Nifty Weekly Gains as RBI Hikes Repo Rate - HDFC Sky",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaW5hMVNsM2d3SGVXdzAzbnpMMkRPV0dCQ0FVcHRyU0JxVTdoM05POEQxdTNpLTNSZVNyQmhHOFUyWk5DM2daX0kxQXJ0NGotOXJhbVc5ZF9VQzJ0RTFPbUJqd0N4SW00WnZnTWtoUF8tRVptSmhWOS01UzZ3UnlVM0ZsZ19UX3lCMjFwejRXbDBQcWRhVEZpNi1FTE1FYVVUSHBneEE5OGo?oc=5",
-  "ts": 1796445729,
-  "time": "Sat, 05 Dec 2026 03:45:24 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "BUY IDEA",
-  "reason": "RBI rate hike coincides with Sensex gains, indicating market strength."
- },
- {
-  "id": "98123c563ba3",
-  "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-  "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms",
-  "ts": 1796445728,
-  "time": "Sat, 05 Dec 2026 09:17:38 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Goldman forecasts Nifty rebound, boosting Indian equity outlook."
- },
- {
-  "id": "80c0e0a7e027",
-  "title": "Fed rate hike seen next week, with two on tap in 2027",
-  "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/fed-rate-hike-seen-next-week-with-two-on-tap-in-2027/articleshow/136470286.cms",
-  "ts": 1796445728,
-  "time": "Sat, 05 Dec 2026 09:24:16 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Fed rate hike expected, could pressure Indian equities."
  }
 ]
