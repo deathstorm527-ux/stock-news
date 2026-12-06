@@ -1,5 +1,44 @@
 [
  {
+  "id": "556095e58169",
+  "title": "INSIGHT - How an Omani smugglers' cove became front line in Iran's war on shipping - Awani International",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGpCay14UlYxNlBISmxTdTYycU5ESnVsZkhOVWxvckhZU3JmTF9UNUR1OGNjX2ktMXVOdjEzZ2pvQURCRlVlZjVpc1VZSkRVRk5BRDlxR3BvUWtGWHBvVjNDMjR1dzBSTkNGUUIzRGI0MC10YldhSnA2ZWJnUklZX0psdWREX09CcUZLSjJxUjg5TTBtOEg2TEIydW5ENE8zOEhvUTZXeWF1MVZkSkRnbkQwNElqbWUzaFE?oc=5",
+  "ts": 1796522050,
+  "time": "Sun, 06 Dec 2026 01:32:25 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Higher US rates may weigh on Indian market."
+ },
+ {
+  "id": "981d571f3d4b",
+  "title": "US Federal Reserve expected to raise rates as inflation bites - France 24",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUFWLW11NElsd2Y5ZFlBeU1qMl9FRTVQNUNEdTYwWllSZFhVTHZXSUdleXkwLTdndDg2SnRvcmJnMndwRnFSZ0ZOR0NfSHRoWHVSMlVFeTFvenI2NVZyUkZDdnVGQ3BuVDdGUkhvZkdwTHFxRDFFUmp6eUJTTmFWYTM4NkFKa295YnNMbTJkaDRiSnN4RGhZRWdqd3hDdUo2UzNFQUQ0NkNsN3lk?oc=5",
+  "ts": 1796522050,
+  "time": "Sun, 06 Dec 2026 01:27:20 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Fed rate hike likely depresses gold prices."
+ },
+ {
+  "id": "70941d2d5551",
+  "title": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices - Livemint",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWTJqYTJSb2ZWVDM1MjZ5N0MxMXNWalA4X3FDVTBLdkRKeVBURmJjOERuRW1sRk83cXhYRW00bm1SdW00ZFNlVXN2SEpDTkNvZ1JSX2tBaXF0elJkTGRTMWJZSDNNZG9YQXZrN2dsM3p4SlBmWXdONDhXUHVHc1g2MHkwdi13VTI0Z0VhaTUzemppd3l6b0Y1dVA3UGZNUXZaanYxamVuRWsxa2txUmhTX3k2YnV6MTdKR0RYYS0zMnZ4SWZnNG55MS1yMHlHNHctTmNpV0lNMjBrOUlvZmg3LUNWUlBDUGxHVXBvNWlMYjE0VVF5cXFiLWRocVZCVnB5bkE?oc=5",
+  "ts": 1796522049,
+  "time": "Sun, 06 Dec 2026 01:44:06 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Saudi cuts Asia crude prices, indicating downward pressure on Brent."
+ },
+ {
   "id": "5e0fa6d8a29b",
   "title": "Interbrand Best Indian Brands 2026 Grow at 10% Despite Economic Headwinds - Passionate In Marketing",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcndXX0YzUnYyZW5oR3l2WUZpeDh0dlNtYk1DT0haWlV2bXVFOVAtSHI1NFUxLVJzN3NWZEtYelhBVjJ4WkFqcjkzcWVCTWNWX2duOE9zektsRjBOOVY1RDBxZ2dTYjAwb2c3SWNHa2wxQzRpak1vMkJKWkR1MEhrbHVLbFVlQ3ZRWjRaUnRDNGtIMklrNWdUWkJaZjEwRkFvS3E5b1RIUUhZZWVFTUJ3Sg?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 6,
   "action": "HOLD",
   "reason": "Deposit relief may boost lender profitability"
- },
- {
-  "id": "ff26237e1738",
-  "title": "Nasdaq tumbles 500 pts, S&amp;P drops 1% as Nvidia, OpenAI fuel fresh AI jitters: Stock Market Live Updates",
-  "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms",
-  "ts": 1796403455,
-  "time": "Fri, 04 Dec 2026 18:56:12 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 4,
-  "action": "WATCH",
-  "reason": "SEBI prosecution raises regulatory concerns"
- },
- {
-  "id": "eed921a07fc6",
-  "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
-  "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
-  "ts": 1796403455,
-  "time": "Fri, 04 Dec 2026 20:26:19 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Rate hike triggers mixed reactions across sectors"
- },
- {
-  "id": "0c1b20c4956c",
-  "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs",
-  "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-to-pay-8-mln-to-settle-us-sec-charges-over-microcap-ipos/articleshow/136459554.cms",
-  "ts": 1796403455,
-  "time": "Fri, 04 Dec 2026 21:28:06 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "HOLD",
-  "reason": "RBI hike ignored, stocks posting weekly gains"
  }
 ]
