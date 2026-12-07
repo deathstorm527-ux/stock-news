@@ -1,5 +1,31 @@
 [
  {
+  "id": "7e5bd435ddd6",
+  "title": "Stock Market Live Updates: Sensex gains over 100 points, Nifty above 25,700; IT stocks surge",
+  "link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
+  "ts": 1796626781,
+  "time": "Mon, 07 Dec 2026 07:10:01 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Broad market gains indicate buying opportunity"
+ },
+ {
+  "id": "d8ae511a101d",
+  "title": "Rupee inches higher as Fed rate hike bets cool, traders cite muted flows",
+  "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
+  "ts": 1796626781,
+  "time": "Mon, 07 Dec 2026 11:24:36 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "HOLD",
+  "reason": "Rupee strength may boost Indian equities"
+ },
+ {
   "id": "8a22beb262d8",
   "title": "The 2026 diesel disruption and its impact on oil markets - Mining.com.au",
   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaDJJdFlPZE1ZMUZnc1dqTndqS3kyWnRWaVpVaUtBLVFlckhrQTlBeUhRVEY3TlBwcGhLUkY0SUJZcmdTSi1qeDdkZ3BjM1RDT3hqVHBGaUJRdGVmNXpFWDdzaXhfUi1zalpva3pKRkJhNXo5aGJQamNKWGFRaGtLY0ZNM1pjQQ?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "Supply risks cause modest crude rise, bullish signal."
- },
- {
-  "id": "6aa02aad4638",
-  "title": "Saudi Arabia cuts all oil prices to Asia for January 2027 - Free Malaysia Today",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ3FHaWxsdmtkN3VrWk1PaFBfRVFyR3lzVVpKV2txVzk0dXNqTmtwNlJhbVlyeHJsMmF1MFJScU4wZXpRRkhSVDk3VHRwME9OQWROb1JmdklYVThoTVd0SlVnbzlHRU5YeFRKRUtHWXZ5d3FfcVdrUzNhaFRTakYyZTNPSEFfOVhWV1pmTjBxYjhjUDRmUlB3clRzWE5YU3pPX2RKWHpTdUtMcWlXSFp5THdZN0lyUVd5amtkRA?oc=5",
-  "ts": 1796463845,
-  "time": "Sat, 05 Dec 2026 09:24:27 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Saudi cuts all Asian oil prices, indicating lower crude."
- },
- {
-  "id": "c8e2d4c40a42",
-  "title": "Oil Prices Edge Higher as Middle East Risks Persist December 4 - cwibc.co.id",
-  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xcnhiNGJTVExOR1o4YlpGOVQ5WEVKdV9ueU04WXZMT09rVjlfMGZhWXdkWWFnQWVodktWNUJuNVcxR3dNSjNKcUhKdllFZWpiVkRHaTF2enJYQ1hOMmc?oc=5",
-  "ts": 1796463845,
-  "time": "Sat, 05 Dec 2026 09:32:35 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Middle\u2011East tensions lift oil prices, bullish for crude."
  }
 ]
