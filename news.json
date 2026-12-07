@@ -1,5 +1,18 @@
 [
  {
+  "id": "5aafcf87a65c",
+  "title": "Tips Films delisting: Promoters offer  \u20b9400 per share to buy out public shareholders; 18% premium to floor price",
+  "link": "https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html",
+  "ts": 1796665445,
+  "time": "Mon, 07 Dec 2026 22:20:20 +0530",
+  "src": "www.livemint.com",
+  "stock": "TIPSFILMS",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Delisting offer at 18% premium encourages buying"
+ },
+ {
   "id": "9e6c6e93619b",
   "title": "Oil rises as tanker attacks add to supply concerns - Business Recorder",
   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2VGd21wMnFwdEZONml3Mi1lVjBqTzhucnJkenZsOWtXMWUxajl5c0ZFMmswWGtHWHZzaUZXODBlbXVWQmFMNldGMnJOckRNbzlKdi1ubzVzaFlXQVVhcVQ3a2ZvNGdycXBIVmxnWjhRSkVjVXhnMGFzUFhtdUpxNEgtT1VmbHVoSkI3Z1FzbzdyU1N50gFWQVVfeXFMUHcxQThVRzdCM25XYnhmemdDNEN0YlVxNzVCQXgwZU5jWmhla3czTVlxUjR5MzQ5Q1lxcDZwNUZCXzJqcmU3QlZKQkU5QVQ3REoyRTF4N3c?oc=5",
@@ -5185,18 +5198,5 @@
   "score": 4,
   "action": "WATCH",
   "reason": "Russian diesel plan stalls, may reduce demand for crude."
- },
- {
-  "id": "24ced41294d9",
-  "title": "Is Iran\u2019s War Handing The Gulf\u2019s Oil And Gas Customers To America? - https://houseofsaud.com/",
-  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NSW5mVmh0eDVqYVJ3eVljU2wwYzJKLVA2YmJDbWJrVWt4VGFmREVwMUFOZE5USEZBeWVycjhXNEpBUDBhVkxuR21KUUZBMy00UFhYWjZhdHc2RVc2MzZPaWExaDJ0V1dyTFdPcndzWGFxWVE?oc=5",
-  "ts": 1796506033,
-  "time": "Sat, 05 Dec 2026 20:41:33 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "AVOID",
-  "reason": "Potential US takeover may increase supply, lowering crude prices."
  }
 ]
