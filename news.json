@@ -1,5 +1,57 @@
 [
  {
+  "id": "d47aa87ea280",
+  "title": "Brent falls back below $90 per barrel - FXStreet",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWY5YUZNQVVGYnVVMWdGOWtBS1dxWktrMmJXcHEyUFprclNzOE5lcWswOGFodTg2ZkFvaGZzbE44LWVLZGJxWnpkdVVrRlNQY29FS1JReGNPUHUyekd3WVVVTXdBN0dEc3E3WFNYLUp5Vm95MmFNTHE0eHFHRmp1OWp5VUxMazJwbnJv?oc=5",
+  "ts": 1796734455,
+  "time": "Tue, 08 Dec 2026 12:05:43 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Brent drops below $90, indicating downtrend"
+ },
+ {
+  "id": "9dc5ac58e3e0",
+  "title": "Oil rises as Hormuz tanker fires outweigh signs of improving supply - PrimeXBT",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWZJZmR4M0YwSk1pak1XeUdOZGxVbzJSVFBzSFVMZ0FnWnRGN2xibWFFVVdOaDRQcFlVRnZhSzN0SGlWQklPX1luV20yQXMwbi1uSzZ0cEtkdTE3MkJHbWtERjBUZTltN1RENW1BeGRkVVNZcjFYMm8wSU02Um0wbjE5RVpNTGxCOGgzVGlZQ0JpX2czeUlTbVV3?oc=5",
+  "ts": 1796734455,
+  "time": "Tue, 08 Dec 2026 12:02:11 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Tanker fires lift price, pointing up"
+ },
+ {
+  "id": "06088f5fb52b",
+  "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk - ET EnergyWorld",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdDhsdmZQWklCWUMxOWE4d1d1cUZVNXp1YVJxeldibFBWbVZkN0lQY2NMQTFWUmFZRmROUEVTdFRnY0JrbnhtV19heWoxbG5yMV82dndoa2RHR0dEdEsyRXNoTFRPdGUzLU8xYkxzYWU3YV84cXdDeTMtNGRyS2V3c0gwMmhNbDdzYkhra2dWdXV6YjBtQlByVUdta3dDSUxCSFlwTmU0M0VfRTlQZ21kdENiVU1TRHVDcUYzdF9WZXotQ1pBcnlpbkRRMmxrUGswRjl6eDhmTdIB3AFBVV95cUxOeExVTUFrTVVXLXdVVml3UTdReVRLNU00OXBIdDMyYUZoeGpFQzg2czNfNENlLVdXUXpNMk9LWkIwdjBxMDd1Mm4yUUpNRlhoMFMxV2dzWTM3YWp3dGpaUXA0YWtiN3JDSEVmWTZzRUhTVlFsTTQzNUo3YjZBVG9GTVRvR2lSSDZDUlBNbnlFQTJmeXhnVnVJMG5rWE1CMTFrcmdwQmFwdE9ja09JNG1heEUtcGpueWF2WEV2ajdreTJTTXhrRjFwaTl3cGdFTUVrYVRpNGpPZllaSkNO?oc=5",
+  "ts": 1796734455,
+  "time": "Tue, 08 Dec 2026 11:46:46 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Surplus worries push price down, pointing down"
+ },
+ {
+  "id": "cff3586c8bd0",
+  "title": "Oil Prices Stabilize After Three Days of Losses as Global Supply Concerns Outweigh Middle East Shipping Risks - EnergyNow.com",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUWM5TFZXOVItR0RYMnpWQ1JjTEdrY1ZIV3JkUWZqRnJmNkxXRk84d1RCWlphZUwtOURDMmcwREdLcUFCb2FMRTJMNlhVZm1rY3RBRkRxUkpkUlZwWF9OTmE0RFZ0Y0JqcHlLZUllOEVORDdneTU5bXR0dFNNUndYVS1ING1fNXZvaEVWN2dPTmFLS1ItN1o3dXBxNGtqVFB1TEk3NHJxYmlYWFNvb1lnSmR1QkVlNjhZQWViYzJJbVFRbTJiX1U4TElLQ1JkdFFfaWpobXlSdw?oc=5",
+  "ts": 1796734455,
+  "time": "Tue, 08 Dec 2026 11:28:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Supply concerns support price, pointing up"
+ },
+ {
   "id": "9a87ae2f798e",
   "title": "Gold price drop in 2026: Prices fall 31% from January peak in India; should investors buy now or wait for a recovery? - Livemint",
   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY1VaUjExaTZDVUdqWm1wMHQ4SmIwTHl6Y21vTUtiRElMaDVMMnlMM3lxOUdXclhkYmhfNDJnZTNCUEFfVzVrRXJEY2cwR3NkNUNKZGIwQVhWWlRWdjYxc2pFX1VoU0VUQXdLeFFuVks3SHlLdEFxRXBFQnFWLUR2MGVJZDFCb3F4YUJYTkE0WlNtbDJ3SnBlR3VSaHpZQlhZUEV4UmxzaFVzeVR4SEV4R0tKblFZWXY5YVdCM25uMHBmSENXVGVKNG1qclRtdlVCa09CT3JCS3VxbjJNNDJvNDlxWHJJSHBUUTk3RTdnSnVjcmZ5cHE5elNDejRqTnN0S3hNdlRjYVVJZzlma0HSAZMCQVVfeXFMT2EwbzFlTjVEZS1kVlpmQ2lOaThiY2JHamQ4SWRvMXZ2VXlZZXdfQjJtTF9EMHpzcnB4QkhMeWRacEZBSGJwdUxGS0k4UFkxZl9RcEo5YWhBNWI4aWtESDBYX0paYm9ZZTFNc0FlSjI3Q0N6U2JlcjNoODl0OXg5cWt4bVpVY2lyY3dMLTRyS2prcmZwS0lNRHNxWWtoVENVLVNfd0JfODZEbWRmLVZNYkcwYTNYMFQxWGNrY0NwU2VfS196d3NxYXFaYXh4R0pfVlRGVlNTOW9nSUdzNUNOekVwamdhbmlMSUFrQnd0UFVGV3NYcFNDbHF5TFRwZkVWbDRVRXo4QzFyR2VGM3FSZE9qRjA?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 7,
   "action": "BUY IDEA",
   "reason": "Russia confirms OPEC+ quotas through 2027, sustaining current supply and supporting price stability."
- },
- {
-  "id": "ed5282762d0a",
-  "title": "OPEC+\u2019s power struggle: who has the right to control the world\u2019s oil supply? - The Arab Weekly",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDVLX2tsRnhZdVlibGlMYzBzSERoRDhPZ2ZmNVdwQkxIUVNnVmVaSEFfV09DQzRpR3JKeGJMVW1ic2VCRlNLVDZmcFJHcEY3QzVQUkx3dS1HM0k1bHQ5a3o0TFRYSjJDdjA3aXlBeVgtOTJPTWJEcWx3TmU5MlQ4LW5Rb1h4TEhRZTcxZGRYUQ?oc=5",
-  "ts": 1796641225,
-  "time": "Mon, 07 Dec 2026 10:25:13 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "OPEC+ power struggle highlights supply control, could tighten market and lift prices."
- },
- {
-  "id": "4ae6a2c6a69f",
-  "title": "Rupee Rises 31 Paise to 92.72 Against US Dollar - Rediff MoneyWiz",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1oxaTJkd2k4SWpIdzJnekkxUlp5ZDJfUFFRbXpFaFh6UjF0X09iM3ZtdGhDcFZHWTY4dXRfbnRYLWRsam92Sy1MSDQ5ajdZTkJrSDZyRlEyOGdJN0hZcTlmZFloWlBDZjB5YXgxeENrVHJ2U0VYY2x6Qy12T0VyMzJiWERFVHc3eW83QWRRY2VSMlhCWFV3ejdJOHVoT2xX0gGmAUFVX3lxTE5FTEx6Qk9hWTJsMXVFLVZPWDAtUGdiMHI5cEZ1VFloLUttM0FGWDAyRmZZbXpMeHZfbk9uQ0R0UnQ3V3N0VG9hZ1lyMUNiV0dQc295MmVYbHBLNkNsYWI3UHY4RDBtaFU3eHZTa2FHbWMzdzJHQmNzNGJwb3dMSnJQaXpzdUc1TG85eWhkYWtwcWI4dVc4Z1p2M21jekxIVjNyRkcxOXc?oc=5",
-  "ts": 1796641225,
-  "time": "Mon, 07 Dec 2026 10:29:47 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "BUY IDEA",
-  "reason": "Rupee strengthens to 92.72 per USD, boosting confidence in Indian equities."
- },
- {
-  "id": "12589098b444",
-  "title": "Oil prices rebound after two-day decline amid Middle East supply concerns - AzerNews",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UYzdaZ2Q5Q1NGVEZ0S1dFZzV0clVXdVFjTlRLdWh0UTYxZ0dxOUNFSUZqbDJhckJlT0RpSFgyRnMtNVN1a3RnZXp2WEREOVhTQ21aTzNURnpDWjA?oc=5",
-  "ts": 1796641225,
-  "time": "Mon, 07 Dec 2026 09:59:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Oil rebounds after decline amid Middle East supply concerns, indicating possible upward trend."
- },
- {
-  "id": "211ed9cbce2d",
-  "title": "Brent gains as tanker attacks fuel supply concerns - https://www.engine.online/",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWTB1ZmxoZDNqb1dCLTJ3MkJSUXV4NjE5ZmJ6M3EtaTFHZ0tvVzY1LUtwWVdnZDlZQVhQTXNyb0d3NENhNTRuNlRtSnF2bW90NDV1Wl9iUFpJM0pjSnRLVllkVGxqM3ZzYlRMakVEYmFxTldhdklNeFlsRUZiNVh2LTBpNWgwNXpqUnFwRktqdw?oc=5",
-  "ts": 1796641225,
-  "time": "Mon, 07 Dec 2026 10:20:48 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Brent gains as tanker attacks raise supply risk, pushing prices higher."
  }
 ]
