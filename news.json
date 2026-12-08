@@ -1,5 +1,57 @@
 [
  {
+  "id": "3b0829b1adfe",
+  "title": "Gold Rate Today in Darjeeling: 22K & 24K Gold Rates | 08 December 2026 - NDTV Profit",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qQUNYLTI1bEU5V28wV3I3U0sxMEEyVHc2UTFod0FnUE1Hdks4emt1dkJ0S25rVWc2bEx1bHBxcGNLRWpzbHRLRmgwUjZmZlU2U3VvWGlyc19iZXgxQlFwV2sySjZXMk9oZ1g0UktpTVdUM2tZYkc0?oc=5",
+  "ts": 1796768897,
+  "time": "Tue, 08 Dec 2026 16:56:45 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "High local gold rates indicate bullish gold price"
+ },
+ {
+  "id": "120d6a96e14e",
+  "title": "OPEC+ would maintain current oil quotas until 2027, according to Russia - Inspenet",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WRW5PWU90clVMTWdwUHpSU3ZYVHI3UVlTLTFoS3BXUmpTdV9UVHU2RGdTUk5qal9MVDJiMjEyd0pCXzdGVkgzcWFJV0Nfb2lTekpWZ2d5ZWlEaXRyWGFORVZ5TFpXLUFqMnJnRGZB?oc=5",
+  "ts": 1796768896,
+  "time": "Tue, 08 Dec 2026 15:13:28 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "WATCH",
+  "reason": "Steady quotas likely keep crude prices elevated"
+ },
+ {
+  "id": "fb0bf08c6414",
+  "title": "Indian Rupee Rises as Oil Prices Ease; Focus Turns to Fed Policy - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMVVqTVJDOTZoaEZkbVUwX1ExUWJKZWZxdUtFRVFER1Bma3hYUjlQYllNREdHU2Q1eHFfMV9pU2JVM3ktWDNRVkN3WlU4NUMtODUtbkZ4S05iZjZoODJRUXhUMnZfaEVMTDEwRjR3U20xRWMwSGpIY1hzNU1neV81VEtpb1Y2OS1GMXJ5N0ZNY3diNm5BTmlxUkZRc000WWtVaThUekJtRWpqOWNkMXJLZlhTQ0VaT005bk15RXdhOHBVd1FF?oc=5",
+  "ts": 1796768896,
+  "time": "Tue, 08 Dec 2026 05:57:19 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "WATCH",
+  "reason": "Oil price easing suggests crude downtrend"
+ },
+ {
+  "id": "f34d12205722",
+  "title": "QIP Committee Declares Issue Closed, Approves 20,106,382-Share Allocation - TipRanks",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ09Fa1ZtYkdraHN6XzNYVVlJWlNsbmdsX082M0JxbUlZTGsyV3J6WnNKcC16WWllSEdtQkdEMS1MRW90R0x1WG5wTUpSd2c3Yl9BQlVkRFBUUmxhZW1RX0s0S25GYWVlN1p2ZHRuWDFFYnU5QU9MWXkyMGNGaTd1SzZtTW1SVS1XaUpTck1YTjllYy1KZWdDVVdlRnhlcE9rQU5CWEk5N1c5cGNwMERPRk1pbEdSNHNud3dYV184SQ?oc=5",
+  "ts": 1796768895,
+  "time": "Tue, 08 Dec 2026 14:06:51 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "HOLD",
+  "reason": "QIP approval may boost market activity"
+ },
+ {
   "id": "2efb4c07683a",
   "title": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation - Fortune",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FLVXc4RUtabjU5RGJZeWpSSVB6ZU9RR0xJclZ6UmhHNXFUdy11NTNHZUttMndpNDlycnRnb3g3SWVPRDBfQVhrdlE5bFg0VkRBaG9VY1gxbXNKUFY5YWxsRnZhRkE4QllsYUhWclBOUUNJVUtqeVVJVjZxRU45RFY0dTVVcDRsV1E?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "Brent gains trimmed as export and stockpile data cause caution."
- },
- {
-  "id": "d343cb437ace",
-  "title": "Oil falls $1 on mixed supply outlook - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-  "ts": 1796674807,
-  "time": "Mon, 07 Dec 2026 19:16:09 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Oil down $1 due to mixed supply outlook."
- },
- {
-  "id": "1cd0d39a4808",
-  "title": "US Strategic Petroleum Reserve falls to record low of 267.1 million barrels as oil withdrawals continue - Hindustan Times",
-  "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc2tuVG9kTm9jQ2VPd214bXBjM1YzUDl3R2RDZzJiRE5uRElfU0RLN1I5aVRiZWF4dGloR0VMaXVCRUtkeVBJc0U5V2pab2tDNHBFWTJQUmhKTUc3amlobHJjS3Z3MXZIYkdGcGdfdE52NkQ0TTZyU3R2NTllanhRN0prZ3J6YmRUaGhDV0xGT3lrOUprR3JQcng5b1NmVXZqbW5vbFdkeE1kSmNCelpzSXF0R0FQTEwtTGJNMHJIR21ZTWJLVHlwdi1hdVh5cHRsZXZOWU5heFg0Wk50X0VKRXYyUzVlMk1sc0pWZEI5RERmZk5xZjVfdVZUVzdIRzRTaEczeg?oc=5",
-  "ts": 1796669299,
-  "time": "Mon, 07 Dec 2026 18:22:33 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "BUY IDEA",
-  "reason": "US SPR depletion may tighten supply, lift crude"
- },
- {
-  "id": "2fc50e0c75e3",
-  "title": "Markets rise as IT stocks jump 4.6%, easing crude oil prices support rally - Business Standard",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObldRTEpYd1V3R0hWSWVXTDN6dG1CZ0NKLUJ5UEZEb3IwdnYxYk44VkJoTUVCVlJSZVdqVjVIcTVUNVdwR2ZWY0VaVGxvelVjYklLT1NMUnd5NkQ2SFMzX1pyY2hwaUk5WkJnUTc5TXF6Q3FwX0ZYZUxRb0tURjlEb3RqMkdmd21zX0h3c3NPMEhZQjRxODhZRE5Ock9YU205STd6dWpHRzFxTTZvMHM3cjNfVWN1aHdSWkwyODA1ZDNNRXJUd0dUdHFsQ3hKbks4RHljUTVR0gHbAUFVX3lxTE9LQWlWY0FxTThVTFZTb1BvMUZobFJyTmt1Z3hveHJKbEVFOUM4M0FpbUFqZmtBQm1wZTJWSndLSzVva2lSb3VxZDUzRmZmSFJpZF81UjlXR1VvbjlsRnVKaEY5T3RyTjNtV2gyQURMZ2lITy0xTUlRTUVlVjByTUVqSkFlM3VnZlByQ1JXdmZiWk9LX2VCMlZ5REdtY25RLW92NGVtbmE1RXBEZ1AtbUxaMDU2N2lLWkMzNVFRWHBpWGR1cXg0OTdKMnFkUlNTQVJKWWswblVYd29TNA?oc=5",
-  "ts": 1796669299,
-  "time": "Mon, 07 Dec 2026 16:53:44 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "IT rally and lower crude boost Indian market"
- },
- {
-  "id": "f9034a062e2a",
-  "title": "Healthy Oil Flows Intact But Trading Turns Negative On Shifting Sentiment Towards Middle East Violence - Ship & Bunker",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY29NVXZnazJuQ1djcVJGSjI4TkFVSkZWUHMxSTBUb05BNVBjQ3Fna1RUaHRNeXRFbkw3OHA3RVczMXRlYU1fZGVmQ0thYXVmZWJNS3FRNGhqX2d2QWYyUFR3YXJEaVN1d2RZdnJ0bjhHUVhOajl2YnJzU0tCbDdYbUp4Y1ZBcEVPOEhUNFhlc2k5TG9YVU41MWpPUllfSlNPMVdOR1MtOTMtQ1VlWDNEMU52SnNpejFncHp5eGx4eFp0bVFRd2N4LW1CYk1NV0dWR19iN05QSFItZG5aTVYw?oc=5",
-  "ts": 1796669299,
-  "time": "Mon, 07 Dec 2026 18:46:43 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Middle East tension turns sentiment negative, pressure on oil"
  }
 ]
