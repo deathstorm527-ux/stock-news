@@ -1,5 +1,18 @@
 [
  {
+  "id": "be441ccf1e7d",
+  "title": "Indian bonds lose steam ahead of new 10-year supply",
+  "link": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-lose-steam-ahead-of-new-10-year-supply/articleshow/136611609.cms",
+  "ts": 1796886968,
+  "time": "Thu, 10 Dec 2026 10:44:51 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 5,
+  "action": "AVOID",
+  "reason": "Bond supply pressure may weigh on equities, risk of market dip."
+ },
+ {
   "id": "1a54bedf01b6",
   "title": "WTI drifts lower below $81.50 as US crude stocks rise - www.tmgm.com",
   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHBOU3Ytdi0wQ2stcEJ4Y1hXWTJLWTBtblphTV93TFRac25XeTRCaTZUNVRuSUs4b05BclNFLVMtQkc2b0V0OUVubGZlbERDX3ZEeE93elcydUNCLXBpRk1tWlVqY0o3Nko0Z1RXUjZmUXNsOGhkR0ozaGtNWWYyR29sd3huSFhqS1VndnFoVHdwSUpaVzZRcnF5bC1IblZlY0RGOTBQaDR2Uy1XMGtkM2J2cVZaTFRRRHNQeQ?oc=5",
@@ -5185,18 +5198,5 @@
   "score": 8,
   "action": "BUY IDEA",
   "reason": "Kalyan jewellery up 4% on wedding season and rising gold"
- },
- {
-  "id": "b061b4829210",
-  "title": "India's wire and cable market likely to reach \u20b93.1 lakh crore by FY31: Crisil - ET Manufacturing",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWHpwRV9GS1Nad1UzeEhBdF9rZE4tY1BvRTNQc0lMZHhPQ1lkaGJYbWhBaE5XbzA0T29kNFBFWWtFd01URjRZRzdFbXRGMUtkUWo5d210VFdhRXA5Z1VTaTMwakgxR2tQREo3aGxMVE5yRWZSeWRiYVJhOEVfNjN6WUZGSGRROS1vV203Y21henV0THNwQ1hZdXJpZzhWSklXcEkzTTZKLVZnaHBHRWVZVER6eFE1OTVzN0lqcV9tdkM4ZTNFdnVZbzl1NUJXU25QakFGSTdGRXpLUmR0UW5KQjdWNmI2OE1H0gHoAUFVX3lxTFBYenBFX0ZLU1p3VTN4SEF0X2tkTi1jUG9FM1BzSUxkeE9DWWRoYlhtaEFoTldvMDRPb2Q0UEVZa0V3TVRGNFlHN0VtdEYxS2RRajl3bXRUV2FFcDlnVVNpMzBqSDFHa1BESjdobExUTnJFZlJ5ZGJhUmE4RV82M3pZRkZIZFE5LW9XbTdjbWF6dXRMc3BDWFl1cmlnOFZKSVdwSTNNNkotVmdocEdFZVlURHp4UTU5NXM3SWpxX212QzhlM0V2dVlvOXU1QldTblBqQUZJN0ZFektSZHRRbkpCN1Y2YjY4TUc?oc=5",
-  "ts": 1796757577,
-  "time": "Tue, 08 Dec 2026 14:00:23 GMT",
-  "src": "news.google.com",
-  "stock": "FINCABLES",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "HOLD",
-  "reason": "Wire and cable market to reach \u20b93.1 lakh crore by FY31"
  }
 ]
