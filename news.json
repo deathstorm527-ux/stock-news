@@ -1,5 +1,44 @@
 [
  {
+  "id": "cde06446e099",
+  "title": "Stock Market Today: Sensex Ends Lower, Nifty Closes Weak on Expiry Day; SAIL, Mphasis in Focus - APAC Media",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnh6T1RrV0ZWd2RsYUI0TTA3YlVQNVI0V0F2UlB4TEhMQlg4ZWhGTkJtcmZHS2NZcFRCa2JoaTlITE5IM3N0cGNUTEI4dm5qZ0YzTEZoTW1fa0V1UmVJMjVtVjZsT2pQNjZPY3dTVm1GT3d6MTB4ck9xVnJBWERSSTBUTUoteXN2c2NvY2hqX2Y?oc=5",
+  "ts": 1796947538,
+  "time": "Thu, 10 Dec 2026 20:49:32 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Sensex lower, Nifty weak on expiry, indicating market weakness."
+ },
+ {
+  "id": "61e34953787d",
+  "title": "Oil Drifts as Investors Shift Focus to Macroeconomic Signals",
+  "link": "https://www.livemint.com/market/oil-drifts-as-investors-shift-focus-to-macroeconomic-signals-11796935641055.html",
+  "ts": 1796947537,
+  "time": "Fri, 11 Dec 2026 02:17:20 +0530",
+  "src": "www.livemint.com",
+  "stock": "CRUDE",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Oil drifts with investors focusing on macro signals, no clear direction."
+ },
+ {
+  "id": "71644c9efe5e",
+  "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+  "link": "https://www.livemint.com/market/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets-11796947129856.html",
+  "ts": 1796947537,
+  "time": "Fri, 11 Dec 2026 05:28:49 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Gold price falling as inflation fuels rate\u2011hike expectations."
+ },
+ {
   "id": "e0fa5c73450e",
   "title": "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Barchart.com",
   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcVBIVk1XUF9PcHRVczBVVnNHdlJ4RTNyNjV0anoyeU93M2gtM183VS1wTTlTQ1NzTHktWFdoZ1pIUzl0WTBPeXR5QllFUnlDTzd3T2NFcUtnVnh2N21GTUhkTzVBVnJZNzhxMUxpaWE2Q0J6Rm1EM0xVZnRKLTU0M0lCMFBlTjZRbktVOXFMQ2ZrdVM4WWJ5WnNiSF85WDJ4VnFEeVd5bTJTbm4zdUFCVW9va3l4b0E3ZlFF?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Bearish outlook, target cut suggests crude may drop."
- },
- {
-  "id": "b2e4b2681bd5",
-  "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-  "ts": 1796797410,
-  "time": "Wed, 09 Dec 2026 04:36:02 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Minor rise in crude amid shipping risks."
- },
- {
-  "id": "362daf99d0e7",
-  "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise - Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDFYR21LbXBpLThQWTJ0Ylc0cndoX0hsc2NVREExSXdyVFNYUENpNGZ5NkdtMEVLMmYtVHo3RzdYMDhncE5CSTZ5V2tHeTJ3RUZLVFNHZ1FaektQekFoRlk5ZVN4MlpFajV6NEZjWGxPbFV3UXYzWmJhUFRLQkVHaTJld2M1NGZNdXBBYjlvOG1CYWwyQ3JtWVJZNlVMdUZKbGpWRE13cVJUeU9TOUFFbNIBtgFBVV95cUxOZDRDZXpMRXZoQmhMUzgwSmJTelhpR0ktNHNXYmpJNW5yRHhTT3hoaGNVdEhJdFRnMDZTaE5ULVQtM0lUcDlqay1ZeEtzb1NtY0VNWHU1eVZ0YWZLOXR6aHZoY2VlcEhXekpRQ0lnWnVJNkN2aThOQWJfZjhCdm5FT0NDWFAyMmFMRXA1RE14ektRWXllVHlBMmVBRXloSW10Y0RTZHN3YVlCamZZcm9Zb1R4eHZ0Zw?oc=5",
-  "ts": 1796797410,
-  "time": "Wed, 09 Dec 2026 06:00:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Points up for crude as tensions lift Brent above $90."
- },
- {
-  "id": "a34fa531bb73",
-  "title": "Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82 - HDFC Sky",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ0hqWGNmSWZfVEIyTzRORmVtTDZQU3pkY1VGYmFFUHEzdXRzeWR0Y1N2Y1pVV3hyc3VCQmdkcnBNYmM1SFAxRVNzMHA3SUpibGFnNXE1bVhxZTM2X1U1TzNQRTJHZEotTXFfZThXZ0RhM2M4bl94WjlvYkhQelZaLWE5alJQRVE4TWZMT3BQY0xtWE1taFZORUtGNFA3eGctZFJ6ME1jMUpLWUJrZkRmeG8xc0NRMjl5ejNfLUJjMm9qMmlocFdYalhrZXZMMFNRSUNLM3RSTi1JX1hXam42RXo1cWdVeWkxVHc?oc=5",
-  "ts": 1796797410,
-  "time": "Wed, 09 Dec 2026 04:36:13 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Points down for crude, Brent falls 0.3%."
  }
 ]
