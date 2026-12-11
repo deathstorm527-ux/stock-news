@@ -1,5 +1,57 @@
 [
  {
+  "id": "5bb24146347d",
+  "title": "Tata Elxsi stock: what will drive its performance over the next five years?",
+  "link": "https://www.livemint.com/market/stock-market-news/tata-elxsi-share-price-stock-analysis-11796904277385.html",
+  "ts": 1796954316,
+  "time": "Fri, 11 Dec 2026 06:50:23 +0530",
+  "src": "www.livemint.com",
+  "stock": "Tata Elxsi",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Performance drivers over five years remain uncertain, warranting close monitoring."
+ },
+ {
+  "id": "56f4b15bc324",
+  "title": "Laurus Labs, Bank of India shares: Top 2 stocks to buy on 11 Dec; check expected returns, stop loss, target price",
+  "link": "https://www.livemint.com/market/stock-market-news/laurus-labs-bank-of-india-shares-top-2-stocks-to-buy-on-11-dec-check-expected-returns-stop-loss-target-price-11796951586429.html",
+  "ts": 1796954316,
+  "time": "Fri, 11 Dec 2026 06:58:54 +0530",
+  "src": "www.livemint.com",
+  "stock": "Bank of India",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Analysts rank it among top two buys with strong return expectations."
+ },
+ {
+  "id": "03d297bb7c54",
+  "title": "The bond market is on the brink of sending a scary economic signal",
+  "link": "https://www.livemint.com/market/bonds/the-bond-market-is-on-the-brink-of-sending-a-scary-economic-signal-11796952754253.html",
+  "ts": 1796954316,
+  "time": "Fri, 11 Dec 2026 07:06:17 +0530",
+  "src": "www.livemint.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Bond market warning may dampen equity sentiment across India."
+ },
+ {
+  "id": "b20b3c797fd4",
+  "title": "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
+  "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-slide-as-ai-jitters-sink-tech-firms/articleshow/136639469.cms",
+  "ts": 1796954316,
+  "time": "Fri, 11 Dec 2026 06:11:05 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Asian stocks slide on AI jitters, likely pressure Indian indices."
+ },
+ {
   "id": "55330995b636",
   "title": "Putin admits Russia facing fuel shortages as Ukrainian strikes on refineries double in 2026 - New York Post",
   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQUhnZUdXaGs5OU44T2ZSSE9MRTdqVHVsbFhoUmhTR25MQjFuLXZ5VFkxbnNpekV4LUwtOXFaRmpkOHhDVEFzZmpySDVsenJGOXRpMUpkZEZWbF9oRHQtR0tkMXNrZjNPalNHRGk1UUxNZlA4NHJrR0ZoUko2eElUeGlXdklQUC15NVR0dTFtdTcwdG5nYmR1ejZRbXZ1MjJsUURkV21KUTNjSm5uUDZrMV9vbW5rUQ?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 7,
   "action": "AVOID",
   "reason": "Oversupply outlook lowers Brent forecast, pressure on oil prices."
- },
- {
-  "id": "baa41b31a1c7",
-  "title": "Brent Oil Holds Steady Near $91 Amid Middle East Tensions and Market Caution - FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZXNpQ3V5bFRSclNQY3ZGQml6ZW9POGVmRUtVS1J1OExiX2NyVlNMWlpkRXJRckp3TGF0V2k4NmFpSHZ2UmlpNXpVZGVKNjlEWDQzWlVPYWU5THRFMkJNYWVZNWZGV09oRHlSNkNJd2lKNXk4YUtGRUp1S3NRRTdITWRqeU9SV3NDUlVuekNjM1NBdE05TnVOdkpZT3pNQTRVVkg4YWhlYTEyZVV5VFI5amFLZGFibkVsUFdLOUZ1ck9uUHA4?oc=5",
-  "ts": 1796804886,
-  "time": "Wed, 09 Dec 2026 07:22:11 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Brent steady near $91; tensions keep market cautious."
- },
- {
-  "id": "4a25517eb15e",
-  "title": "Oil prices little changed amid US crude stocks rise, shipping risks - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-  "ts": 1796804886,
-  "time": "Wed, 09 Dec 2026 07:16:25 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "HOLD",
-  "reason": "Stable prices; inventory rise offsets shipping risk."
- },
- {
-  "id": "6a3baee13e40",
-  "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise - ET EnergyWorld",
-  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWFJLWjBhOFltSkpBRFdBejRFOGUxS2xCNGtPdTcyWlJteFBuTTRyNUNVZmhESkQ3d0g5MmhNVnlqdWVXQS1xYmRDOXp0LXh4WUg4RU1fS1RUQkxoWUNVclBtWGc2SlFCWTE4RDhsdTBDM0tZU0NOUkM2NFM5SGtqSGFqdGgwV2dfUEc1VXNGMmZfcVh2ZGZUU1VWQXc4ODhmLWpGQjk0RE1RUk5UYzBMRU8yNDNSUENjZHdHRzF6dGZUbTMtS1dISjEyNUFIcFRaRDNsa1lLUE03ZzdzcTBiatIB5gFBVV95cUxQWVh3Z3BqY0VTTndPV21CZUVQMGlFS1pYYi1Oa00xVTN3M3V0SVBGdHh1dEJFTjlHaFFoOEJRU3M2b2E3WXBjZU9yR29PRFB2bDk1eklXelJyQTE2eGdja1RWaG5qTEIzaWQxZGdHZnkxb09DVElyWVhUWFdsNC1MVlpfTWxKdFNuX1U4c3k1dmZlNWFMbHVZWm9kSmw5N0s0ZXEwTVRSMXZvSGdDNG5KX1FaUnR4eXlCS0NOcS1pRWVLdEx6Tkl1SWtwbEs3djRZY2xWNGREN0t6eWMwRVdNSk9lVVlWQQ?oc=5",
-  "ts": 1796804886,
-  "time": "Wed, 09 Dec 2026 07:56:25 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "Prices inch up due to shipping risks despite rising US inventories."
- },
- {
-  "id": "bb6da700086c",
-  "title": "Indian bonds bolted in place as Fed decision looms - BusinessLine",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX1hxWjlwWnF3VWE1OF9taEpZckR3MS1CVDUtVmlxMk1EeXk5V1Iya1VvSDZzTWtUVmFLX3pFVi1hcGptOEp3SzFwWFVXRERzODRWUEY4ZElSdWVTVDdPaEx1YmFNZGR2LU80V2gwN09tenJyX3pFUmREaGluS3NpUlhUdHYzU2M1a1pKd3N5WkZtczFRTzJ4aFFuc1BLWUg3VHZRc3VUSzgwT3lNeF9OOFJENFNld9IBvAFBVV95cUxQczdzNEU4RGVveVExRGhPLTYxdEZBSEdTOUp6WTd1eHFmRlFaSE00NHVnMkM5Y1JERFpySld6eE1fLWlGZXlwRHI1RVNaeEZnTUJvWFpjSWcxSnhuNEtGcnJFUVlzZzZXaUY3OFE2UFoySDNKNnM5LUt5Sm5RSzcxbkNrRVM5RXhTbEFJZC1BcUlrLU8zcGF4S3hXdmdZNS1DNnNBbXB6OUJCV0lkR2RNRndyZGpiRU13dDBJbQ?oc=5",
-  "ts": 1796797411,
-  "time": "Wed, 09 Dec 2026 06:06:20 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "neutral",
-  "score": 4,
-  "action": "WATCH",
-  "reason": "Bond market stable, limited equity impact."
  }
 ]
