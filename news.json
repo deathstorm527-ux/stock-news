@@ -1,5 +1,31 @@
 [
  {
+  "id": "9b1fd3919817",
+  "title": "Is the Indian Rupee holding steady as cheaper oil counters a surging US Dollar? - www.tmgm.com",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTFZQTdNQmlwdlplUmhETW10UTJWMTRLSUx2ekJndE9UcTgtOUZQWk43U3J3T1Z1S0ZuVzBtUGVHRC1wV0R3cDlocVB6Z1lBSF9TWC0tZUtaTnhTdTRYN3RYSUdrNktrR1VIVmRiZDZCUF9SWGlsM2lMVzZzYUdXY1l0RUtJWTFXQXE1Y1pwcGFXQUNwcTdaRmxMbWdodnB0TWh5clk4VFdFbk1OVkgyVlZ3dVhhQndNdlQ1T2k5eWR3OVhfTFRHMVFXZkpIODJY?oc=5",
+  "ts": 1797030187,
+  "time": "Fri, 11 Dec 2026 06:08:37 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Cheaper oil suggests falling crude prices, downside risk."
+ },
+ {
+  "id": "40be39cc3f65",
+  "title": "Battles won, war rages in RBI governor\u2019s 3rd year - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2RaSlJ4S2pQT0xJQ0NtX0trRlBPUHBocjJ2aHo3SHVyZVkybHUwOUlLVHloaU9oTWhLSEo4cjNTdGRKN2pPSjFncFhvcDE2eDFLQ2ZCTlhnTFQ0YUJiQ3VQR0M2MElMYVpOVk52eVFDX0RUWk8yeUsxRjl3MVdDd0tOQ0g4SVppaVJHX0pXWEtsaFhLRWFINnRlZmFKYkVUWVpxaktEVXhzXzByZmc3Vzk2UHN5MnBVZ0pJNGtjVnpWYlZKcmpIemlCOFVIZ9IB0wFBVV95cUxOMTVEZ0FETjFVUXNUM2V5ZHpGRXMwQk53R3BSTXRrWHNBUlZLZ3R4OGxuRENzNWswbEkteXNZWnJIZVpXbUN2cFAxYmxJSDktRFRQUXA0QS1rdDJMWWlpdUwwaUpUZWl1dzFBYVZwTGl2UXR1dmxRTVVrdDdnNjAwUDQxRUF6WGpTUG8xamNGdURBbUZCYTktenB1djVGdlp4aTNoRG1LSUV4bHBQalBjWWs2QThjemhQQXJ0aldjMUhqem1xd2VnTS1MWnFGb2Jma2V3?oc=5",
+  "ts": 1797030184,
+  "time": "Fri, 11 Dec 2026 22:40:00 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "RBI policy battles may create market volatility, caution advised."
+ },
+ {
   "id": "555b86808af0",
   "title": "Iran Set to Run Out of Oil Revenue by Month-End as U.S. Blockade Holds - PrimeXBT",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDQzSnB0Z3g3V1dKZXRZQmtjQTlkVE96NkVZa1N5bVZ4b0hEdlluMFN6aUtqR2VtRkJ0UXhFNkJ3czAxN0RDZEkxNFZZNW5vdFc1LTRYUkZOV3JoaXpndTFKeUZmdnlvamM5TUF0NDRJRG9YTUN1VTBlTkN0dVNWTERmNE9YV3NfYXBPZWdrZDlUbkV1QUFJaTJDcEQ?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 5,
   "action": "AVOID",
   "reason": "Profit taking drives gold slide ahead of inflation test."
- },
- {
-  "id": "97a6e5f0cd8f",
-  "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI - FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR?oc=5",
-  "ts": 1796900551,
-  "time": "Thu, 10 Dec 2026 10:16:55 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "AVOID",
-  "reason": "Fed hike risk may depress gold, points down."
- },
- {
-  "id": "3914b9a0bc2a",
-  "title": "WTI Falls Near $81.00 on US Crude Build and Surplus Outlook - JournalArta",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FMUw5aVFOeUx5YkhBcnVXbFZkeDgwejA1Tl9kaE1RMEFRV1VudGpldFRTUW5KNWUyUy1YdE5NUzBXQklEaVk0TE11S1JOQzNnWEhzb1hndEUzS2NxUE1PU1M0VV91eWVZWlNmS3N3XzRRS1NrOHA1MTUwcHlRQmc?oc=5",
-  "ts": 1796900550,
-  "time": "Thu, 10 Dec 2026 10:45:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "WATCH",
-  "reason": "WTI falls near $81 on US build, points down."
  }
 ]
