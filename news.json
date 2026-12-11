@@ -1,5 +1,18 @@
 [
  {
+  "id": "03e5fd4af030",
+  "title": "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
+  "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms",
+  "ts": 1797011298,
+  "time": "Fri, 11 Dec 2026 19:01:00 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Oil eases, Brent falls, indicating downtrend for crude intraday trades"
+ },
+ {
   "id": "e4dcb07be8f0",
   "title": "US stocks bounce back as oil prices tumble - Reuters",
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
@@ -5185,18 +5198,5 @@
   "score": 4,
   "action": "HOLD",
   "reason": "Daily gold price listing for Dec 9"
- },
- {
-  "id": "713e7313def3",
-  "title": "Gold Rates Today, December 10: Will Gold Rates Fall After Fed Rate Hike? Check 24K, 22K Rates in Mumbai, Bengaluru, Delhi, Chennai And Other Cities - Jagran Josh",
-  "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObGtmNktoek1FT0dSdjRidk9KcE9ZaXZfVFoyN003cTI5SnhrTUlrYXlhbDVfSjRuMm5rR3NkVDRXNDlfb3pqQ0VNZ3JBb202cFhnUHZ5M1FUQlQ5VWt4bXV2Ti00cFlKaWFTVnkwY1lqXy1LNGt3SzhyR0tfUV9ZWHB3S1RLNlp6dUhGN2lJQVZyNHVoUWsyVXpraEVfalF6QVNXMW5CMmpwa1FSMW41b2RvWFZWYTZ2WkxtQy1XUEVRbzM1ZnFpREpLM2tPbWlmcEJLbER6VWJWREVKdURaUkRDRU1ndUUtcEhwT2N2X19leFZ5d0hHRlJEZTN3c2dhSXVadzFtMFNGVzNDeDRJay0xOWF1Umc2WUdLMWtqbV9KQUlDVHphaXpn0gGwAkFVX3lxTE1CenZHUkdYY2tGaGxOVlAtTmVOYzlfRkxWdmk5clhKbFZYMTJ6UF83WUxWUFlFX1RhYmNMc2dsOVlnNFhYeWZ6eDh4WlFoSXh2dl9uaklQMTNMZVl1Mm5VdnFGa3MtTFlOcVVkcmx5eDRvZ3liM1pxVmFRMkZGWnlvcDduMGY0UEFpVW5yekxFZkRLQ1pqQlZnX0h3X0VIU0VNX19fVlROcHN1NDFLTnFNNE85eVlSdnhEdG5hbktTaVNjMWtCNVJHaFFQblI1LXJuWm94clp6ZW1yYzNodUl2YVNSWkR1Y0hsRk5RNjJNQVQ3ZDVEWlhKT1Ezd18yclRkYS1SbE1mUkJzUWU4bVIzWk83TlYwNnRDVUc2YW9TanJGbXdiU2VLVVdKdm1pN2U?oc=5",
-  "ts": 1796873134,
-  "time": "Thu, 10 Dec 2026 01:46:45 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Potential fall in gold rates after Fed hike"
  }
 ]
