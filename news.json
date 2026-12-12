@@ -1,5 +1,57 @@
 [
  {
+  "id": "5bf978398be1",
+  "title": "Mixed movement for oil prices next week - Philippine News Agency",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iNkhHNndlc29zQW5Ic1ZXcFkwX0duZFFsSThSb3lJWkN5bmNiTzJDbzRQV0wwWWRoVmxBeDV3SVpFd0RrM3U5RVhkbi1aWlBRRl8zTXI2VXliejdMWnpxQTdDQU5aVE5kMl9jbjBpNExKSGJ1MDY0RE9B?oc=5",
+  "ts": 1797111410,
+  "time": "Sat, 12 Dec 2026 20:03:30 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Mixed outlook gives neutral signal for CRUDE, monitor closely"
+ },
+ {
+  "id": "32a9672800bb",
+  "title": "Oil Prices Fall 6% After Netanyahu Ouster, House Iran Vote - Hoodline",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLUpYNndzSHNQUThtdXBIT0o0QWNsam1fUUtaUUdLU1FwYUNrT1JDaUV3enBZNG1fb0IweFhfQWpSc25BeUpDSUt1NTdCcWpRN2M2eHNJTEhXVUZIYk95b0hNVzJId2VvNml5NUc4bGEwNm4xWVp6UkdtZ3ljX3hhVllHU0E1NER6cjE4RnRHeWNTWDJlaXBmOGYxQ1I?oc=5",
+  "ts": 1797111409,
+  "time": "Sat, 12 Dec 2026 20:15:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Oil price drop signals CRUDE down, consider avoiding intraday longs"
+ },
+ {
+  "id": "b842580cf5fe",
+  "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero \u2013 Here\u2019s what $5,000 Invested Then is Worth - The Globe and Mail",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdGZWb3JBU25CMW5mc2NjamlfNkFuX0gyaGFnQXdsUjZLS0J3WU9haTdIWS1McGRiSG5YYTR2bFp4UDU3OUNGcWFJTWxoU0pUT2JhckZLenF0QmFkT2hURmpIVVlOX0NHZGJKdm5INkZZT1JmdVZLOFJYUkI3dnhnYzJtZ3A1RmdqcTNFd3NETnhvOEhMWFBZNkhJT2JqaXM3ejJsNVZodC1zVFFRbXYyeXV3NnRrY1EwNkRmeHZ2WjFkVG9QY1R2V1lyR2VsV1ZFZzEyODJOWmxPZTNqLVY1UkhCWkc1YkNyR1lxU0YyazVHV2pUVUFmSy1kdmFFQWhGaTJLOGprV2pvOVZqWXJKUmprbEdldw?oc=5",
+  "ts": 1797111409,
+  "time": "Sat, 12 Dec 2026 20:11:15 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 4,
+  "action": "WATCH",
+  "reason": "Historical oil collapse warns of downside risk for CRUDE"
+ },
+ {
+  "id": "8fb6ca7e85a8",
+  "title": "South Korea cuts fuel price caps amid easing oil prices - Borneo Bulletin",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUZMSVFjVWtVbVl0eE5mQ1V4WlJVdkVTME9hOHlGdEtsUWNjN1hCLTRfMDczUTV4ZjROem1GcUNvT2RfYV9FUnI5TlpaOElPSUc5OXNJb1hjV203ZkVjQlJDTFNoOFZtakJWZ0ttYmJrcHdqSDJmT3FmbEI2S0o1V2V6Zm1XRDd0OFQ3MEQ2NA?oc=5",
+  "ts": 1797111409,
+  "time": "Sat, 12 Dec 2026 21:11:33 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Easing oil prices point down for CRUDE, may reduce intraday gains"
+ },
+ {
   "id": "37d642f03913",
   "title": "OPEC monthly report among economic data due Monday By Investing.com - Investing.com Australia",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb0dnalRpRU9HUUFuN3RNRjhKdGEyb3BhZnJLbE5jSGVTcDYyU1lqTlVkQlFGRTIxWS1uQjU4ak9CLUZhY2dpWW12ZE8teVUwVXVYTEVRMUlLSW82SEd0cGtFMDE1eU1iUTMxanAyaFRBTU9vYW80YzY1OWJjYjEyZUVUdG5nNnRjZTI4dUZiaVEtSjBhNzNxejROXzZ1TmVOZXpKemZCYUxlU1c0NURaaw?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "Lagging Nifty stocks weigh on index performance"
- },
- {
-  "id": "f8a8b56c6622",
-  "title": "Rupee gains on week as oil prices drop, AI worries draw foreign flows",
-  "link": "https://economictimes.indiatimes.com/markets/forex/rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows/articleshow/136651307.cms",
-  "ts": 1796986501,
-  "time": "Fri, 11 Dec 2026 15:50:48 +0530",
-  "src": "economictimes.indiatimes.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "WATCH",
-  "reason": "Oil price drop signals lower crude futures"
- },
- {
-  "id": "b28092a7c3a1",
-  "title": "Oil prices slide 4% after Netanyahu departs as Israeli PM - www.thenationalnews.com",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlczQjAwX0Z1MVBXREFUa0RQMllFd3VEZ3B6UHJRYTNNOE05R1p0SWhhTm8wWjF3TEJyYkFNWUNqMk1HV0pXRUtrUGpaM2JLeGtQeVJYTS16TUp1ZDV4anIwcklVcUp3d0t5Q3IteWhyUDhwZGRvNXFNbG1VdEJycFdQYXZOSjVlNE5TOF9SY2VYa0MtekRUT3AwQ0phOGJTRjRYRjVfRVdVS0Z4VG5SU19RclVIeTg?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 08:30:48 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Netanyahu departure triggers 4% oil price slide."
- },
- {
-  "id": "99a4865932a8",
-  "title": "Oil Prices Fall 3% After Supply Concerns Ease - Forbes Middle East",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMzdZc3R0NVFnc21PQlB0c25VYXo3YXVhMmFCQWt6NG1tQUhERF9zbmkwM1FpUUg4TFRxZEtXN29EcmRiTFhVWUJkNTJZTGgyd1hrOGhLbzRjald4b1J3dWFSMkNWNnZsamhITkVYcm4xMHE2OEg1VVRTN2tnLWZQekNPU3k1YzBnRkxmSVVBdldjWGNhWmt3NE9YeEFsQ3RDOV9XeG0zY0c4YTV3MzBRRk9n?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 08:05:31 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Supply concerns ease, pushing oil prices down 3%."
- },
- {
-  "id": "0c31f0368a40",
-  "title": "Iran war, conflicting strategies risk fracturing Saudi-Russia oil pact - The Arab Weekly",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzYxRjJRTHZ6MUhwZUpfUEsyUm4wVENjYm5tTEQwLW1GbWVxMVN5bG04Mk96NFJUVlZpcFJUbWdLZk5hTmt1X0dDTEZTOV9oX3BjZzBLdWxGNEF1VGowMjgyQllvcVBvT3N4RkdTRUs4S2czMEJSMGt3di1tZE5jWUluUU5HSXItWVJoUzVLRGpZRU1mS2dwS1Fuaw?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 08:51:47 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Risk of Saudi\u2011Russia pact fracture may affect oil direction."
  }
 ]
