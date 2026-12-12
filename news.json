@@ -1,5 +1,57 @@
 [
  {
+  "id": "1bb9f0eab7ea",
+  "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
+  "ts": 1797106938,
+  "time": "Sat, 12 Dec 2026 19:46:15 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Drone attacks raise supply risk, pointing up for crude"
+ },
+ {
+  "id": "d7b77a45e3ad",
+  "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze - DNE Africa",
+  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
+  "ts": 1797106938,
+  "time": "Sat, 12 Dec 2026 18:35:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 8,
+  "action": "BUY IDEA",
+  "reason": "Tanker fire threatens supply, pointing up for crude"
+ },
+ {
+  "id": "e011a28b4e96",
+  "title": "Indian markets trade higher ahead of RBI policy decision - DD News",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVk9EOVF4N0IxdU5pWVgxWk9qcl9nTmJEUXg2dElIaE9VZ3Q2V1k0SnVNa3V0VTRxUnExOFRDY2ZSN2kta3RPemY5N2ozcDBORnpMa01OeDFiaElxai1NVWE3cEJSTlQwbjd6M1dvN0ZYaWc1b1hwSERheE9xRFU0bi05ZTV5NnVaSGc?oc=5",
+  "ts": 1797106938,
+  "time": "Sat, 12 Dec 2026 18:37:42 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "BUY IDEA",
+  "reason": "RBI policy anticipation lifts Indian market, creating buying momentum"
+ },
+ {
+  "id": "d450d8847bb3",
+  "title": "China and Europe Lead a Global Push for Electrification - Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXpXNjlidFg2Q1BWdGJGRjhTU0x1SGJXeTJJQlVIN0FiQW1NbXhfSDU2WXB0RGJtendSNGFVTG9JbWZna0dXUlFlNzJtS0M5bi1SdTRyNWJvUXhSaFJnbVBQUzAyaTNWZFV4V1o3VmVrTGtRNmUzeEtfQkZ6M1pSNktpNFBkZ0FoYzYxbDZiWHVQT3B4RkNxRklZcndyZG9XZENZcFdR0gGrAUFVX3lxTE5GQUJkNWIyWjZmdzVzTldPTVJISDZpdENRUm1rZmlaQjdITXBjUThhTy15V3RfbGFrLU5UUzluQVFpQkh6SUsxWlA0ejZSNlhJaGd6SnAwWjlyYTQ1b3JGZTZfTU0xRkdBeUpWMGdITGwwcTg5bDNvdG05eGl5SnNJTzQ2aEJUNlVzemRhb0duUk5FX01pelZNRzJSV29CbVoxUzVWcm0wWFRsWQ?oc=5",
+  "ts": 1797106938,
+  "time": "Sat, 12 Dec 2026 20:00:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Electrification reduces oil demand, pointing down for crude"
+ },
+ {
   "id": "9f445c4c7352",
   "title": "Gold Rate Today in Rajkot (12 Dec 2026) - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HOGYwT28xWEpOZTZmejNVcFh1azVqNWhpcmFwWDh3ZTB0TWREaXdIeXNZNGVka2dnUGNlSUJwMDJDSGdGNk9mRHo2QVJsUXhHalFkMDF1cWpZMDZRWTNmS1pwNjk5X2Y4a3A5R0Z2Zw?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Brent under $90 and WTI under $80 push oil lower."
- },
- {
-  "id": "56cace80f7df",
-  "title": "Brent oil price drops below $86 - Report.az",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JVVEtaExtakJTbjBsWXVoSGcwXzVoeV92SER3SEhGRFRHMHJCSlpxVTV2TnlzaHhsaERNUFNoaFhiZEtYLWhQUnpaa081d3lWQU9qRWdrb3hZemd1c0hmWmtfcklGUVRKQVE?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 08:54:06 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "Brent falls below $86, indicating downward pressure."
- },
- {
-  "id": "b12dcb9e6853",
-  "title": "Crude Oil Futures Fall on Profit Booking Amid Investor Profit-Taking - Rediff MoneyWiz",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcm5rNFVwb3lXdFFUckR2VUNpTlo1aG04MUNzdlRkbktFMXBKb0hyRXJjUk52ZlAzTThuVlE4SmN4MU0wQjNQOWtESTBibmRvOV9ZZHdRQXNqazRMWjhBSnB1Y2lhUXpKUkJMZWtWSHc5TVdsTU1hbEhVMVlHcjNOT0VlQmxHcDJNb0hGVVh4cTNnUm9NVG82Tm9ELVZFYkdjOE1nTFZobngzMzBrQ3Z4X1pyWjJ0dWEzSTNOOdIBwgFBVV95cUxPQlpZaUZLeDJnc0o5OUhXanQyNEhiV29aeTEzUTAtTDJHaVNfcHd6V1Z2X1dxUkJHcHdBQlc4SFRaODdlSTVVZ1Rob1V4LXZKN3pDQ25JWE1PVVFacFBBdGhfZkowZEhQRng3M3NucHZyTnFDcDlCSTJzcmxQcm01UFlsYmxOR0xLVUxDNUg2eHJZTzdiWlBqYlprYnl6WXMzM3pRNnJVdXRkUnpSYVd2aWliUXBscVVkRXBLQ0lqNjNZQQ?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 07:52:33 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Crude futures point down on profit\u2011taking by investors."
- },
- {
-  "id": "c81c48172f38",
-  "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-  "ts": 1796980655,
-  "time": "Fri, 11 Dec 2026 08:43:58 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Oil points down due to US House vote curbing Iran war and Netanyahu ouster."
- },
- {
-  "id": "5ba2eab5350a",
-  "title": "Natural Gas and Oil Forecast: WTI Breaks $81.05 as House Iran War Vote Drains Risk Premium - FXEmpire",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcFEwZU5Eb3hreFpwa3FJMnZsUHU3aXVFVHJEU3pYa1lQUHBvOFlQWWM5UEtzdlFoTjc3NDlPNHJxai1TQmhLN0luT2xsM01BRFA4R25WSzN5cHVJeXQ4dy1SV2RSYW1sYllyTk9XQnNDWXJTRFN3ZnlVOE4zSXpYekstNHctcXlCRkRkcmVZbHZhYlhpaUNPTFVCNkFGbk9nY0VqSnpidm9nNEQ0UmhTZnU2aFFRWWJzZDNhS3QzamJ1OGF5bDQ1TmpUd3lTQ1lwRGs0eDhn?oc=5",
-  "ts": 1796973492,
-  "time": "Fri, 11 Dec 2026 05:46:57 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "WTI breaks $81, showing short\u2011term upside for oil prices."
  }
 ]
