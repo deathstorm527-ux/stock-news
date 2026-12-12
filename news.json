@@ -1,5 +1,44 @@
 [
  {
+  "id": "58ae907e198f",
+  "title": "Eric Trump Calls Oil's 25% Drop Since the Midterms \u201cManipulated\u201d - Yahoo Finance",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVFtcWRaUTNYU0dvSVNNbVBpY2VnUkxpRW15UzdKWG5oYThQUnRqeVZOREFzQWhvbDlaR0l6bDNBbHNxNGJ5UmVpRktsRjVqVGdmRFJlUEFLdENtc29mVUVXQW1EVG13Z1ExZDhyWGl5bXlaRXpIY3FyalBCNUF6QTd5WHJZZGlZ?oc=5",
+  "ts": 1797094449,
+  "time": "Sat, 12 Dec 2026 15:46:04 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Recent 25% oil drop suggests further downside risk"
+ },
+ {
+  "id": "47697b8f6737",
+  "title": "Spain's Shift to the Right Could Transform Its Energy Future - Crude Oil Prices Today | OilPrice.com",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWJEUl9Xd2NIMlNIMXJ5czdNZUhuTnBFdUc1WnZib2ZYOVlaMmo3T09Qc1VSa3J0NGVpZXJCZUJwdDc3Mi0wSXRjMy01NFM2QlFCczZEWGVsVV9JcndDUnlsNF8xbTh5MXA1VU5aM0hIVmFSekJmWEJKVW1mZnFZSTAxa1hXSVlNa210LVVlM3RDaVBNSW9iamE3ZnlsaFJfeTRzUXBleEpQdjTSAbABQVVfeXFMTmpSZzAzVlBHSnhnekItSVZsMTFKbVlSbl9JTEE0MVpDbnZnNG02YVotSl9ldDdXNG90c2VwZWgxVjZFaElkVGd5T1JkXzk4MkxXTUJYNlZpMWc0RjVCUE1fMkJvaVdVY0ZIMWFpblJSYjVSZTYtcndqQTh1NFdGWjJnNWNwdjZvYzBMMUtCc1MtRXdfMkdDUHdIR0J1ZmpqUXVxc3NXVmh2aUs2ZEc2bmw?oc=5",
+  "ts": 1797094448,
+  "time": "Sat, 12 Dec 2026 16:00:00 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Spain's policy shift may affect global oil demand"
+ },
+ {
+  "id": "c7e53e51efa3",
+  "title": "Crude Check: Breakdown favours bears - BusinessLine",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmhzQzZBTW1BRnpwTGdDaEZ2X3RLTU0wNURJbXAzdG1OanZGTUp2NlFqNVBzc3NTQWFTc0RxRl9fdm5SY0wwTUdobzNKb0FEaE5oZ2s0S2YtLS1NMjVkdkpXRUhGblQ2Wnd6eWdCN2JTbEh4aGZOVVZkRHFjUnpCTlhOYmJfcS1EYmwxN2NOQS1EYmZvQ3dscXc4a3EyenNqaGhnWGVLVnZZTHd3WXRIYWhfZFp6THc0VGFvedIBwwFBVV95cUxPZzIzWk41T2JqODNEczA2aDF0YnQtWExHLU1yQXlwbFFNSTA5NFB1TVRUUGlDNUpQdTRwa1dTVm8tNjNZWUxsZXBNb1lKeWotZS1XRThHTXlzWkhSRVdhaXBMVkp2R29VbmoyWDJCZ0syaXQxRG5XMnJZckV1dl9JZkJ6SlBVVkxjNndvMzhWX0xxS2tCRHo3VWdvQjYwSkk2X1NMOTJrcEl5TlA5RXZTeUo4V2V3Q0x0V0I0MWoycE5WTHc?oc=5",
+  "ts": 1797094448,
+  "time": "Sat, 12 Dec 2026 16:36:32 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Bearish breakdown indicates oil prices likely to fall"
+ },
+ {
   "id": "336ff1178554",
   "title": "Iran War Boosts US Shale Oil But Only So Much: Bousso - EnergyNow.com",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVJqcXRlenVQSDlfU1pJYmpid1BPc2V5UUViYXhac0N4ZU9zWDg4YmkwcjR5R2Mxb1Bjcmlvc21XbkYtRGg1bXBkWUlLMlhrakM1blFOSm9zMUdFSlM1TzlPTDBENDVNcVlvWEV2bFR3NlV1eEFPWFJGSV91Ny1KaUdiTkVoWmE2MEZR?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 7,
   "action": "AVOID",
   "reason": "Gold slump drives jewellery stock decline"
- },
- {
-  "id": "601cf1cc0018",
-  "title": "Gold Rate Today: 24K Gold Falls \u20b93,980 to \u20b91,27,200 - HDFC Sky",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGZMbmhHRm50N1pTcjdtb0stTWpYbGZFR1VwY1RZX3B1NWc4dmZPYUhlQ0xQZHhPWXFiZEYzcy01d0lqLW1oWHo2NXJpSW45WUVXbExJdkJlazI0SVZDQUZRUnFyVnhLRThva1daQmd4TG53SjUxdHV1TzV3d0NmenFJbWhSWlZRRzh6T3JqUElGbVdnNjJXUGV5S3d2V3BoTFM2VXNrTDRvVzNCYkpxbVhiS2dmSVZ6cVV0SG02Zzl1cDAtcDBUYnhYS2U0Ynp1bGJNNUZzeE9iM0RDa1o0cTdJUTlIZFR4aTl0ek1PTmhzWEJRaE9QZDFhWlE?oc=5",
-  "ts": 1796966415,
-  "time": "Fri, 11 Dec 2026 04:25:05 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bearish",
-  "score": 6,
-  "action": "AVOID",
-  "reason": "24K gold price drops sharply"
- },
- {
-  "id": "77cde601465d",
-  "title": "Kalyan Jewellers shares plunge 5%, Titan falls 1% as gold prices extend losses amid US Fed rate hike fears - Moneycontrol.com",
-  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FyM09jbUJQVW5EVHFQbkw1MmxWR3lpSk9BRXZnMkdtRk1xQnFPWll6VThYOEpkU1RkZ041V3JqeFRuaXRCajVBMHQ4WHBqS2dhcGhlZWswc2pVRlpEX3Z3UW1MTjJmTS0zY3E5MVp3ZFRzTE9oRG9pVU9qdWlBckMxeEVwMDZJZXlyN2VrVk1vb0lsTWIxT1lNR0FTZWZkQTNVTVFFaWc2bmhkMFA3UURZMWU1MnUzdkI2X3plNHhCZzV2ZDBQOEdUbmkzbDhicmNONkE4Z29mWFpmdjQtdklEd09HRFJwRldlU1ppanFyRVRBcW9qNDVFdnrSAYICQVVfeXFMTTlJb1lueF9MYzkxdWhJcTJnVGR0cHJPSE5NaDRIVWgyakJ4SWFIbWVEZEh2dnRtaEVyY1Z4dW5qYVZUYnBUdngyZ3ZMUHFzV3c1b1VrZmFZbElrM09GYkdGLVBnUWI4VDRmWmJwVGtxRVZTb3ZxMFptSTNEdzIyamlKSWU0WWtYVFdOWUsyRTd3TGRkVjVlU1pKbEJOQ1ZjNFFodEtoOUFFYTg5Y0Q0bVcyaEE4UFJrMjVTcnVCZGxyaHRwYTdmZ25jd0djaTVacTluS2tyMTVHUFBZLVJjaHp1am42ek5uSlNTbVdWeHMzVmZiQnI3Uk1Yc19oWk5tMTl3?oc=5",
-  "ts": 1796966415,
-  "time": "Fri, 11 Dec 2026 04:40:29 GMT",
-  "src": "news.google.com",
-  "stock": "KALYANKJIL",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Jewellery shares fall as gold prices drop"
- },
- {
-  "id": "12ff130bee87",
-  "title": "Polycab vs Finolex vs KEI: Which Cable Stock Is the Better Buy Now? - Trade Brains",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUW03c2RpbEstc2hYc0dTSUVJQ01ZZ0RmNGk4cUFXR2FzN3MxM04xXzJXbUlGTVlSR0xlSy0xRlNWTkYzOGp0eEVQWElTcFNnT3lLWEJETmMwazd1OTJVRHFhcHpnUFBQeVo1c2tIR2oxQlRQal9kSk52cXZzeEY1NlNCZFc2aEFTelVjcE1pUmtSd1VSNFNRakNHWjI2bl9kVkxyOU9DRF9KMXh5dnRCM1BB?oc=5",
-  "ts": 1796966414,
-  "time": "Fri, 11 Dec 2026 03:38:43 GMT",
-  "src": "news.google.com",
-  "stock": "FINCABLES",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Cable stock comparison includes Finolex, no clear edge"
  }
 ]
