@@ -1,5 +1,31 @@
 [
  {
+  "id": "414d3022a712",
+  "title": "Sensex, Nifty open lower as IPO rush, Middle East tensions weigh on sentiment - DD News",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjFxNE5Zb3pIWVB4MU45Q1RGRk9UOHU5NmZmLUNkeHVaalc0U2NLMlNqQkhJaGlSWkwtdXdldHV2TW1Bd0k2WmtaS3VJNG0waUFXVUhCU3lza0g3VmxpeGJlRWtWR29tYlZoWldKNVBvcmY4MUtWZkh5ZjlXZGRVdEt3bTBPRmNZYnNJZVhEWDlJMk10NWl2OXRIUi11bnpFdFBV?oc=5",
+  "ts": 1797079183,
+  "time": "Fri, 11 Dec 2026 18:39:25 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Opening lower suggests short\u2011term downside pressure"
+ },
+ {
+  "id": "4a3224a1fd89",
+  "title": "Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels",
+  "link": "https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-what-lies-ahead-for-these-three-metals-in-2027-expert-decodes-outlook-key-levels-11797069849517.html",
+  "ts": 1797079182,
+  "time": "Sat, 12 Dec 2026 16:15:34 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Provides medium\u2011term metal outlook, monitor gold price trends"
+ },
+ {
   "id": "e300a0f9f0d0",
   "title": "'The Worst May Be Over': Should You Buy Gold Now? What 2027 Price Forecasts Show - NDTV Profit",
   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNG0tQllYcDB2RnRBYlRsbW16X05IeG9TWTVIeVg4cXd5eEUxY0piaWRjZkxTWTU4VlpZRnU1VkFvQjhrejlJQi1TSERNR1VVUk5fSHdPeGo1NjVPRXlTRDZNemxNRnc4R1ZQRTZfUjlndzBFTDZBZTJUZWZ4OXN5VWpLTnZualRfOUtRUzVZQnh4N0I2ZDU1ZmxGOGhXOTJPX1FOaUE2aS1LYVVVVmRqRXl0MmV6SG1f0gHAAUFVX3lxTFA5WTc5WkZWRHVaa1lYbjdCNmxmQ190VTVwVzhNQXB2WHJPMHJmRmRsMExjTWlBMEczLVlUNy1sdkZBeGtMclRxWF9ldGo2UkJiOHlCNVVEeGYyNjlnZ3lNbUlqaXZabC1yMkphWlVCeXRFdzMtWU03aUZzS2IyeERrMGhaVG02QzJyT1A2Vk9kMWNadmRjNjZ3OTVKRG94bmtpSC1TekpsTHhyS1RKRnlrVENGTUdGWEdiWUo1WGM2OQ?oc=5",
@@ -5172,31 +5198,5 @@
   "score": 6,
   "action": "WATCH",
   "reason": "Strategic stockpiling suggests floor support for oil prices in 2027."
- },
- {
-  "id": "510f6212ca03",
-  "title": "WTI drops to over two-week low, below $80.50 as ample-supply concerns offset Mideast risks - www.tmgm.com",
-  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenRWSHR0Q2hyTkR3X3Z2cDU0UERHSkt0dFVYS09DTC1Uc1FkU1duQXRfMUdXVDRQMWpiaEh6MkoyWTB3T0ZLZUc5MVZkZExVN2pzTVJpeFRITXVWbGZYLVdEaVp0eHJDUVlGeU1qdzBVTUpqNGNiQVk0MFhhRmI5QVJqdHZZcndIMU9tdkhOTUtycFNjZmhFLXlyUkpEbXMwNnBUOEJXN1ZnZGwycjVEbVpTNFRJOUlWSWZieXkxZlZBWE1RVUdkcmQxTnR0OGpKdHQ0RjctUy1Da2hzM0piVDRCN0lYZGhK?oc=5",
-  "ts": 1796955688,
-  "time": "Fri, 11 Dec 2026 02:07:38 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "WATCH",
-  "reason": "WTI falls below $80.50, indicating downward pressure on oil prices."
- },
- {
-  "id": "5bb24146347d",
-  "title": "Tata Elxsi stock: what will drive its performance over the next five years?",
-  "link": "https://www.livemint.com/market/stock-market-news/tata-elxsi-share-price-stock-analysis-11796904277385.html",
-  "ts": 1796954316,
-  "time": "Fri, 11 Dec 2026 06:50:23 +0530",
-  "src": "www.livemint.com",
-  "stock": "Tata Elxsi",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Performance drivers over five years remain uncertain, warranting close monitoring."
  }
 ]
