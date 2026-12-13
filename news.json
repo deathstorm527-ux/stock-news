@@ -1,5 +1,44 @@
 [
  {
+  "id": "21a280eeccc3",
+  "title": "Oil crashes up to 6% as peace hopes, shifting politics shake energy markets - Gulf News",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmZBTGl2aTVNb1lJQWx6OVhHbnlzMmxKZnBraUk2aTl2eHR0VlpEeGRBNkVYMVh2Sl8xNkIwcko4RWlvLWlRa2pISl8zcHFjREpmRDRFUEdwT09vSzRVMmtQTHYwNngtM3FnNmdJajZnLWVyQVJoaXZDRFh5amFhd3l6MzB6MVlNTjN1VUNFaEtJMTNpMkhCU1RlQnoxT3ROS2ttS3RUU3UySk1MekZoQy1MTG9zSERkYjdDRHdYUdIB0gFBVV95cUxNZVc2NlZiODFTRTFyNWlIcVF6V09CQTJwUjR0UXFteWV2RE1Zdl8xejNjZ0hnV19yTmFNcHhaNzBJaGNxeDh3Rm91Z1o4c2pYS1AyckxnQ1ZpVDc1LVdGYnRYSml3dVBnTHBYQks2NkV3Z3pTOXhLZGUyN3dPNGxjN29xMnFQRnc0NEllZEhOUUpSTFIzV3EwbG1YY1hZeXNMaXZ4TzRmb3pqTHF3UEhPVGVKX25PLXJBMEFXM3dmTU9FQ1pHbnB3NTNUcGRUMzlFNUE?oc=5",
+  "ts": 1797203186,
+  "time": "Sun, 13 Dec 2026 22:44:48 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Oil price drops 6% on peace hopes, indicating downtrend"
+ },
+ {
+  "id": "a7dd31831348",
+  "title": "After 2 successful TLTROs, RBI to conduct round 3 on April 9th - ET BFSI",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc19QS3VCODcwZVdGUlhUd3l3MU9hMEgwNHdYeU1uZlloMy1nVnNXYjJYeEtmdC0wcTY2cWwtekdKQWVmQ3VJNDBvYzRIaE5aZXFEcC0wU0dlNWdmYnc5Y1M4NkNUV1RmTi0wMUVTUFZicVg1YlRUeWQ4S0h2VnFzS1poVEdOMHo2NXFzejB2U1lHRTdVX0tjVnB3VVRlcVRueThMS3lYUEJ3amZSNkxwR2oxOVFvTDJDV3RuUV9QT3I0d9IBvgFBVV95cUxQaWl4UnFieVRGbl9SVy1NSW1YYmtWcjlfMG1PandfTjlnVTJpSnF4U3o3eDBZLWYzTWNSUHVqWXJFSWs1OWE1WkpsMndFZHBBOG9EeV91WWNPLUNJUFJTR3U4V0VCbzl5c0JsdkJ5ZmhpemMyZHhqS01BOGNSYk8yVGJJUXNTX1pVSWdWSmtmZVpIMlpIRXhVemlrd2hlR2c5bXFWUkZuMkNoTUVXbVlNbERDVzRfYmtldUh4b0FR?oc=5",
+  "ts": 1797203183,
+  "time": "Sun, 13 Dec 2026 12:58:42 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "HOLD",
+  "reason": "RBI's TLTRO round 3 adds liquidity, supports market"
+ },
+ {
+  "id": "3acfb2b7a6c9",
+  "title": "Hawkish and confident: Decoding the RBI's 50-basis points rate hike - Deccan Herald",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdMb1VqRXhaelNDckI2Ukhadno4QnM0Z1FFaXNMZ01IdVBXSXo0SnFjU3lIallIMVliOVZDWDlzZ1c2ck5RVkhWWVctT1RubVE2QmY4TS1ab0xISWFmanZNaUMyUF92WVRwN29ib0NScVZIdXhRMWVKUjQtYkpVNGtmekxXeEhIaUU2dmFVOWVnX0RGeWY1OHVwRG9nbk5QcDlLTWlSS0FSSUcxZ1dCTlpOX2p2SHhSUG84?oc=5",
+  "ts": 1797203183,
+  "time": "Sun, 13 Dec 2026 22:36:59 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "RBI's 50bp rate hike pressures Indian equities"
+ },
+ {
   "id": "9df6dc4c1a70",
   "title": "Gold Rate Today in Kerala, 14 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSWjRaeGN4YkpOejBHMmd1TnZtcWxEdUsxRVd5UXlGMlNfQ2s4VFl3T0pHNGxQZTVfUF9pRHhaTW9UUWRCbnFBUGVKSzk3WnVRN3JGTjBPZW9XNU1XNWlmY25RMWd1cWpTX0MtZnlzUQ?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 8,
   "action": "BUY IDEA",
   "reason": "Sensex jumps 765 points, Nifty reclaims 25,900"
- },
- {
-  "id": "72df5c4a5c35",
-  "title": "Best 3 stocks to buy under  \u20b9200: Mehul Kothari of Anand Rathi recommends IGL, Bank of Maharashtra, Tata Steel shares",
-  "link": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-under-rs-200-mehul-kothari-of-anand-rathi-recommends-igl-bank-of-maharashtra-tata-steel-shares-11797006717401.html",
-  "ts": 1797041748,
-  "time": "Sat, 12 Dec 2026 06:30:59 +0530",
-  "src": "www.livemint.com",
-  "stock": "TATA STEEL",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Analyst recommends buying under \u20b9200"
- },
- {
-  "id": "e693c6ad7d2e",
-  "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Virginia Business",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPclBaeHQ0WmZvaHlNLXFHZDNSV3RSdmdIVGU3WTdwTTdlNUV0ZlA3d19qQi1UZDRtMDBRVVp1X3ZwRkF5NlJUeUJyY1NvRTZ1QzBBcmtRc3FLSFpHLWF4eTdfRjY1SGR0eWxBMHJNVHBuc1Boby1tZEpVdklkNVRSNGF3?oc=5",
-  "ts": 1797035966,
-  "time": "Fri, 11 Dec 2026 22:59:20 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "US indices rise while oil declines"
- },
- {
-  "id": "ee7da8266870",
-  "title": "Oil drops more than 5% as Israel leadership change eases conflict fears - Upstream Online",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9WQ3FUUGM4clY2M2htaEd4ZjBBekFjRWpvaWI0Uk50VTRYbFRpVlI0LUR2ZlphN1Q5NHNyc3Bsa0ZsbklNNkFEaUdqWktHMzR4ODN5bVRqRE1Gd0JSVUFwQWZJNWZsUzBvMmpGME92cGl0M1l4Y3FqbkYxa281TFBZaW1qUGdaUlN1LUU2ZDVjOVFuMWRJWUhSWXBEcE80cnU2OVdzR21JOWdnQ0lCUDRfVU1TamtqOUgwU3Vn?oc=5",
-  "ts": 1797035966,
-  "time": "Fri, 11 Dec 2026 23:56:35 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Oil drops >5% after Israel leadership change eases conflict fears"
  }
 ]
