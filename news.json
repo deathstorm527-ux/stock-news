@@ -1,5 +1,44 @@
 [
  {
+  "id": "c2c80db6675a",
+  "title": "India's annual net oil import bill could vary by USD 40 billion depending on West Asia conflict: Report - ANI News",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTG1vTDNlVkRTakZDQ3hsUUJBMlRuWFd0WDhacVVKQjQwNWQ5Vkh4ZGcwbVhzWlZPNGpkWGpfZDF1WF9hV1ZTUXJtWVk5bzZjRE5rZzJOaGVCSEFNNUVUYnZVZUlGbUd6cEdxd2FlNXA5Z0JKNGlEaG12N3AyZTFfMW92Smg4b2NrQTNjRzNzVzhhcVVKTGpEaUgxTTlqQ2VJSGktUWIwME9BcGQ2ajR1Vm8yOG5KT3dMbHBkRm9wSTlON2RjWHJLdWoyTHVQRWxxdmZtUS10SEgyRlhKT3RtNE9ZNjRpQXNp?oc=5",
+  "ts": 1797327221,
+  "time": "Tue, 15 Dec 2026 09:23:00 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Bill swing may boost oil demand, affecting markets."
+ },
+ {
+  "id": "8da73d213910",
+  "title": "Oil Futures: Brent dips below $85/b, surplus concerns offset tensions - Quantum Commodity Intelligence",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEN1TDVEekJxY0FoME5YTzNYdFdxNHV3UWY5TThKdF9VSkJUVURJNE10UFJ6c3VmOGRGSXNVVW9Bb2QxQWVoSG5FaGFveGMybmVlNUNtYk5pcjVLcFVicjNnYkhFb2laaFJzLXB5SDVVdlRzT3VySzFpeXdIR3hkRWtFYWxnOGYxajFXeTlDellmSTIxLUJ2cDhBY2JkM05iRUxCYkZINlZYTmNpTWc?oc=5",
+  "ts": 1797327221,
+  "time": "Tue, 15 Dec 2026 08:47:01 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Brent dip below $85 indicates downward pressure."
+ },
+ {
+  "id": "c6dd2dca0022",
+  "title": "Brent crude oil price consolidates as seller pressure keeps contract below resistance - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFl0clJUcUtBRXhWaUh3bGFjNWxqZ1Vvb04wWkhUaXRkdEpDVFdHTDRvck5SWjJUQ2JqNUFXYkFFSjZBNy1PQy14bThFYTBqS1hfb3pINm5aMC1PTHdhOWROX3p1SHBqblRPNFdhT09VVXZZaThEMjZiY2haMXcyN0JFWWpUaE1ibG01M19pR0VGQQ?oc=5",
+  "ts": 1797327221,
+  "time": "Tue, 15 Dec 2026 09:19:32 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Sellers keep price below resistance, limiting upside."
+ },
+ {
   "id": "4429cdebe1ad",
   "title": "Gold Rebounds to $3,694 an Ounce as Turkish Lira Prices Climb 1% - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jSE1MbGRoRENvV2pZa2FnbWpRNjNlN2JWLWJLNFNZa3NHUU9TcmNYM0tUQms2OUhZMzNuMWllVTh2dzI0SjM4RGlCRDgzUnBucFVXbkFjRFZYWkNoZnRPTHZwa3diYzVXYlRfdEU1RGRsalJucUE?oc=5",
@@ -5159,44 +5198,5 @@
   "score": 6,
   "action": "AVOID",
   "reason": "Higher Iraqi output adds supply, likely pressuring crude prices down"
- },
- {
-  "id": "34f44c4fac7f",
-  "title": "Crude Oil Slides as a Rare Chart Pattern Signals a Possible Drop Below $50 - Benzinga",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYXRNUFN2UnI3Y2l6T09EeDVtbXBoUlRqbUwwdk9sNjAxazJiS01XLVBoTktoYzZTOUNmb0tiRlIyOTlpR0hZV25VLW9vc1Z0N0JSdUNJRGpoMllXQWt4ZDNzeURZX3VwYjFvREdmekZ2Ul9vRXFHQlp3aC1kM3YwUVNNZ3kyOU5FT1FkdEJHRVp5Tnc2SXRUcS1lcnZHdFg3WjZmVHdrZURTUE9xc1VCcnZpUUxzVUx2TkRyenRHYVVQNXZmYlJjTF81Q1NfUQ?oc=5",
-  "ts": 1797182680,
-  "time": "Sun, 13 Dec 2026 17:15:06 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Pattern suggests crude may fall, downside risk for intraday trades"
- },
- {
-  "id": "0b9710c389ee",
-  "title": "Stock markets tumble in early trade; Sensex tanks 700 points - ET BFSI",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMDBpODQ4bzYzcldNaWRRYW1EbFdRVUk3Qy15OVJ3eThMdWZ4enpGS0hHMFR3bjB0N0t1U0M3RFRsSzBWcHM1V0ExN256QW0zSkVjc3BfZTJWaGRqV3NtZWtjdS1ndlRlX1FENllfQnh2b0VoMjAtU2Q1MkpXMUJBRllqakNQS0JjLUE3eEdQRDlJampLUTZYTlhSS0RobEhHNnluWmZTTFVub0VRN1hvbzZuc3AxUFBibng2Skd6cHpCdzZnQnF4eTZGMzlzUFF5WFBVdkhhX2NIMTRkOFZ0RFdwV0NrbVVfNlFDZVlVdk9VQdIBvAFBVV95cUxNX1h6aEd1ZllvNmxlVFBuVFY4VUlReE4wSGtGOERWc08ySlJMZGllcEtWUkpCWHI5QWFiNnBUMnNFanI2TWctNUNCZllvOGRZQ3pYZjBFNlcwam5fdlQyUmJaczF5NHNzLWFKRlBXR293OWZHcU4zUmkxZkN6Qm1GdDdXaG1JbVFPbzlUaWlBV0lOUi1wQzNHbGtGOVdLM0JXWFk5MEV5ZVg5WkowV1VINHk2YTd1cnMxNWo3Nw?oc=5",
-  "ts": 1797182677,
-  "time": "Sun, 13 Dec 2026 10:24:15 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Sharp Sensex decline signals bearish sentiment, reduce equity exposure"
- },
- {
-  "id": "81e04f3a3f32",
-  "title": "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
-  "link": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html",
-  "ts": 1797182676,
-  "time": "Sun, 13 Dec 2026 21:36:28 +0530",
-  "src": "www.livemint.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Upcoming IPOs may boost market liquidity, watch for allocation opportunities"
  }
 ]
