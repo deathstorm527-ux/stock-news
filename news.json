@@ -1,5 +1,57 @@
 [
  {
+  "id": "946019cfd6c3",
+  "title": "Gold Rate Today in Maharajganj, 15 Dec 2026 - Live 18K, 22K & 24K Gold Prices - Kotak Neo",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4cERMMjBuN0UwcXlBY21nWGdZV3A5bENHZGR6SG5jbDd1dU93S241YVlVc3Jqa2ptaUd0elZlcEp5TkdFNUZXYTBUTWZrbWEzdjJBcmNjS05FcUNDdElZUklMc1ZJMGFzbjg1WkxKbW5ZMGlKRHc?oc=5",
+  "ts": 1797295994,
+  "time": "Mon, 14 Dec 2026 23:30:33 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "neutral",
+  "score": 4,
+  "action": "HOLD",
+  "reason": "Gold price listed, no clear trend, monitor for changes."
+ },
+ {
+  "id": "8dc8cf421eaf",
+  "title": "India-US Trade Deal: The Sectors That Benefit And The Stocks To Watch - NDTV Profit",
+  "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdGEwTWtmX1BXa0hUNjJLSlJwYmlxY0hOdWhhU3dWZ0hlNFJkTnhhRDhaMGZKWjZhU0YyYk9lVzV6VUJ1SkFiUE52UVhKWmZjX3F1ZHVCRENZUEhNQVNkWGc3TE5kOGNjR0N6STJqNHVVaHRhX0xrVnNVaHZKYUYtVXhqWFJZZy01SjFKMEZCVTNkRDYzbnVIcDZyc25sdDA4QUV4R0d6am9pSGFaYmFUdUp1TDZXWGl1S1YtaF83OG9TdTNndG5yei1ONkFHRGpYMEhzMFpacVptdXV1V2R6alQySFBlQktMOEVXZ1ZZTTYtajlxaVk00gH_AUFVX3lxTE9OMm05Ulh0V3pkeFRyUGZIbDY0SmVuTWJGOEgxRmxDZ0JzeUZQYWNCbUZVRmFnQkc4eXd6bm8xT0Uyd1JoSnJwbGlrcWloN2luamFuYkRJdG1RSmVRVXhIaWY0WnNpUlJlTElMZVZUQTFaR3hzU3hTaENiQml0WEhjeFJZeUVnc1ZPUC0yaUh1ZHNic05SY3RuN0g2STJLYzV1ZHV5cUZzNTRyTzVfbkhjQ1pfZGZ3Q053YXlLOWNIZGwzWmY4a1RCYzQtUXgwM1lnWXhmajcyaE02Q3hVZTJ0Z1R3aUJVNFRIdngtZEw0d21UTmJGSXBxSGFBWVVIQQ?oc=5",
+  "ts": 1797295990,
+  "time": "Mon, 14 Dec 2026 22:34:03 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bullish",
+  "score": 7,
+  "action": "BUY IDEA",
+  "reason": "Trade deal expected to boost exports, supporting Indian equities."
+ },
+ {
+  "id": "a8e14241ff86",
+  "title": "\u2018Control\u2019 Under the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 - Lexology",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYk9JMVM1ZDhZOGdLNDNUaWgzZFpvM3pOZW1IUXlVXy0wVlFjRHd6R1lpSnVOYWJIeGpQS3dNOS0xVWVsYkl1Tk80dFNOQmZUN2N1NXN0b3Jhc1pneHZCV2ZxTWxNeFJMV1dYdmxfenZERDFPWllSZmd1TENKSWRSQVlhUHJVZ0NWT3VR?oc=5",
+  "ts": 1797295990,
+  "time": "Mon, 14 Dec 2026 23:01:37 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "New SEBI takeover guidance may tighten M&A, could slow market activity."
+ },
+ {
+  "id": "d9a35081cfc0",
+  "title": "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+  "link": "https://www.livemint.com/market/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks-11797293446467.html",
+  "ts": 1797295988,
+  "time": "Tue, 15 Dec 2026 05:40:46 +0530",
+  "src": "www.livemint.com",
+  "stock": "CRUDE",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Crude prices near four\u2011month low, glut outweighs risk, indicating further downside."
+ },
+ {
   "id": "7154f0c7bc06",
   "title": "Gold Futures Fall for Third Straight Session as Stronger Dollar and Hawkish Fed Expectations Weigh; Down 2% at One Point - BigGo Finance",
   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JUkkzWFVyOUpLVDhvdkJybHpTQnhBc21HclkwUkN2NEZEcGs2NkJLdGM3bEVVOXpmU0lpZGVVZmROTnRZTUwzWVV6ZG41TS1jTFNPRWlMQTBFbXcwVjhqM3FCOUd4eTBNQUxuV3F1M3FvTlNhOFE?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 5,
   "action": "WATCH",
   "reason": "Crude oil and budget expectations could sway Sensex-Nifty movement"
- },
- {
-  "id": "803a191c82eb",
-  "title": "Gold prices recover but still find it difficult to break through - Laodong.vn",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeHZhSF84VXRjR0szZjQ4MjBraThWVnNXZXYxWlJmYjdjUFV4Y2VodFJiYmNSMUs1V21ZN3BYTTJrOFhuUGpkOTFCVDRoRHRYcTJGTExrV3VkdkV3WGFEM2FFMEFTVF9ILWRGS1U4YzJSemJ5VXk4OV9OZ2xrZklQcTZfSUxKQnpxNGdYd1MxSGdMZFQy?oc=5",
-  "ts": 1797136357,
-  "time": "Sun, 13 Dec 2026 03:22:08 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bullish",
-  "score": 6,
-  "action": "BUY IDEA",
-  "reason": "Gold recovering, may break resistance, favorable for buying"
- },
- {
-  "id": "359c8a1b252f",
-  "title": "Oil fell 6% and Exxon dropped 5.3% Friday, but a hypothetical 2020 buyer of 2,000 shares remains up about $225,000. - Pluang",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGI5TktPUjJEOWJTZ2pKUVE1SDZqZHZweWh0NDltMWhpT2RYVVA2RkJsN3psdGNVY2lrNVg3Q0NseFdsa1kxQWtyNmljclVURFJKbnA5dFNMOTRLcEo5RldnUDJQYWZOWVpjS2MtYUlPSnV3T1l0MXBtQXhGbnpmRUV5RTJWdmNJ?oc=5",
-  "ts": 1797136357,
-  "time": "Sun, 13 Dec 2026 03:16:02 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Oil fell 6%, indicating further downside for intraday traders"
- },
- {
-  "id": "a29f38a17cec",
-  "title": "Fuel prices today, December 13th: Global prices see sharp declines this week, domestic prices show mixed trends. - Vietnam.vn",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQU4wbDk0Z3lWM2ZjcWpZSEdVUTRfWm1VZjRPam1iLVNJTFBlLWFCaUxvQkVUVXJOUmc2bnVzR2s4dEJJMHFNMHdkVVlfSFlEZTI3bG9NY2ZNME16aUVlVXlzOU1tZVJQMkFkRExRTkZuRTVkaFNrdjdFT3lkazdjak1ONnVoME9ZVUJ0MDhQOERmWDZoQkx3SHlCSnA1TWtfaXJR?oc=5",
-  "ts": 1797136357,
-  "time": "Sun, 13 Dec 2026 04:01:36 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 7,
-  "action": "AVOID",
-  "reason": "Global price declines suggest continued oil downtrend today"
- },
- {
-  "id": "b2ad8249546e",
-  "title": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
-  "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3NReWw2WWFSQXpqSGlZVnAtZlZsbE1RSkpTRHpXS2ZEX015ZFZNRlhKS1hwWWM4R0ctMC10M0VtMGZFUjAtTk9VQ1FhNXBIV2NpZjJCTEpCck5vMXF6bXZ3QTFIelB6TkxrdnYzSFQtdVhJeGxkanA4SGhaWVRoYW5DT0hWSVRzTEJnR21sTmN6M3V3aG5GQllaaWtVWUJxaERFbkY4QjRnVUZ4ZTJmRjV4QWp5Y0VKZklMckd3OFg2blJ3dkxqSWxpZVdSc0R1eXlzaFFDYUMxZ3k0RkRLY1gwSTd5bDhwRDUtdlFvaks3RS1nNGcyaG5n?oc=5",
-  "ts": 1797136357,
-  "time": "Sun, 13 Dec 2026 04:21:36 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Potential strong close depends on four key factors, market direction unclear"
  }
 ]
