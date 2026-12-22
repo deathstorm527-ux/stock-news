@@ -1,5 +1,57 @@
 [
  {
+  "id": "1497bf4fff5e",
+  "title": "Sensex drops over 1,000 points as global cues and oil worries hit markets - rajasthan.economictimes.indiatimes.com",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ085b0RNMV9VZTg2Y3BZNnNSZWZBbEVhaHRGU2tTV3VSajUzSkRSTlZMbTNHQXN6TEp3OWNraUowM3ExWXdIWDF0V182Um1PaFY5bHR1TkZ1c1V2SG1haGJmRXZUWHBPQ291M2V6YXQzd244akNhRjJnaDFmejJDb3M4YmpEWVYzUjkxNXJEWWd0V1pXWUk0YU9iWGZmMmhPdngzXzllSzJ5YjFRSEZ5eVB3RW9UM056LVhxazVuTlVRQmFXS3NKcmJ5TjNQWU5ld2ROTWlnc0hwZ9IB3wFBVV95cUxPeTJLUlJkY0RxM1FQSHhNbzFqTzVXMUFJMzJyR2lMOUR2d09JWmtIcllpeXJzcXFXek1nd0JBbmpDdG1kbjdTc2dlSTJsZm00QTUxbE5oNlVnOUh3RU9jM2VwMks5SUhvbWU2X1ZsTFJtcmJqUmFERDVRU3E3Qjg5eVJUbFd6SG9rZ1BQNU1ITXM5Vk9uWlA1SzhZdHF6NHhoZWxNbmQ1UFQxVk1BSHpUMEMydzc5YWIxZ0ZYOU04bllTNVF3QUVYMVRrRE1xN0RhQjk1WV96QUNEVjJQVmxV?oc=5",
+  "ts": 1797975206,
+  "time": "Tue, 22 Dec 2026 17:59:53 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "bearish",
+  "score": 8,
+  "action": "AVOID",
+  "reason": "Sensex falls >1,000 points due to oil worries, negative for Indian equities"
+ },
+ {
+  "id": "2d2dab2f8a96",
+  "title": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year",
+  "link": "https://www.livemint.com/market/commodities/gold-price-outlook-2027-rangebound-baseline-or-20-surge-heres-what-wgc-predicts-for-investors-next-year-11797952246826.html",
+  "ts": 1797975204,
+  "time": "Tue, 22 Dec 2026 21:51:53 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "bullish",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Forecast hints at possible 20% gold surge by 2027"
+ },
+ {
+  "id": "01c9d58837ae",
+  "title": "Gold, silver prices fall on MCX: Why are bullion rates declining? Key factors investors should watch",
+  "link": "https://www.livemint.com/market/commodities/gold-silver-prices-fall-on-mcx-why-are-bullion-rates-declining-key-factors-investors-should-watch-11797958398424.html",
+  "ts": 1797975204,
+  "time": "Tue, 22 Dec 2026 22:55:15 +0530",
+  "src": "www.livemint.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 7,
+  "action": "AVOID",
+  "reason": "Bullion rates declining, pressure on gold prices"
+ },
+ {
+  "id": "861f70856351",
+  "title": "US yields subdued as oil climb offsets drop in stocks",
+  "link": "https://www.livemint.com/market/us-yields-subdued-as-oil-climb-offsets-drop-in-stocks-11797968560014.html",
+  "ts": 1797975204,
+  "time": "Wed, 23 Dec 2026 01:12:39 +0530",
+  "src": "www.livemint.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 6,
+  "action": "WATCH",
+  "reason": "Oil prices climbing, indicating upward pressure on Brent futures"
+ },
+ {
   "id": "8e08aa6c1e01",
   "title": "Rupee weighed down by fading inflows, oil pressures and waning momentum - The New Nation",
   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GLU91S1FsamNPekM0TnlTRzc4alN1Q3doaWNubWxOQjFfelE3WFNHVVQ3cEt3TVVBUmIta3otNjYwbHdvUmNtdmxNUlVEOTg?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 8,
   "action": "BUY IDEA",
   "reason": "Gold rebounds 2.6% on same attacks"
- },
- {
-  "id": "c732c6318bbe",
-  "title": "Colombia's Ecopetrol Doubles Down on Oil and Gas in Major Strategic Reset - Crude Oil Prices Today | OilPrice.com",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2FNQ0Y1d3pPOVhxUml1WDhjZ3BMTEJTdlc5Y0dkMHhfM0xzTlYxX0ZpM0tIcFNtZlp6YTVZclBMWllvenZfZzkzeGVueW9PTElxT2FXX0xNcy1Dc2lTNGsxMlQzRXl2ODQ2QmlRMkhRMzctZ3I2Z1VTcDRWaDhkWHVCQ2c5U2tVbFlxeHQxcGlpN0F6amQ5NzZYNlIxNVZpQ0MwREFaUDVSanQyS2ppetIBtgFBVV95cUxQb2xGN3Z0Y1lJTVdZN1J4dHJ3dXdVQ3Rjdl82MnpXcE10bnlJNnAtN183OHJhbXdNSW5ISnljazVsbjFycU84VXY2WEN2UkMyZ3k0cGc1Zk1ESXBrbEtZUDQ3QkpGQVJDQlNGaDI3TkdWeUJjajUtVndQY2tyN2wxR0o4R1djcFAzVzdQUU55bTIzZFNVWjVJV04wZGFQQTN5Mmt0OVBwWGxaNzQ0UUtkaERRUk80dw?oc=5",
-  "ts": 1797548150,
-  "time": "Thu, 17 Dec 2026 21:21:42 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 4,
-  "action": "AVOID",
-  "reason": "Ecopetrol expansion could increase supply, pressuring prices"
- },
- {
-  "id": "725472dcd6f2",
-  "title": "Oil Surges as Iran Intensifies Attacks - Rigzone",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV19oTmh5bUZjeEhMTm1OLTMzbm1kVkFPaGRQVHJRdUF6c19yR1V2RUpNMGxsUVlLR01HRXhUeWpkNHVFYUlEQUNzNG9yNkFidjlCM08wd3BqXzZiUVJpYW1qNkcxVDZkbVJVNG9QRzNTTWZsazZtaVNyWjVxZzRjV0xabTI2TER3Qm5HcTlEX2pYRHAtcmxFVlBxNzg4SXdzbEE?oc=5",
-  "ts": 1797548150,
-  "time": "Thu, 17 Dec 2026 22:13:00 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Iran attacks lift oil prices"
- },
- {
-  "id": "993c09bfe542",
-  "title": "Crude Oil Price Forecast: 2027 Supply Surplus & WTI - www.equiti.com",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUklwV2xQTHZOUFNVWjRzRXl2TDRacVRaYTktaVdzNVZxRXlUVm1veDdlUU5ncndKN1o1bG5JRjUwSjVQN2M3VjRkSGZqbHVJT2dQNnQ1WWd0Qi1QT3B2Q0Y1Ml9zQ3BoZWNWdUhXQS1MQnRCeXhnS1JtRmVIVFdwbl9fWkQ0M1l0Sk9fNXdwZUFHOXNKMjZ1aUhFb0dTZw?oc=5",
-  "ts": 1797548150,
-  "time": "Thu, 17 Dec 2026 21:20:52 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "AVOID",
-  "reason": "Supply surplus may push prices down"
- },
- {
-  "id": "4d0fc5e93b6f",
-  "title": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours - investingLive",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0R4ZU9oelZTZTJUSGJxUE5pM3VIaWYzeDBEZzFTdFVNQlR5ZXkxb3NUVUpRUFpBTlU3aHVKaWNzWk9LMkJiWXZvblV5Y2NKbjF6TXBVUm1hTFEtOWpQUkdaMS0ydkNqTV80OVA1U05KQ1ZMTWFBR21xalA4N2k0NEhkajFVRVQzalZYUk1jZXl5d3A4ZE9uWmRRdkJLemRHeTlXbEZRRXV0M3hGcFRLMThn?oc=5",
-  "ts": 1797548150,
-  "time": "Thu, 17 Dec 2026 22:21:48 GMT",
-  "src": "news.google.com",
-  "stock": "CRUDE",
-  "sentiment": "bullish",
-  "score": 8,
-  "action": "BUY IDEA",
-  "reason": "Tanker attacks push crude up ~4%"
  }
 ]
