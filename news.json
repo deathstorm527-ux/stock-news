@@ -1,5 +1,57 @@
 [
  {
+  "id": "459299a14347",
+  "title": "Iraq\u2019s drive to restore state authority challenges Tehran\u2019s regional influence - Iran International",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKdXBjeU13LVk5RVlqczNRRU1NcjBGMHZ5TUpYTzJnT05KY2RVYWNWTjQ2ajc1YTFvSGctZHpOTTM5YWxpLUdCMzMxaUU5c041UFE?oc=5",
+  "ts": 1798324770,
+  "time": "Sat, 26 Dec 2026 20:54:59 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "bullish",
+  "score": 5,
+  "action": "WATCH",
+  "reason": "Iraq\u2011Tehran tensions could lift crude prices"
+ },
+ {
+  "id": "d174b80f0ab9",
+  "title": "Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus - rancakmedia.com",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXItcEpFbExnVHVweFZPVFA1bGIwSWEyQjZLUnhuWUJ1eHNfMTFmTEd1d1JTS0RMNXZoUTl5UjJranphbWxMRWRkNWRpMFBLd3Zsa1BKS0VrdndxUFM3akxLTW1wMW9NOUVzSENsSFVaOHRJVDRQLXl2UEx5bndBSHFrSzhfWjRkVDYxaFh6X092enFVMHFCNlJ2cjBDRFAzR29CUQ?oc=5",
+  "ts": 1798324769,
+  "time": "Sat, 26 Dec 2026 21:04:31 GMT",
+  "src": "news.google.com",
+  "stock": "GOLD",
+  "sentiment": "bearish",
+  "score": 6,
+  "action": "AVOID",
+  "reason": "Anticipated Fed hikes likely push gold lower"
+ },
+ {
+  "id": "ffd85658eebf",
+  "title": "Weekly Market Review: 18 to 24 December - Buttondown",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQckxvdzZJb1BjcUtFQ1BpUEN6Y2I4cWgxeEVmU3Rlb3RGd1VFY0VHLVpoMzhOd3VNQUE4Y1VJMnRzUUlHNHR5ZHBHSkF4VkdKRkJVRFhjWXNjWlFFTUNMTThDcEw4d3Y1eDJRaUJGM1V1aFdjOGI1VnU5NjhTa2xMMzY4NWpYaU5jRlQw?oc=5",
+  "ts": 1798324769,
+  "time": "Sat, 26 Dec 2026 21:24:51 GMT",
+  "src": "news.google.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 4,
+  "action": "WATCH",
+  "reason": "Weekly review outlines Indian market trends, no strong bias"
+ },
+ {
+  "id": "9676319eb454",
+  "title": "Oil prices steady as Iran fears ease - Business Recorder",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDlSTk5YZFZ0ZGlPZDM5TTZRUVpLYXdjNU5lZHQ4aGZXR1l3YVNsTW9SbG9XRWxHVVBnWDZfbE9ucF9oUkRHdlhLTHdqZVFEeG5pNHNXZXBQVGhpbkZZSHppU1hFWWxzM1o1S0pHOEptT0FDUTJxclY5bE0yRmx4LWNR0gFWQVVfeXFMT2FMeXllSVd1OHd4Ri1CZXRRRUJ2VDhXRVBYdmw4SmF1dkhVb3l3bFo4M2dtdDlFNXpuNDc5UHdmQW1RQTNxMXVWM29lQjNiZVdJaVVmVmc?oc=5",
+  "ts": 1798324769,
+  "time": "Sat, 26 Dec 2026 21:08:36 GMT",
+  "src": "news.google.com",
+  "stock": "CRUDE",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "HOLD",
+  "reason": "Oil prices steady, no clear direction up or down"
+ },
+ {
   "id": "dd0d5c69f080",
   "title": "Iran says more tankers hit mines near Hormuz, with no outside confirmation - MLQ.ai",
   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQmNiQzMzeVBnMUlKTVU2aGtjVTg1c2FYZ004OGs4YXZDNlZiVHBYd2w1SjlTLWtsMEdxVDlVUnVqWUNyUWI0NU1uU0VoblNJX3hsUVlqZmRfdjdIeWs0UmFrR3oxRmJSQ1FLM29NUlh0eGJXT0djWkEwUGZONmNhZ1VYQVUtMXlwbnhHNWpqdERhRnhtNk1PNTFB?oc=5",
@@ -5146,57 +5198,5 @@
   "score": 6,
   "action": "WATCH",
   "reason": "Rate hike may pressure equity valuations and reduce market appetite"
- },
- {
-  "id": "4598e1198f61",
-  "title": "RBI's high entry bar may shut out most urban cooperative bank hopefuls - Business Standard",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX1c5UXUzTkRXTjQyb3IwRkZfQ3lqaUFEbWVBS3otWVRmdC1iNHFwdno2cXY5eFMwUnB4QXlQVU9jXzhSdDlNb3RuUG1OekVmZmlJczRMUUJfbGNmVnBJWVRmaUpCSnBKR0dDQXNUQ3F1OFhtRTlSNmYwQ18xMGI3X1d1TEFtcnprUlVvcHF5ekhEb3BMQWp4Wm8wMlpQM1l2SFJyUkVONV9aOUVJemh3bWJlOXBtY1dWbWtiV2t1TFB4NE1IUDQ2djdpWVM5Nnl2U1hn0gHYAUFVX3lxTFBZWnVJclJaU2JDUm5KQXpTXzdmdjZQNklyM0ttMHNWdnJtRnJMZnNXZVBKVkg1dVpxeGFWaUo4NTVyRmwtWlhRaFVNeU5Zek41WHpQd295LTN3azBJWmFENkkxemdwY2Nja2N2VjQ4YnlKRE9tN3c1eXNCOEZ4U1k1LXJJTFhrUERlNExlZmVpRE9pbThjdmZ0MTFlam1Ed2RYZ3JrNTU2UW9QS3FPVUVWNm5QczEzdFlZZlRibUdTRzdlcF9ub0JqLWJ4T2QzVHNIYjFGSlBzcA?oc=5",
-  "ts": 1797797413,
-  "time": "Sun, 20 Dec 2026 17:56:46 GMT",
-  "src": "news.google.com",
-  "stock": "MARKET",
-  "sentiment": "bearish",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Higher entry bar may limit bank expansion, weighing on financial stocks"
- },
- {
-  "id": "1980faff06cd",
-  "title": "Sebi to discuss  \u20b91 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
-  "link": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html",
-  "ts": 1797797412,
-  "time": "Sun, 20 Dec 2026 23:54:55 +0530",
-  "src": "www.livemint.com",
-  "stock": "MARKET",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "WATCH",
-  "reason": "Market reforms could boost equity inflows and trading volumes"
- },
- {
-  "id": "f08dbe8a5ff6",
-  "title": "Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM25TWEdzMTg5T3NtOGZ5dnB2Y0VnOEc2Ymp4Q1VjSXk1N3Y2MEgwNlhuU01SbGVqbjVOdXg2RHdPazRMSlctVWl1dDVpSFI1amFkQTdycTNQRG9VbUZ0Uk1weXF0VHlQb2xmTFNFb091NHZjOXEyamc5UDRHcTZWdDdKdjBDNGZLRlNxdnM1S21XWUFHLWFtMUZjVEY5ZU5Xd0lieDZyNUtSWHliVE1Fa2FmUlR4UEF3cUJLTFdaNk9xT3BqcWhKTUlSMkF5QdIBzgFBVV95cUxNUExITlp6Mmc4OGlCTjNnNFE3QlA0Wjg2SGpTMWRfY1RLZmtZeWwxUUNNTEx1MnR3MVFSaVJZbzVjOHFKMmtiaVJFWjVHVDlOYVg2c3J6ZHhTUmtnRDFoZE1XbUlmTi1NazkzLU1WYV9Fam1fOXJoNV92SnFGNGtydlppbG9JZGRJLS11U3RGeVg1eWQtTzhEdzQ5a0JWbDZ6YlNFMGhXYUpkYjBGeWcwcUZTdUh2Q3hXRzdwRUtyTXF2S01WSE5YcVBfajcwZw?oc=5",
-  "ts": 1797783243,
-  "time": "Sun, 20 Dec 2026 12:00:07 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "bullish",
-  "score": 7,
-  "action": "BUY IDEA",
-  "reason": "Gold shines as gemstones lose appeal in China"
- },
- {
-  "id": "c0e2681db0ba",
-  "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
-  "ts": 1797783244,
-  "time": "Sun, 20 Dec 2026 12:23:00 GMT",
-  "src": "news.google.com",
-  "stock": "GOLD",
-  "sentiment": "neutral",
-  "score": 5,
-  "action": "WATCH",
-  "reason": "Bullion volatility expected from US inflation and Fed signals"
  }
 ]
