@@ -1,5 +1,18 @@
 [
  {
+  "id": "274ac73b5ff4",
+  "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+  "link": "https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms",
+  "ts": 1798823619,
+  "time": "Fri, 01 Jan 2027 18:59:12 +0530",
+  "src": "economictimes.indiatimes.com",
+  "stock": "MARKET",
+  "sentiment": "neutral",
+  "score": 5,
+  "action": "HOLD",
+  "reason": "Shows 2026 index performance, useful baseline for trend analysis"
+ },
+ {
   "id": "16fa12bf2855",
   "title": "Eternal clocks over 11 million orders on New Year\u2019s Eve, highest ever by volume - The Economic Times",
   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZlNqS25LWWRVRWlVMjBPZDNfMjZrMWZUUlAxcERuSk5iWmpwWS1kLUpDWFlkU1Q1QVJldk9NU0ZDTDZ1VHlyMnRpMXN3YXJpaGU0VmItNTF1clF6Sk1Za1JoX2pwNk5QLUIzTTN6dkdhbW5GbmlrbXdndklSbVg1WkpnNFlIYi1sM3QxelVpdTQxeEVsbGlqYUJDV0NyYkRJUHhXeHBNZmlzSUlrSkktZTllRG4wLWNHcjdham1ERDR1VnozNEJRV1Y5RlRLTlZZTGR0RGIzcExkb0ktbEJ1UtIB5gFBVV95cUxPOWhmZ3B6Ukc1Q1pzRk15djB0Sm41bDAtQjFJNF9LM2dOeExFRjRneEhRYzI4cHNpcHNGV0RGQVlTZGs1Mk5mQ2JpaUM5eHpiQXhZZHBodmVJX2FJM2RLS21MYWc4U0RnZUU4TE9uZ2V1TVAxWHFPSDcwc1kxdklpRmJIcmhpV0pMMzRRQ1RiYUFPclV1Y0tOZUJvUGdYTFpXRUFLby1OWlVSQVBnUTE1TUxkUW52RFNhbjlOVnVEWXo0M1pVZTVKX1NTckNtbkZPeDhQMk1ibkxKTW1zMkEtRlQ5eXdSQQ?oc=5",
@@ -5185,18 +5198,5 @@
   "score": 6,
   "action": "BUY IDEA",
   "reason": "Gold price rises to \u20b91,26,110"
- },
- {
-  "id": "6a1c0b5232e9",
-  "title": "Jindal Saw Ltd Forms Death Cross, Signalling Potential Bearish Trend - MarketsMojo",
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDJNLWhkZ0Z0d2h5SVp1NEFYakJhODdHVnpmSmxqMENKc25LNWstb2FfVFdJQWtONXFjV2t0SU43RlhnMU1RT2hfOXdsNGdhSU45bWYxN3FXWFhkVy14YkNfYzdUbmgzYW5TTFBUMERNcnhBanh5MWlJSy1OcnBWV0dYeGs1eUVIQUJtc0QxcEM4WVhTX2ViLV9HZnNhQUhLQnNqTUdoU1F3UDR6WTJwZXR2SzBhNW5MNUNVX1ZFOUthRzQ?oc=5",
-  "ts": 1798076684,
-  "time": "Wed, 23 Dec 2026 12:30:42 GMT",
-  "src": "news.google.com",
-  "stock": "JINDALSAW",
-  "sentiment": "bearish",
-  "score": 8,
-  "action": "AVOID",
-  "reason": "Death cross signals bearish trend"
  }
 ]
